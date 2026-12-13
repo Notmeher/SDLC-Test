@@ -1,0 +1,33 @@
+[19:24:32] extracting C:\Program Files\Project\PR-Security-Agent\sandbox\nimbus-desk-scan-v1.3
+[19:24:43] extracted 293 files in 11s; running the queries
+[19:25:32] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\nimbus-desk-scan-v1.3 (60s in this stage)
+[19:26:02] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\nimbus-desk-scan-v1.3 (90s in this stage)
+[19:26:32] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\nimbus-desk-scan-v1.3 (120s in this stage)
+[19:27:02] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\nimbus-desk-scan-v1.3 (150s in this stage)
+[19:27:32] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\nimbus-desk-scan-v1.3 (180s in this stage)
+[19:28:02] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\nimbus-desk-scan-v1.3 (210s in this stage)
+[19:28:24] python: loading the facts
+[19:28:33] 239 queries: loading facts into tables
+[19:29:14] library 297/2803: python.security.az_privilege.az_field_sink
+[19:29:29] library 678/2803: python.security.agent_transport.alert_cred
+[19:29:44] library 942/2803: python.security.az_privilege.owner.inner (recursive, 6 predicates): round 9
+[19:29:59] library 1154/2803: python.security.cookie_injection.flow.inner (recursive, 6 predicates): round 22
+[19:30:14] library 1343/2803: python.security.js2py_injection.flow.inner (recursive, 6 predicates): round 59
+[19:30:29] library 1553/2803: python.security.mass_assignment.flow.inner (recursive, 6 predicates): round 7
+[19:30:44] library 1672/2803: python.security.ml_security.flow.inner (recursive, 6 predicates): round 24
+[19:31:30] library 1748/2803: python.security.model_loading.alert_pin
+[19:31:45] library 1912/2803: python.security.pi_generic.system.inner (recursive, 6 predicates): round 9
+[19:32:00] library 2076/2803: python.security.python_hardening.flow.inner (recursive, 6 predicates): round 9
+[19:32:15] library 2212/2803: python.security.regex_injection.flow.inner (recursive, 6 predicates): round 59
+[19:33:02] still running: library 2252/2803: python.security.rl_body_read.size_configured (45s in this stage)
+[19:33:25] library 2253/2803: python.security.rl_body_read.alert_read
+[19:33:40] library 2472/2803: python.security.sg_session_fixation.supplied.inner (recursive, 6 predicates): round 18
+[19:33:55] library 2642/2803: python.security.unsafe_deserialization.flow.inner (recursive, 6 predicates): round 63
+[19:34:09] 0 of 239 queries cannot fire on this repository; 363 of 2803 strata skipped
+[19:34:10] 239 queries: collecting findings
+[19:34:23] python done: 239 queries, 881 findings, 359s
+[19:34:23] javascript: loading the facts
+[19:34:26] 195 queries: loading facts into tables
+[19:34:27] 195 of 195 queries cannot fire on this repository; 3358 of 3843 strata skipped
+[19:34:27] 195 queries: collecting findings
+[19:34:27] javascript done: 195 queries, 0 findings, 3s

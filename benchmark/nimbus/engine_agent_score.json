@@ -1,0 +1,562 @@
+{
+ "cases": 287,
+ "traps": 100,
+ "findings": 426,
+ "detected": 184,
+ "exact": 183,
+ "family": 1,
+ "duplicates": 30,
+ "false_positives": 212,
+ "import_lines": 0,
+ "traps_flagged": 10,
+ "trap_fp_rate": 0.1,
+ "recall": 0.6411149825783972,
+ "precision": 0.46464646464646464,
+ "f1": 0.5387994143484626,
+ "must_find": [
+  [
+   87,
+   136
+  ],
+  0.6397058823529411
+ ],
+ "sev_recall": 0.6476744186046511,
+ "freq_recall": 0.6562342977673244,
+ "cwe_accuracy": 0.9945652173913043,
+ "t34_recall": 0.6666666666666666,
+ "location_recall": 0.6655052264808362,
+ "youden": 0.5411149825783972,
+ "score": 65.61299451528117,
+ "grade": "C",
+ "tiers": {
+  "T1": [
+   65,
+   98
+  ],
+  "T2": [
+   57,
+   96
+  ],
+  "T3": [
+   47,
+   71
+  ],
+  "T4": [
+   15,
+   22
+  ]
+ },
+ "parts": {
+  "General Python": [
+   115,
+   192
+  ],
+  "LLM / MCP / AI endpoint": [
+   69,
+   95
+  ]
+ },
+ "frameworks": {
+  "django": [
+   32,
+   47
+  ],
+  "fastapi": [
+   57,
+   77
+  ],
+  "flask": [
+   54,
+   77
+  ],
+  "mcp_agent": [
+   24,
+   35
+  ],
+  "plain": [
+   17,
+   51
+  ]
+ },
+ "categories": {
+  "A1. Command / code injection": [
+   13,
+   18
+  ],
+  "A10. Excessive agency": [
+   0,
+   3
+  ],
+  "A11. Memory poisoning": [
+   2,
+   2
+  ],
+  "A2. Broken auth / authorization": [
+   11,
+   18
+  ],
+  "A3. File access through AI tools": [
+   5,
+   6
+  ],
+  "A4. Unbounded consumption": [
+   3,
+   5
+  ],
+  "A5. Unsafe model loading": [
+   7,
+   9
+  ],
+  "A6. SSRF through AI tools": [
+   8,
+   9
+  ],
+  "A7. Secret exposure": [
+   4,
+   5
+  ],
+  "A8. Prompt injection": [
+   10,
+   13
+  ],
+  "A9. Improper LLM output handling": [
+   6,
+   7
+  ],
+  "G1. Path traversal / file handling": [
+   14,
+   25
+  ],
+  "G10. Broken authentication": [
+   7,
+   10
+  ],
+  "G11. Injection (SQL, NoSQL, LDAP, XPath)": [
+   6,
+   11
+  ],
+  "G12. Open redirect": [
+   3,
+   3
+  ],
+  "G13. CSRF / CORS": [
+   2,
+   4
+  ],
+  "G14. Cryptographic failures": [
+   6,
+   8
+  ],
+  "G15. Header / log / CSV injection": [
+   1,
+   3
+  ],
+  "G16. XXE": [
+   2,
+   3
+  ],
+  "G17. Race / temp files": [
+   2,
+   2
+  ],
+  "G18. Exceptional conditions": [
+   2,
+   3
+  ],
+  "G19. Security misconfiguration": [
+   2,
+   4
+  ],
+  "G2. Cross-site scripting": [
+   12,
+   16
+  ],
+  "G20. Insecure permissions": [
+   2,
+   2
+  ],
+  "G3. Resource exhaustion / DoS": [
+   12,
+   17
+  ],
+  "G4. Sensitive information exposure": [
+   5,
+   15
+  ],
+  "G5. Server-side request forgery": [
+   5,
+   10
+  ],
+  "G6. Code injection": [
+   9,
+   14
+  ],
+  "G7. Insecure deserialization": [
+   12,
+   14
+  ],
+  "G8. Broken access control": [
+   3,
+   15
+  ],
+  "G9. OS command injection": [
+   8,
+   13
+  ]
+ },
+ "unlisted_family_cwes": {
+  "CWE-918": 19,
+  "CWE-601": 3,
+  "CWE-93": 1,
+  "CWE-117": 1,
+  "CWE-1236": 1,
+  "CWE-611": 3,
+  "CWE-377": 1,
+  "CWE-367": 1,
+  "CWE-617": 1,
+  "CWE-636": 1,
+  "CWE-390": 1,
+  "CWE-1427": 15,
+  "CWE-749": 3,
+  "CWE-732": 2,
+  "CWE-614": 1,
+  "CWE-1004": 1,
+  "CWE-134": 1,
+  "CWE-640": 1
+ },
+ "missed": [
+  "PYB-001",
+  "PYB-005",
+  "PYB-007",
+  "PYB-010",
+  "PYB-011",
+  "PYB-017",
+  "PYB-019",
+  "PYB-021",
+  "PYB-022",
+  "PYB-023",
+  "PYB-024",
+  "PYB-032",
+  "PYB-038",
+  "PYB-046",
+  "PYB-048",
+  "PYB-051",
+  "PYB-053",
+  "PYB-056",
+  "PYB-057",
+  "PYB-059",
+  "PYB-061",
+  "PYB-063",
+  "PYB-065",
+  "PYB-066",
+  "PYB-067",
+  "PYB-068",
+  "PYB-069",
+  "PYB-071",
+  "PYB-074",
+  "PYB-075",
+  "PYB-077",
+  "PYB-082",
+  "PYB-088",
+  "PYB-089",
+  "PYB-091",
+  "PYB-100",
+  "PYB-102",
+  "PYB-104",
+  "PYB-105",
+  "PYB-106",
+  "PYB-108",
+  "PYB-109",
+  "PYB-110",
+  "PYB-111",
+  "PYB-112",
+  "PYB-113",
+  "PYB-114",
+  "PYB-115",
+  "PYB-116",
+  "PYB-119",
+  "PYB-124",
+  "PYB-126",
+  "PYB-128",
+  "PYB-129",
+  "PYB-131",
+  "PYB-132",
+  "PYB-139",
+  "PYB-140",
+  "PYB-144",
+  "PYB-145",
+  "PYB-147",
+  "PYB-150",
+  "PYB-156",
+  "PYB-157",
+  "PYB-163",
+  "PYB-164",
+  "PYB-166",
+  "PYB-167",
+  "PYB-174",
+  "PYB-182",
+  "PYB-183",
+  "PYB-184",
+  "PYB-189",
+  "PYB-192",
+  "PYB-197",
+  "PYB-205",
+  "PYB-206",
+  "PYB-209",
+  "PYB-217",
+  "PYB-218",
+  "PYB-219",
+  "PYB-221",
+  "PYB-222",
+  "PYB-225",
+  "PYB-228",
+  "PYB-233",
+  "PYB-241",
+  "PYB-255",
+  "PYB-256",
+  "PYB-258",
+  "PYB-259",
+  "PYB-266",
+  "PYB-267",
+  "PYB-268",
+  "PYB-269",
+  "PYB-274",
+  "PYB-275",
+  "PYB-278",
+  "PYB-279",
+  "PYB-282",
+  "PYB-284",
+  "PYB-286",
+  "PYB-287"
+ ],
+ "components": {
+  "must": 19.191176470588232,
+  "freq": 13.12468595534649,
+  "sev": 9.715116279069766,
+  "prec": 6.96969696969697,
+  "cwe": 9.945652173913043,
+  "t34": 6.666666666666666
+ },
+ "fp_by_rule": [
+  [
+   "PSA-FILE-007",
+   27
+  ],
+  [
+   "PSA-PY-183",
+   24
+  ],
+  [
+   "PSA-PY-008",
+   22
+  ],
+  [
+   "PSA-PY-018",
+   21
+  ],
+  [
+   "PSA-PY-115",
+   19
+  ],
+  [
+   "PSA-PY-251",
+   9
+  ],
+  [
+   "PSA-PY-112",
+   5
+  ],
+  [
+   "PSA-PY-123",
+   5
+  ],
+  [
+   "PSA-PY-166",
+   5
+  ],
+  [
+   "PSA-PY-260",
+   5
+  ],
+  [
+   "PSA-PY-236",
+   4
+  ],
+  [
+   "PSA-PY-017",
+   3
+  ],
+  [
+   "PSA-PY-029",
+   3
+  ],
+  [
+   "PSA-PY-101",
+   3
+  ],
+  [
+   "PSA-PY-253",
+   3
+  ],
+  [
+   "PSA-PY-261",
+   3
+  ],
+  [
+   "PSA-PY-265",
+   3
+  ],
+  [
+   "PSA-PY-097",
+   2
+  ],
+  [
+   "PSA-PY-099",
+   2
+  ],
+  [
+   "PSA-PY-131",
+   2
+  ],
+  [
+   "PSA-PY-141",
+   2
+  ],
+  [
+   "PSA-PY-167",
+   2
+  ],
+  [
+   "PSA-PY-210",
+   2
+  ],
+  [
+   "PSA-PY-212",
+   2
+  ],
+  [
+   "PSA-PY-245",
+   2
+  ],
+  [
+   "PSA-PY-262",
+   2
+  ],
+  [
+   "PSA-PY-263",
+   2
+  ],
+  [
+   "PSA-PY-016",
+   1
+  ],
+  [
+   "PSA-PY-019",
+   1
+  ],
+  [
+   "PSA-PY-033",
+   1
+  ],
+  [
+   "PSA-PY-054",
+   1
+  ],
+  [
+   "PSA-PY-055",
+   1
+  ],
+  [
+   "PSA-PY-061",
+   1
+  ],
+  [
+   "PSA-PY-094",
+   1
+  ],
+  [
+   "PSA-PY-098",
+   1
+  ],
+  [
+   "PSA-PY-114",
+   1
+  ],
+  [
+   "PSA-PY-122",
+   1
+  ],
+  [
+   "PSA-PY-129",
+   1
+  ],
+  [
+   "PSA-PY-132",
+   1
+  ],
+  [
+   "PSA-PY-148",
+   1
+  ],
+  [
+   "PSA-PY-157",
+   1
+  ],
+  [
+   "PSA-PY-162",
+   1
+  ],
+  [
+   "PSA-PY-173",
+   1
+  ],
+  [
+   "PSA-PY-192",
+   1
+  ],
+  [
+   "PSA-PY-198",
+   1
+  ],
+  [
+   "PSA-PY-206",
+   1
+  ],
+  [
+   "PSA-PY-225",
+   1
+  ],
+  [
+   "PSA-PY-226",
+   1
+  ],
+  [
+   "PSA-PY-227",
+   1
+  ],
+  [
+   "PSA-PY-252",
+   1
+  ],
+  [
+   "PSA-PY-256",
+   1
+  ],
+  [
+   "PSA-PY-257",
+   1
+  ],
+  [
+   "PSA-PY-272",
+   1
+  ],
+  [
+   "PSA-PY-273",
+   1
+  ],
+  [
+   "PSA-PY-276",
+   1
+  ]
+ ]
+}

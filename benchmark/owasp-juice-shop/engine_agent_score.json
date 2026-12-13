@@ -1,0 +1,591 @@
+{
+ "n": 27,
+ "summary": {
+  "line_strict": 18,
+  "line_loose": 19,
+  "snippet_strict": 21,
+  "snippet_loose": 22
+ },
+ "rows": [
+  {
+   "key": "accessLogDisclosureChallenge",
+   "category": "Observability Failures",
+   "file": "server.ts",
+   "vuln": [
+    304,
+    306
+   ],
+   "line_strict": [
+    "PSA-JS-208",
+    "PSA-JS-270"
+   ],
+   "line_loose": [
+    "PSA-JS-089",
+    "PSA-JS-208",
+    "PSA-JS-270"
+   ],
+   "snippet_strict": [
+    "PSA-JS-208",
+    "PSA-JS-270"
+   ],
+   "snippet_loose": [
+    "PSA-JS-089",
+    "PSA-JS-102",
+    "PSA-JS-208",
+    "PSA-JS-270"
+   ]
+  },
+  {
+   "key": "adminSectionChallenge",
+   "category": "Broken Access Control",
+   "file": "frontend/src/app/app.routing.ts",
+   "vuln": [
+    80
+   ],
+   "line_strict": [],
+   "line_loose": [],
+   "snippet_strict": [],
+   "snippet_loose": []
+  },
+  {
+   "key": "changeProductChallenge",
+   "category": "Broken Access Control",
+   "file": "server.ts",
+   "vuln": [
+    400
+   ],
+   "line_strict": [],
+   "line_loose": [],
+   "snippet_strict": [],
+   "snippet_loose": []
+  },
+  {
+   "key": "chatbotGreedyInjectionChallenge",
+   "category": "Injection",
+   "file": "routes/chat.ts",
+   "vuln": [
+    180
+   ],
+   "line_strict": [],
+   "line_loose": [],
+   "snippet_strict": [
+    "PSA-JS-036",
+    "PSA-JS-053"
+   ],
+   "snippet_loose": [
+    "PSA-JS-036",
+    "PSA-JS-053",
+    "PSA-JS-274"
+   ]
+  },
+  {
+   "key": "chatbotPromptInjectionChallenge",
+   "category": "Injection",
+   "file": "routes/chat.ts",
+   "vuln": [
+    180,
+    185
+   ],
+   "line_strict": [],
+   "line_loose": [
+    "PSA-JS-274"
+   ],
+   "snippet_strict": [],
+   "snippet_loose": [
+    "PSA-JS-274"
+   ]
+  },
+  {
+   "key": "dbSchemaChallenge",
+   "category": "Injection",
+   "file": "routes/search.ts",
+   "vuln": [
+    23
+   ],
+   "line_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "line_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-168"
+   ],
+   "snippet_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "snippet_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-168",
+    "PSA-JS-232"
+   ]
+  },
+  {
+   "key": "directoryListingChallenge",
+   "category": "Sensitive Data Exposure",
+   "file": "server.ts",
+   "vuln": [
+    292,
+    293
+   ],
+   "line_strict": [
+    "PSA-JS-270"
+   ],
+   "line_loose": [
+    "PSA-JS-089",
+    "PSA-JS-270"
+   ],
+   "snippet_strict": [
+    "PSA-JS-208",
+    "PSA-JS-270"
+   ],
+   "snippet_loose": [
+    "PSA-JS-089",
+    "PSA-JS-102",
+    "PSA-JS-208",
+    "PSA-JS-270"
+   ]
+  },
+  {
+   "key": "exposedMetricsChallenge",
+   "category": "Observability Failures",
+   "file": "server.ts",
+   "vuln": [
+    769
+   ],
+   "line_strict": [
+    "PSA-JS-208"
+   ],
+   "line_loose": [
+    "PSA-JS-208"
+   ],
+   "snippet_strict": [
+    "PSA-JS-208"
+   ],
+   "snippet_loose": [
+    "PSA-JS-208"
+   ]
+  },
+  {
+   "key": "forgedReviewChallenge",
+   "category": "Broken Access Control",
+   "file": "routes/updateProductReviews.ts",
+   "vuln": [
+    16,
+    18
+   ],
+   "line_strict": [
+    "PSA-JS-195"
+   ],
+   "line_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-186",
+    "PSA-JS-195"
+   ],
+   "snippet_strict": [
+    "PSA-JS-195"
+   ],
+   "snippet_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-186",
+    "PSA-JS-195"
+   ]
+  },
+  {
+   "key": "localXssChallenge",
+   "category": "XSS",
+   "file": "frontend/src/app/search-result/search-result.component.ts",
+   "vuln": [
+    146
+   ],
+   "line_strict": [
+    "PSA-JS-033",
+    "PSA-JS-051"
+   ],
+   "line_loose": [
+    "PSA-JS-033",
+    "PSA-JS-051"
+   ],
+   "snippet_strict": [
+    "PSA-JS-033",
+    "PSA-JS-051"
+   ],
+   "snippet_loose": [
+    "PSA-JS-033",
+    "PSA-JS-051"
+   ]
+  },
+  {
+   "key": "loginAdminChallenge",
+   "category": "Injection",
+   "file": "routes/login.ts",
+   "vuln": [
+    34
+   ],
+   "line_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "line_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ],
+   "snippet_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "snippet_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ]
+  },
+  {
+   "key": "loginBenderChallenge",
+   "category": "Injection",
+   "file": "routes/login.ts",
+   "vuln": [
+    34
+   ],
+   "line_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "line_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ],
+   "snippet_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "snippet_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ]
+  },
+  {
+   "key": "loginJimChallenge",
+   "category": "Injection",
+   "file": "routes/login.ts",
+   "vuln": [
+    34
+   ],
+   "line_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "line_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ],
+   "snippet_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "snippet_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ]
+  },
+  {
+   "key": "noSqlReviewsChallenge",
+   "category": "Injection",
+   "file": "routes/updateProductReviews.ts",
+   "vuln": [
+    18,
+    20
+   ],
+   "line_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-186"
+   ],
+   "line_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-186",
+    "PSA-JS-195"
+   ],
+   "snippet_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-186"
+   ],
+   "snippet_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-186",
+    "PSA-JS-195"
+   ]
+  },
+  {
+   "key": "passkeyCredentialOverwriteChallenge",
+   "category": "Broken Access Control",
+   "file": "routes/passkey.ts",
+   "vuln": [
+    142
+   ],
+   "line_strict": [
+    "PSA-JS-275"
+   ],
+   "line_loose": [
+    "PSA-JS-275"
+   ],
+   "snippet_strict": [
+    "PSA-JS-275"
+   ],
+   "snippet_loose": [
+    "PSA-JS-275"
+   ]
+  },
+  {
+   "key": "passkeySignatureChallenge",
+   "category": "Broken Authentication",
+   "file": "routes/passkey.ts",
+   "vuln": [
+    222
+   ],
+   "line_strict": [
+    "PSA-JS-273"
+   ],
+   "line_loose": [
+    "PSA-JS-273",
+    "PSA-JS-275"
+   ],
+   "snippet_strict": [
+    "PSA-JS-273"
+   ],
+   "snippet_loose": [
+    "PSA-JS-195",
+    "PSA-JS-273",
+    "PSA-JS-275"
+   ]
+  },
+  {
+   "key": "redirectChallenge",
+   "category": "Unvalidated Redirects",
+   "file": "lib/insecurity.ts",
+   "vuln": [
+    136
+   ],
+   "line_strict": [
+    "PSA-JS-214"
+   ],
+   "line_loose": [
+    "PSA-JS-168",
+    "PSA-JS-214"
+   ],
+   "snippet_strict": [
+    "PSA-JS-214"
+   ],
+   "snippet_loose": [
+    "PSA-JS-168",
+    "PSA-JS-214"
+   ]
+  },
+  {
+   "key": "redirectCryptoCurrencyChallenge",
+   "category": "Unvalidated Redirects",
+   "file": "lib/insecurity.ts",
+   "vuln": [
+    124,
+    125,
+    126
+   ],
+   "line_strict": [],
+   "line_loose": [],
+   "snippet_strict": [
+    "PSA-JS-214"
+   ],
+   "snippet_loose": [
+    "PSA-JS-168",
+    "PSA-JS-214"
+   ]
+  },
+  {
+   "key": "registerAdminChallenge",
+   "category": "Improper Input Validation",
+   "file": "server.ts",
+   "vuln": [
+    548
+   ],
+   "line_strict": [],
+   "line_loose": [],
+   "snippet_strict": [
+    "PSA-JS-277"
+   ],
+   "snippet_loose": [
+    "PSA-JS-277"
+   ]
+  },
+  {
+   "key": "resetPasswordMortyChallenge",
+   "category": "Broken Anti Automation",
+   "file": "server.ts",
+   "vuln": [
+    376
+   ],
+   "line_strict": [
+    "PSA-JS-271"
+   ],
+   "line_loose": [
+    "PSA-JS-271"
+   ],
+   "snippet_strict": [
+    "PSA-JS-271"
+   ],
+   "snippet_loose": [
+    "PSA-JS-271"
+   ]
+  },
+  {
+   "key": "restfulXssChallenge",
+   "category": "XSS",
+   "file": "frontend/src/app/search-result/search-result.component.ts",
+   "vuln": [
+    113
+   ],
+   "line_strict": [
+    "PSA-JS-272"
+   ],
+   "line_loose": [
+    "PSA-JS-272"
+   ],
+   "snippet_strict": [
+    "PSA-JS-272"
+   ],
+   "snippet_loose": [
+    "PSA-JS-272"
+   ]
+  },
+  {
+   "key": "scoreBoardChallenge",
+   "category": "Miscellaneous",
+   "file": "frontend/src/app/app.routing.ts",
+   "vuln": [
+    187
+   ],
+   "line_strict": [],
+   "line_loose": [],
+   "snippet_strict": [],
+   "snippet_loose": []
+  },
+  {
+   "key": "tokenSaleChallenge",
+   "category": "Security through Obscurity",
+   "file": "frontend/src/app/app.routing.ts",
+   "vuln": [
+    267,
+    306
+   ],
+   "line_strict": [],
+   "line_loose": [],
+   "snippet_strict": [],
+   "snippet_loose": []
+  },
+  {
+   "key": "unionSqlInjectionChallenge",
+   "category": "Injection",
+   "file": "routes/search.ts",
+   "vuln": [
+    23
+   ],
+   "line_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "line_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-168"
+   ],
+   "snippet_strict": [
+    "PSA-JS-035",
+    "PSA-JS-052"
+   ],
+   "snippet_loose": [
+    "PSA-JS-035",
+    "PSA-JS-052",
+    "PSA-JS-168",
+    "PSA-JS-232"
+   ]
+  },
+  {
+   "key": "weakPasswordChallenge",
+   "category": "Broken Authentication",
+   "file": "models/user.ts",
+   "vuln": [
+    73
+   ],
+   "line_strict": [
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ],
+   "line_loose": [
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ],
+   "snippet_strict": [
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ],
+   "snippet_loose": [
+    "PSA-JS-212",
+    "PSA-JS-213"
+   ]
+  },
+  {
+   "key": "web3SandboxChallenge",
+   "category": "Broken Access Control",
+   "file": "frontend/src/app/app.routing.ts",
+   "vuln": [
+    245
+   ],
+   "line_strict": [],
+   "line_loose": [],
+   "snippet_strict": [],
+   "snippet_loose": []
+  },
+  {
+   "key": "xssBonusChallenge",
+   "category": "XSS",
+   "file": "frontend/src/app/search-result/search-result.component.ts",
+   "vuln": [
+    146
+   ],
+   "line_strict": [
+    "PSA-JS-033",
+    "PSA-JS-051"
+   ],
+   "line_loose": [
+    "PSA-JS-033",
+    "PSA-JS-051"
+   ],
+   "snippet_strict": [
+    "PSA-JS-033",
+    "PSA-JS-051"
+   ],
+   "snippet_loose": [
+    "PSA-JS-033",
+    "PSA-JS-051"
+   ]
+  }
+ ],
+ "findings": 416
+}

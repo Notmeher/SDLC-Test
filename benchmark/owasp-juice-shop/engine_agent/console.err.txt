@@ -1,0 +1,136 @@
+[11:42:21] extracting C:\Program Files\Project\PR-Security-Agent\sandbox\juice-shop-master
+[11:42:51] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\juice-shop-master (30s in this stage)
+[11:43:21] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\juice-shop-master (60s in this stage)
+[11:43:37] parse cache: 787 reused, 0 parsed
+[11:43:47] extracted 787 files in 86s; running the queries
+[11:44:21] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\juice-shop-master (120s in this stage)
+[11:44:51] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\juice-shop-master (150s in this stage)
+[11:45:21] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\juice-shop-master (180s in this stage)
+[11:45:51] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\juice-shop-master (210s in this stage)
+[11:45:52] python: loading the facts
+[11:46:28] checkpoint python-5757908bdab79314690c667c
+[11:46:28] 239 queries: loading facts into tables
+[11:46:43] library 2233/2803: python.security.remote_command_execution.flow.state
+[11:46:50] 43 of 239 queries cannot fire on this repository; 1156 of 2803 strata skipped
+[11:46:50] 239 queries: collecting findings
+[11:46:50] python done: 239 queries, 0 findings, 58s
+[11:46:50] javascript: loading the facts
+[11:47:03] checkpoint javascript-6394cfc2edf6d07580fd2672
+[11:47:03] 195 queries: loading facts into tables
+[11:47:18] library 44/3843: javascript.xss_common.live_middleware (recursive, 30 predicates): round 3
+[11:47:33] library 65/3843: javascript.security.path_injection.p_operand_chain
+[11:47:48] library 95/3843: javascript.security.prototype_polluting_function.fguard
+[11:48:05] library 119/3843: javascript.xss_common.const_compare
+[11:48:37] library 231/3843: python.dataflow.steps.js_find
+[11:48:54] library 246/3843: python.concepts.decorated_with
+[11:49:09] library 306/3843: javascript.security.improper_code_sanitization.code_sanitizer
+[11:49:25] library 350/3843: javascript.security.js_data_passwords.conditional
+[11:49:55] library 459/3843: javascript.security.prototype_polluting_function.param_value
+[11:50:10] library 623/3843: javascript.security.js_data_temp_file.mode_of
+[11:50:27] library 698/3843: javascript.security.js_mounts.fn_text
+[11:50:42] library 715/3843: javascript.security.js_new_access.fn_auth
+[11:50:59] library 756/3843: javascript.security.js_new_idor.arg_object
+[11:51:15] library 777/3843: javascript.security.js_new_idor.owner_scoped
+[11:51:39] library 895/3843: javascript.security.unsafe_dynamic_method_access.restricted_key
+[11:51:57] library 984/3843: javascript.xss_common.dominated_ct
+[11:52:13] library 995/3843: javascript.security.js_new_cache_poison.cacheable_node (recursive, 6 predicates): round 1
+[11:52:31] library 1029/3843: javascript.xss_common.meta_pattern
+[11:52:46] library 1117/3843: javascript.security.client_side_xss_heuristic.flow.same_scope
+[11:53:03] library 1194/3843: javascript.security.decompression_bomb.flow.inner
+[11:53:32] library 1292/3843: javascript.security.js_new_access.route_auth
+[11:53:48] library 1332/3843: javascript.security.exception_xss.call_target
+[11:54:04] library 1427/3843: javascript.security.format_string.flow.inner
+[11:54:19] library 1516/3843: javascript.security.hardcoded_credentials.flow.inner (recursive, 6 predicates): round 34
+[11:54:34] library 1593/3843: javascript.security.improper_code_sanitization.flow.blocked
+[11:54:49] library 1714/3843: javascript.security.indirect_command_injection.flow.inner
+[11:55:21] still running: library 1878/3843: javascript.security.js_config_download.dependency_map (25s in this stage)
+[11:55:51] still running: library 1878/3843: javascript.security.js_config_download.dependency_map (55s in this stage)
+[11:56:21] still running: library 1878/3843: javascript.security.js_config_download.dependency_map (85s in this stage)
+[11:56:36] library 2073/3843: javascript.security.js_crypto_wrapper_password.flow.inner (recursive, 6 predicates): round 4
+[11:56:52] library 2226/3843: javascript.security.js_data_polynomial_redos.flow.same_scope
+[11:57:23] library 2278/3843: javascript.security.js_data_resource_sinks.bounded
+[11:58:21] still running: library 2464/3843: javascript.security.js_lang_case_middleware.case_sensitive_path (48s in this stage)
+[11:58:45] library 2465/3843: javascript.security.js_lang_case_middleware.handler
+[11:59:00] library 2591/3843: javascript.security.js_new_mass_assignment.is_source
+[11:59:15] library 2758/3843: javascript.security.js_sec_secrets.secret_literal
+[11:59:30] library 2891/3843: javascript.security.lb_loop_bound.is_barrier
+[11:59:46] library 3089/3843: javascript.security.log_injection.flow.same_scope
+[12:00:01] library 3279/3843: javascript.security.prototype_polluting_assignment_heuristic.flow.inner (recursive, 6 predicates): round 23
+[12:00:16] library 3417/3843: javascript.security.rx_hydration.rx_up
+[12:00:32] library 3484/3843: javascript.security.shell_command_from_environment.flow.inner
+[12:01:08] library 3612/3843: javascript.security.unsafe_deserialization.flow.inner
+[12:01:35] library 3711/3843: javascript.security.unvalidated_dynamic_method_call.function_object
+[12:01:52] library 3719/3843: javascript.security.unvalidated_dynamic_method_call.transition
+[12:02:08] library 3808/3843: javascript.security.xxe.flow.inner
+[12:02:14] 0 of 195 queries cannot fire on this repository; 590 of 3843 strata skipped
+[12:02:15] 195 queries: collecting findings
+[12:02:17] javascript done: 195 queries, 634 findings, 927s
+[12:02:18] actions: loading the facts
+[12:02:31] checkpoint actions-ef10605c1141ab5483b49c4a
+[12:02:31] 36 queries: loading facts into tables
+[12:02:31] 4 of 36 queries cannot fire on this repository; 51 of 122 strata skipped
+[12:02:31] 36 queries: collecting findings
+[12:02:31] actions done: 36 queries, 15 findings, 13s
+[12:03:21] still running: library 95/95: python.profile.feature (45s in this stage)
+[12:03:51] still running: library 95/95: python.profile.feature (75s in this stage)
+[12:04:21] still running: library 95/95: python.profile.feature (105s in this stage)
+[12:04:51] still running: library 95/95: python.profile.feature (135s in this stage)
+[12:05:21] still running: library 95/95: python.profile.feature (165s in this stage)
+[12:05:51] still running: library 95/95: python.profile.feature (195s in this stage)
+[12:06:21] still running: library 95/95: python.profile.feature (225s in this stage)
+[12:06:51] still running: library 95/95: python.profile.feature (255s in this stage)
+[12:07:21] still running: library 95/95: python.profile.feature (285s in this stage)
+[12:07:51] still running: library 95/95: python.profile.feature (315s in this stage)
+[12:08:21] still running: library 95/95: python.profile.feature (345s in this stage)
+[12:08:51] still running: library 95/95: python.profile.feature (375s in this stage)
+[12:09:21] still running: library 95/95: python.profile.feature (405s in this stage)
+[12:09:51] still running: library 95/95: python.profile.feature (435s in this stage)
+[12:10:21] still running: library 95/95: python.profile.feature (465s in this stage)
+[12:10:51] still running: library 95/95: python.profile.feature (495s in this stage)
+[12:11:21] still running: library 95/95: python.profile.feature (525s in this stage)
+[12:11:51] still running: library 95/95: python.profile.feature (555s in this stage)
+[12:12:21] still running: library 95/95: python.profile.feature (585s in this stage)
+[12:12:51] still running: library 95/95: python.profile.feature (615s in this stage)
+[12:13:21] still running: library 95/95: python.profile.feature (645s in this stage)
+[12:13:51] still running: library 95/95: python.profile.feature (675s in this stage)
+[12:14:21] still running: library 95/95: python.profile.feature (705s in this stage)
+[12:14:51] still running: library 95/95: python.profile.feature (735s in this stage)
+[12:15:21] still running: library 95/95: python.profile.feature (765s in this stage)
+[12:15:51] still running: library 95/95: python.profile.feature (795s in this stage)
+[12:16:21] still running: library 95/95: python.profile.feature (825s in this stage)
+[12:16:51] still running: library 95/95: python.profile.feature (855s in this stage)
+[12:17:21] still running: library 95/95: python.profile.feature (885s in this stage)
+[12:17:51] still running: library 95/95: python.profile.feature (915s in this stage)
+[12:18:22] still running: library 95/95: python.profile.feature (945s in this stage)
+[12:18:52] still running: library 95/95: python.profile.feature (975s in this stage)
+[12:19:22] still running: library 95/95: python.profile.feature (1005s in this stage)
+[12:19:52] still running: library 95/95: python.profile.feature (1035s in this stage)
+[12:20:22] still running: library 95/95: python.profile.feature (1065s in this stage)
+[12:20:52] still running: library 95/95: python.profile.feature (1095s in this stage)
+[12:21:22] still running: library 95/95: python.profile.feature (1125s in this stage)
+[12:21:52] still running: library 95/95: python.profile.feature (1155s in this stage)
+[12:22:22] still running: library 95/95: python.profile.feature (1185s in this stage)
+[12:22:52] still running: library 95/95: python.profile.feature (1215s in this stage)
+[12:23:22] still running: library 95/95: python.profile.feature (1245s in this stage)
+[12:23:52] still running: library 95/95: python.profile.feature (1275s in this stage)
+[12:24:22] still running: library 95/95: python.profile.feature (1305s in this stage)
+[12:24:52] still running: library 95/95: python.profile.feature (1335s in this stage)
+[12:25:22] still running: library 95/95: python.profile.feature (1365s in this stage)
+[12:25:52] still running: library 95/95: python.profile.feature (1395s in this stage)
+[12:26:22] still running: library 95/95: python.profile.feature (1425s in this stage)
+[12:26:52] still running: library 95/95: python.profile.feature (1455s in this stage)
+[12:27:22] still running: library 95/95: python.profile.feature (1485s in this stage)
+[12:27:52] still running: library 95/95: python.profile.feature (1515s in this stage)
+[12:28:22] still running: library 95/95: python.profile.feature (1545s in this stage)
+[12:28:52] still running: library 95/95: python.profile.feature (1575s in this stage)
+[12:29:22] still running: library 95/95: python.profile.feature (1605s in this stage)
+[12:29:52] still running: library 95/95: python.profile.feature (1635s in this stage)
+[12:30:22] still running: library 95/95: python.profile.feature (1665s in this stage)
+[12:30:52] still running: library 95/95: python.profile.feature (1695s in this stage)
+[12:31:22] still running: library 95/95: python.profile.feature (1725s in this stage)
+[12:31:52] still running: library 95/95: python.profile.feature (1755s in this stage)
+[12:32:22] still running: library 95/95: python.profile.feature (1785s in this stage)
+[12:32:52] still running: library 95/95: python.profile.feature (1815s in this stage)
+[12:33:22] still running: library 95/95: python.profile.feature (1845s in this stage)
+[12:33:52] still running: library 95/95: python.profile.feature (1875s in this stage)
+[12:34:22] still running: library 95/95: python.profile.feature (1905s in this stage)

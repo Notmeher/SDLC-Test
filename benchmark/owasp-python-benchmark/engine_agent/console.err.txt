@@ -1,0 +1,242 @@
+[17:07:35] extracting C:\Program Files\Project\PR-Security-Agent\sandbox\owasp_scan_input
+[17:08:05] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\owasp_scan_input (30s in this stage)
+[17:08:35] still running: extracting C:\Program Files\Project\PR-Security-Agent\sandbox\owasp_scan_input (60s in this stage)
+[17:08:45] parse cache: 0 reused, 1236 parsed
+[17:08:53] extracted 1236 files in 79s; running the queries
+[17:09:29] python: loading the facts
+[17:09:39] checkpoint python-4890cde5db11750efba9f082
+[17:09:39] 239 queries: loading facts into tables
+[17:09:54] library 46/2803: python.dataflow.flow.out_target
+[17:10:09] library 349/2803: python.security.insecure_direct_object_reference.rec_at
+[17:11:05] still running: library 364/2803: python.security.ms_upload.extension_check (56s in this stage)
+[17:11:33] library 481/2803: python.concepts.sink_node (recursive, 7 predicates): round 1
+[17:11:57] library 525/2803: python.security.agent_hijacking.flow.state
+[17:12:35] still running: library 562/2803: python.security.agent_privileges.in_fn (34s in this stage)
+[17:13:05] still running: library 562/2803: python.security.agent_privileges.in_fn (64s in this stage)
+[17:13:21] library 593/2803: python.security.agent_privileges.flow.inner
+[17:13:36] library 679/2803: python.security.ai_infra.constant_text
+[17:14:35] still running: library 746/2803: python.security.app_hardening.verifies (55s in this stage)
+[17:15:05] still running: library 746/2803: python.security.app_hardening.verifies (85s in this stage)
+[17:15:23] library 748/2803: python.security.app_hardening.alg_root
+[17:16:03] library 755/2803: python.security.app_hardening.host_guard
+[17:16:35] still running: library 772/2803: python.security.app_hardening.depth_limited (31s in this stage)
+[17:16:50] library 811/2803: python.security.app_hardening.endpoint.inner (recursive, 6 predicates): round 4
+[17:17:05] library 858/2803: python.security.az_common.az_authish_mention
+[17:17:41] library 882/2803: python.security.az_authn.az_dep_key
+[17:17:56] library 932/2803: python.security.az_privilege.priv.inner
+[17:18:11] library 952/2803: python.security.az_privilege.claim.inner (recursive, 6 predicates): round 20
+[17:19:05] still running: library 1014/2803: python.security.config_checks.alert_host_key (44s in this stage)
+[17:19:35] still running: library 1014/2803: python.security.config_checks.alert_host_key (74s in this stage)
+[17:20:05] still running: library 1014/2803: python.security.config_checks.alert_host_key (104s in this stage)
+[17:20:35] still running: library 1014/2803: python.security.config_checks.alert_host_key (134s in this stage)
+[17:21:05] still running: library 1014/2803: python.security.config_checks.alert_host_key (164s in this stage)
+[17:21:21] library 1019/2803: python.security.config_checks.sensitive_cookie_any
+[17:21:37] library 1110/2803: python.security.command_injection.flow.inner
+[17:21:52] library 1176/2803: python.security.csv_injection.flow.inner
+[17:22:08] library 1236/2803: python.security.header_injection.flow.inner
+[17:22:23] library 1278/2803: python.security.insecure_ldap_auth.flow.inner (recursive, 6 predicates): round 6
+[17:22:38] library 1343/2803: python.security.js2py_injection.flow.inner (recursive, 6 predicates): round 24
+[17:23:03] library 1431/2803: python.security.llm_agency.is_barrier
+[17:23:19] library 1504/2803: python.security.llm_trust.flow.inner
+[17:24:01] library 1506/2803: python.security.llm_trust.flow.flow
+[17:24:35] still running: library 1561/2803: python.security.mcp_security.scope_checked (20s in this stage)
+[17:25:05] still running: library 1561/2803: python.security.mcp_security.scope_checked (50s in this stage)
+[17:25:30] library 1564/2803: python.security.mcp_security.common_tool_name
+[17:25:45] library 1573/2803: python.security.mcp_security.token_ref
+[17:26:32] library 1617/2803: python.security.mcp_security.flow.inner
+[17:26:48] library 1682/2803: python.security.ml_security.predict.inner
+[17:27:03] library 1732/2803: python.security.ml_security.size.inner (recursive, 6 predicates): round 24
+[17:27:35] still running: library 1807/2803: python.security.ms_upload.content_check (18s in this stage)
+[17:28:05] still running: library 1807/2803: python.security.ms_upload.content_check (48s in this stage)
+[17:28:35] still running: library 1807/2803: python.security.ms_upload.content_check (78s in this stage)
+[17:28:54] library 1808/2803: python.security.ms_upload.is_sink
+[17:29:11] library 1873/2803: python.security.pam_auth_bypass.flow.inner
+[17:30:05] still running: library 1885/2803: python.security.path_injection.is_barrier (49s in this stage)
+[17:30:21] library 1913/2803: python.security.pi_generic.system.relevant
+[17:30:36] library 1982/2803: python.security.pi_generic.turn.inner (recursive, 6 predicates): round 4
+[17:30:51] library 2062/2803: python.security.python_hardening.locked_file
+[17:31:32] library 2077/2803: python.security.python_hardening.flow.relevant
+[17:31:51] library 2092/2803: python.security.rag_security.sink_params
+[17:32:06] library 2144/2803: python.security.rag_security.tenant.inner (recursive, 6 predicates): round 2
+[17:32:22] library 2175/2803: python.security.rag_security.loader.relevant
+[17:32:37] library 2239/2803: python.security.remote_command_execution.flow.inner (recursive, 6 predicates): round 6
+[17:32:52] library 2315/2803: python.security.rl_size.output.state
+[17:33:09] library 2351/2803: python.security.route_protection.repo_auth
+[17:33:24] library 2389/2803: python.security.route_protection.limit_ref
+[17:34:04] library 2430/2803: python.security.server_side_request_forgery.partial.relevant
+[17:34:19] library 2525/2803: python.security.stored_xss.is_source
+[17:34:36] library 2605/2803: python.security.unicode_bypass.flow.state
+[17:34:51] library 2658/2803: python.security.unsafe_unpacking.flow.same_scope
+[17:35:07] library 2716/2803: python.security.weak_sensitive_hashing.flow.same_scope
+[17:35:22] library 2784/2803: python.security.xslt_injection.flow.same_scope
+[17:35:26] 1 of 239 queries cannot fire on this repository; 781 of 2803 strata skipped
+[17:35:26] 239 queries: collecting findings
+[17:35:28] python done: 239 queries, 942 findings, 1559s
+[17:35:29] javascript: loading the facts
+[17:35:45] checkpoint javascript-7932a9256b494bed24556e60
+[17:35:45] 195 queries: loading facts into tables
+[17:35:58] 195 of 195 queries cannot fire on this repository; 3358 of 3843 strata skipped
+[17:35:58] 195 queries: collecting findings
+[17:35:58] javascript done: 195 queries, 0 findings, 30s
+[17:36:13] library 41/95: python.dataflow.flow.mutation
+[17:37:05] still running: library 95/95: python.profile.feature (39s in this stage)
+[17:37:35] still running: library 95/95: python.profile.feature (69s in this stage)
+[17:38:05] still running: library 95/95: python.profile.feature (99s in this stage)
+[17:38:35] still running: library 95/95: python.profile.feature (130s in this stage)
+[17:39:05] still running: library 95/95: python.profile.feature (160s in this stage)
+[17:39:35] still running: library 95/95: python.profile.feature (190s in this stage)
+[17:40:05] still running: library 95/95: python.profile.feature (220s in this stage)
+[17:40:35] still running: library 95/95: python.profile.feature (250s in this stage)
+[17:41:06] still running: library 95/95: python.profile.feature (280s in this stage)
+[17:41:36] still running: library 95/95: python.profile.feature (310s in this stage)
+[17:42:06] still running: library 95/95: python.profile.feature (340s in this stage)
+[17:42:36] still running: library 95/95: python.profile.feature (370s in this stage)
+[17:43:06] still running: library 95/95: python.profile.feature (400s in this stage)
+[17:43:36] still running: library 95/95: python.profile.feature (430s in this stage)
+[17:44:06] still running: library 95/95: python.profile.feature (460s in this stage)
+[17:44:36] still running: library 95/95: python.profile.feature (490s in this stage)
+[17:45:06] still running: library 95/95: python.profile.feature (520s in this stage)
+[17:45:36] still running: library 95/95: python.profile.feature (550s in this stage)
+[17:46:06] still running: library 95/95: python.profile.feature (580s in this stage)
+[17:46:36] still running: library 95/95: python.profile.feature (610s in this stage)
+[17:47:06] still running: library 95/95: python.profile.feature (640s in this stage)
+[17:47:36] still running: library 95/95: python.profile.feature (670s in this stage)
+[17:48:06] still running: library 95/95: python.profile.feature (700s in this stage)
+[17:48:36] still running: library 95/95: python.profile.feature (730s in this stage)
+[17:49:06] still running: library 95/95: python.profile.feature (760s in this stage)
+[17:49:36] still running: library 95/95: python.profile.feature (790s in this stage)
+[17:50:06] still running: library 95/95: python.profile.feature (820s in this stage)
+[17:50:36] still running: library 95/95: python.profile.feature (850s in this stage)
+[17:51:06] still running: library 95/95: python.profile.feature (880s in this stage)
+[17:51:36] still running: library 95/95: python.profile.feature (910s in this stage)
+[17:52:06] still running: library 95/95: python.profile.feature (940s in this stage)
+[17:52:36] still running: library 95/95: python.profile.feature (970s in this stage)
+[17:53:06] still running: library 95/95: python.profile.feature (1000s in this stage)
+[17:53:36] still running: library 95/95: python.profile.feature (1030s in this stage)
+[17:54:06] still running: library 95/95: python.profile.feature (1060s in this stage)
+[17:54:36] still running: library 95/95: python.profile.feature (1090s in this stage)
+[17:55:06] still running: library 95/95: python.profile.feature (1120s in this stage)
+[17:55:36] still running: library 95/95: python.profile.feature (1150s in this stage)
+[17:56:06] still running: library 95/95: python.profile.feature (1180s in this stage)
+[17:56:36] still running: library 95/95: python.profile.feature (1210s in this stage)
+[17:57:06] still running: library 95/95: python.profile.feature (1240s in this stage)
+[17:57:36] still running: library 95/95: python.profile.feature (1270s in this stage)
+[17:58:06] still running: library 95/95: python.profile.feature (1301s in this stage)
+[17:58:37] still running: library 95/95: python.profile.feature (1331s in this stage)
+[17:59:07] still running: library 95/95: python.profile.feature (1361s in this stage)
+[17:59:37] still running: library 95/95: python.profile.feature (1391s in this stage)
+[18:00:07] still running: library 95/95: python.profile.feature (1421s in this stage)
+[18:00:37] still running: library 95/95: python.profile.feature (1451s in this stage)
+[18:01:07] still running: library 95/95: python.profile.feature (1481s in this stage)
+[18:01:37] still running: library 95/95: python.profile.feature (1511s in this stage)
+[18:02:07] still running: library 95/95: python.profile.feature (1541s in this stage)
+[18:02:37] still running: library 95/95: python.profile.feature (1571s in this stage)
+[18:03:07] still running: library 95/95: python.profile.feature (1601s in this stage)
+[18:03:37] still running: library 95/95: python.profile.feature (1631s in this stage)
+[18:04:07] still running: library 95/95: python.profile.feature (1661s in this stage)
+[18:04:37] still running: library 95/95: python.profile.feature (1691s in this stage)
+[18:05:07] still running: library 95/95: python.profile.feature (1721s in this stage)
+[18:05:37] still running: library 95/95: python.profile.feature (1751s in this stage)
+[18:06:07] still running: library 95/95: python.profile.feature (1781s in this stage)
+[18:06:37] still running: library 95/95: python.profile.feature (1811s in this stage)
+[18:07:07] still running: library 95/95: python.profile.feature (1841s in this stage)
+[18:07:37] still running: library 95/95: python.profile.feature (1871s in this stage)
+[18:08:07] still running: library 95/95: python.profile.feature (1901s in this stage)
+[18:08:37] still running: library 95/95: python.profile.feature (1931s in this stage)
+[18:09:07] still running: library 95/95: python.profile.feature (1961s in this stage)
+[18:09:37] still running: library 95/95: python.profile.feature (1991s in this stage)
+[18:10:07] still running: library 95/95: python.profile.feature (2021s in this stage)
+[18:10:37] still running: library 95/95: python.profile.feature (2051s in this stage)
+[18:11:07] still running: library 95/95: python.profile.feature (2081s in this stage)
+[18:11:37] still running: library 95/95: python.profile.feature (2111s in this stage)
+[18:12:07] still running: library 95/95: python.profile.feature (2141s in this stage)
+[18:12:37] still running: library 95/95: python.profile.feature (2171s in this stage)
+[18:13:07] still running: library 95/95: python.profile.feature (2201s in this stage)
+[18:13:37] still running: library 95/95: python.profile.feature (2231s in this stage)
+[18:14:07] still running: library 95/95: python.profile.feature (2261s in this stage)
+[18:14:37] still running: library 95/95: python.profile.feature (2291s in this stage)
+[18:15:07] still running: library 95/95: python.profile.feature (2321s in this stage)
+[18:15:37] still running: library 95/95: python.profile.feature (2351s in this stage)
+[18:16:07] still running: library 95/95: python.profile.feature (2381s in this stage)
+[18:16:37] still running: library 95/95: python.profile.feature (2411s in this stage)
+[18:17:08] still running: library 95/95: python.profile.feature (2442s in this stage)
+[18:17:38] still running: library 95/95: python.profile.feature (2472s in this stage)
+[18:18:08] still running: library 95/95: python.profile.feature (2502s in this stage)
+[18:18:38] still running: library 95/95: python.profile.feature (2532s in this stage)
+[18:19:08] still running: library 95/95: python.profile.feature (2562s in this stage)
+[18:19:38] still running: library 95/95: python.profile.feature (2592s in this stage)
+[18:20:08] still running: library 95/95: python.profile.feature (2622s in this stage)
+[18:20:38] still running: library 95/95: python.profile.feature (2652s in this stage)
+[18:21:08] still running: library 95/95: python.profile.feature (2682s in this stage)
+[18:21:38] still running: library 95/95: python.profile.feature (2712s in this stage)
+[18:22:09] still running: library 95/95: python.profile.feature (2742s in this stage)
+[18:22:39] still running: library 95/95: python.profile.feature (2773s in this stage)
+[18:23:09] still running: library 95/95: python.profile.feature (2803s in this stage)
+[18:23:39] still running: library 95/95: python.profile.feature (2833s in this stage)
+[18:24:09] still running: library 95/95: python.profile.feature (2863s in this stage)
+[18:24:39] still running: library 95/95: python.profile.feature (2893s in this stage)
+[18:25:09] still running: library 95/95: python.profile.feature (2923s in this stage)
+[18:25:39] still running: library 95/95: python.profile.feature (2953s in this stage)
+[18:26:09] still running: library 95/95: python.profile.feature (2983s in this stage)
+[18:26:39] still running: library 95/95: python.profile.feature (3013s in this stage)
+[18:27:09] still running: library 95/95: python.profile.feature (3043s in this stage)
+[18:27:39] still running: library 95/95: python.profile.feature (3073s in this stage)
+[18:28:09] still running: library 95/95: python.profile.feature (3103s in this stage)
+[18:28:39] still running: library 95/95: python.profile.feature (3133s in this stage)
+[18:29:09] still running: library 95/95: python.profile.feature (3163s in this stage)
+[18:29:39] still running: library 95/95: python.profile.feature (3193s in this stage)
+[18:30:09] still running: library 95/95: python.profile.feature (3223s in this stage)
+[18:30:39] still running: library 95/95: python.profile.feature (3253s in this stage)
+[18:31:09] still running: library 95/95: python.profile.feature (3283s in this stage)
+[18:31:39] still running: library 95/95: python.profile.feature (3313s in this stage)
+[18:32:09] still running: library 95/95: python.profile.feature (3343s in this stage)
+[18:32:39] still running: library 95/95: python.profile.feature (3373s in this stage)
+[18:33:09] still running: library 95/95: python.profile.feature (3403s in this stage)
+[18:33:39] still running: library 95/95: python.profile.feature (3433s in this stage)
+[18:34:09] still running: library 95/95: python.profile.feature (3463s in this stage)
+[18:34:39] still running: library 95/95: python.profile.feature (3493s in this stage)
+[18:35:09] still running: library 95/95: python.profile.feature (3523s in this stage)
+[18:35:39] still running: library 95/95: python.profile.feature (3553s in this stage)
+[18:36:09] still running: library 95/95: python.profile.feature (3583s in this stage)
+[18:36:39] still running: library 95/95: python.profile.feature (3613s in this stage)
+[18:37:09] still running: library 95/95: python.profile.feature (3643s in this stage)
+[18:37:39] still running: library 95/95: python.profile.feature (3673s in this stage)
+[18:38:09] still running: library 95/95: python.profile.feature (3703s in this stage)
+[18:38:39] still running: library 95/95: python.profile.feature (3733s in this stage)
+[18:39:09] still running: library 95/95: python.profile.feature (3763s in this stage)
+[18:39:39] still running: library 95/95: python.profile.feature (3793s in this stage)
+[18:40:09] still running: library 95/95: python.profile.feature (3823s in this stage)
+[18:40:39] still running: library 95/95: python.profile.feature (3853s in this stage)
+[18:41:09] still running: library 95/95: python.profile.feature (3883s in this stage)
+[18:41:39] still running: library 95/95: python.profile.feature (3913s in this stage)
+[18:42:09] still running: library 95/95: python.profile.feature (3943s in this stage)
+[18:42:39] still running: library 95/95: python.profile.feature (3973s in this stage)
+[18:43:09] still running: library 95/95: python.profile.feature (4003s in this stage)
+[18:43:39] still running: library 95/95: python.profile.feature (4033s in this stage)
+[18:44:09] still running: library 95/95: python.profile.feature (4063s in this stage)
+[18:44:39] still running: library 95/95: python.profile.feature (4093s in this stage)
+[18:45:09] still running: library 95/95: python.profile.feature (4123s in this stage)
+[18:45:39] still running: library 95/95: python.profile.feature (4153s in this stage)
+[18:46:09] still running: library 95/95: python.profile.feature (4183s in this stage)
+[18:46:39] still running: library 95/95: python.profile.feature (4213s in this stage)
+[18:47:09] still running: library 95/95: python.profile.feature (4243s in this stage)
+[18:47:39] still running: library 95/95: python.profile.feature (4273s in this stage)
+[18:48:09] still running: library 95/95: python.profile.feature (4303s in this stage)
+[18:48:40] still running: library 95/95: python.profile.feature (4333s in this stage)
+[18:49:10] still running: library 95/95: python.profile.feature (4363s in this stage)
+[18:49:40] still running: library 95/95: python.profile.feature (4393s in this stage)
+[18:50:10] still running: library 95/95: python.profile.feature (4423s in this stage)
+[18:50:40] still running: library 95/95: python.profile.feature (4453s in this stage)
+[18:51:10] still running: library 95/95: python.profile.feature (4483s in this stage)
+[18:51:40] still running: library 95/95: python.profile.feature (4513s in this stage)
+[18:52:10] still running: library 95/95: python.profile.feature (4543s in this stage)
+[18:52:40] still running: library 95/95: python.profile.feature (4574s in this stage)
+[18:53:10] still running: library 95/95: python.profile.feature (4604s in this stage)
+[18:53:40] still running: library 95/95: python.profile.feature (4634s in this stage)
+[18:54:10] still running: library 95/95: python.profile.feature (4664s in this stage)
+[18:54:40] still running: library 95/95: python.profile.feature (4694s in this stage)
+[18:55:10] still running: library 95/95: python.profile.feature (4724s in this stage)
+[18:55:40] still running: library 95/95: python.profile.feature (4754s in this stage)
+[18:56:10] still running: library 95/95: python.profile.feature (4784s in this stage)
+[18:56:40] still running: library 95/95: python.profile.feature (4814s in this stage)
+[18:57:10] still running: library 95/95: python.profile.feature (4844s in this stage)

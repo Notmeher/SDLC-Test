@@ -1,0 +1,1014 @@
+
+Agent router: engine+agent - 454 alert(s) to verify, 2 review task(s) apply
+
+Agent triage of 454 vulnerability alert(s) (budget $25.00):
+  [2/454] PSA-FILE-001 .github/workflows/pr-compliance.yml:484: false_positive (0.97, claude-sonnet-5-5, $0.021)
+  [1/454] PSA-FILE-001 .github/workflows/issue-compliance.yml:349: false_positive (0.97, claude-sonnet-5-5, $0.021)
+  [3/454] PSA-FILE-001 frontend/src/assets/i18n/bg_BG.json:169: false_positive (0.97, claude-sonnet-5-5, $0.023)
+  [4/454] PSA-FILE-001 frontend/src/assets/i18n/ca_ES.json:10: false_positive (0.97, claude-sonnet-5-5, $0.007)
+  [5/454] PSA-FILE-001 frontend/src/assets/i18n/ca_ES.json:100: false_positive (0.98, claude-sonnet-5-5, $0.007)
+  [6/454] PSA-FILE-001 frontend/src/assets/i18n/cs_CZ.json:11: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [7/454] PSA-FILE-001 frontend/src/assets/i18n/cs_CZ.json:27: false_positive (0.96, claude-sonnet-5-5, $0.008)
+  [8/454] PSA-FILE-001 frontend/src/assets/i18n/cs_CZ.json:100: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [9/454] PSA-FILE-001 frontend/src/assets/i18n/cs_CZ.json:157: false_positive (0.98, claude-sonnet-5-5, $0.013)
+  [10/454] PSA-FILE-001 frontend/src/assets/i18n/cs_CZ.json:158: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [11/454] PSA-FILE-001 frontend/src/assets/i18n/cs_CZ.json:300: false_positive (0.98, claude-sonnet-5-5, $0.009)
+  [12/454] PSA-FILE-001 frontend/src/assets/i18n/da_DK.json:11: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [13/454] PSA-FILE-001 frontend/src/assets/i18n/da_DK.json:27: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [14/454] PSA-FILE-001 frontend/src/assets/i18n/da_DK.json:28: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [15/454] PSA-FILE-001 frontend/src/assets/i18n/da_DK.json:30: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [16/454] PSA-FILE-001 frontend/src/assets/i18n/de_CH.json:29: false_positive (0.98, claude-sonnet-5-5, $0.013)
+  [17/454] PSA-FILE-001 frontend/src/assets/i18n/de_CH.json:102: false_positive (0.98, claude-sonnet-5-5, $0.013)
+  [18/454] PSA-FILE-001 frontend/src/assets/i18n/de_CH.json:169: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [20/454] PSA-FILE-001 frontend/src/assets/i18n/de_CH.json:513: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [19/454] PSA-FILE-001 frontend/src/assets/i18n/de_CH.json:188: false_positive (0.96, claude-sonnet-5-5, $0.017)
+  [21/454] PSA-FILE-001 frontend/src/assets/i18n/de_DE.json:513: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [22/454] PSA-FILE-001 frontend/src/assets/i18n/el_GR.json:158: false_positive (0.97, claude-sonnet-5-5, $0.016)
+  [23/454] PSA-FILE-001 frontend/src/assets/i18n/el_GR.json:221: false_positive (0.97, claude-sonnet-5-5, $0.017)
+  [24/454] PSA-FILE-001 frontend/src/assets/i18n/es_ES.json:10: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [25/454] PSA-FILE-001 frontend/src/assets/i18n/es_ES.json:100: false_positive (0.98, claude-sonnet-5-5, $0.013)
+  [27/454] PSA-FILE-001 frontend/src/assets/i18n/fa_IR.json:30: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [26/454] PSA-FILE-001 frontend/src/assets/i18n/es_ES.json:221: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [28/454] PSA-FILE-001 frontend/src/assets/i18n/fi_FI.json:200: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [30/454] PSA-FILE-001 frontend/src/assets/i18n/fr_FR.json:8: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [29/454] PSA-FILE-001 frontend/src/assets/i18n/fi_FI.json:224: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [31/454] PSA-FILE-001 frontend/src/assets/i18n/fr_FR.json:29: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [32/454] PSA-FILE-001 frontend/src/assets/i18n/it_IT.json:301: false_positive (0.98, claude-sonnet-5-5, $0.013)
+  [33/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:8: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [34/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:11: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [35/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:27: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [36/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:29: false_positive (0.96, claude-sonnet-5-5, $0.016)
+  [37/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:30: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [38/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:98: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [39/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:99: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [41/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:101: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [40/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:100: false_positive (0.98, claude-sonnet-5-5, $0.015)
+  [42/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:102: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [43/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:157: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [44/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:158: false_positive (0.96, claude-sonnet-5-5, $0.014)
+  [45/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:200: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [46/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:221: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [47/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:222: false_positive (0.97, claude-sonnet-5-5, $0.010)
+  [48/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:224: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [49/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:300: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [50/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:301: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [51/454] PSA-FILE-001 frontend/src/assets/i18n/ja_JP.json:353: false_positive (0.97, claude-sonnet-5-5, $0.010)
+  [52/454] PSA-FILE-001 frontend/src/assets/i18n/lv_LV.json:100: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [53/454] PSA-FILE-001 frontend/src/assets/i18n/my_MM.json:8: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [54/454] PSA-FILE-001 frontend/src/assets/i18n/my_MM.json:27: false_positive (0.97, claude-sonnet-5-5, $0.016)
+  [55/454] PSA-FILE-001 frontend/src/assets/i18n/my_MM.json:28: false_positive (0.97, claude-sonnet-5-5, $0.016)
+  [56/454] PSA-FILE-001 frontend/src/assets/i18n/my_MM.json:29: false_positive (0.97, claude-sonnet-5-5, $0.010)
+  [57/454] PSA-FILE-001 frontend/src/assets/i18n/my_MM.json:98: false_positive (0.97, claude-sonnet-5-5, $0.011)
+  [59/454] PSA-FILE-001 frontend/src/assets/i18n/nl_NL.json:10: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [58/454] PSA-FILE-001 frontend/src/assets/i18n/my_MM.json:99: false_positive (0.97, claude-sonnet-5-5, $0.017)
+  [60/454] PSA-FILE-001 frontend/src/assets/i18n/nl_NL.json:11: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [62/454] PSA-FILE-001 frontend/src/assets/i18n/nl_NL.json:30: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [61/454] PSA-FILE-001 frontend/src/assets/i18n/nl_NL.json:29: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [63/454] PSA-FILE-001 frontend/src/assets/i18n/nl_NL.json:157: false_positive (0.98, claude-sonnet-5-5, $0.013)
+  [64/454] PSA-FILE-001 frontend/src/assets/i18n/nl_NL.json:158: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [65/454] PSA-FILE-001 frontend/src/assets/i18n/no_NO.json:188: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [66/454] PSA-FILE-001 frontend/src/assets/i18n/pl_PL.json:100: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [68/454] PSA-FILE-001 frontend/src/assets/i18n/pl_PL.json:158: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [67/454] PSA-FILE-001 frontend/src/assets/i18n/pl_PL.json:157: false_positive (0.98, claude-sonnet-5-5, $0.013)
+  [69/454] PSA-FILE-001 frontend/src/assets/i18n/pl_PL.json:169: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [70/454] PSA-FILE-001 frontend/src/assets/i18n/pl_PL.json:221: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [71/454] PSA-FILE-001 frontend/src/assets/i18n/pt_BR.json:102: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [72/454] PSA-FILE-001 frontend/src/assets/i18n/pt_BR.json:221: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [74/454] PSA-FILE-001 frontend/src/assets/i18n/pt_PT.json:221: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [73/454] PSA-FILE-001 frontend/src/assets/i18n/pt_PT.json:158: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [75/454] PSA-FILE-001 frontend/src/assets/i18n/ro_RO.json:200: false_positive (0.98, claude-sonnet-5-5, $0.013)
+  [76/454] PSA-FILE-001 frontend/src/assets/i18n/ro_RO.json:221: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [77/454] PSA-FILE-001 frontend/src/assets/i18n/ro_RO.json:513: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [78/454] PSA-FILE-001 frontend/src/assets/i18n/ru_RU.json:8: false_positive (0.98, claude-sonnet-5-5, $0.009)
+  [79/454] PSA-FILE-001 frontend/src/assets/i18n/ru_RU.json:27: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [80/454] PSA-FILE-001 frontend/src/assets/i18n/ru_RU.json:98: false_positive (0.97, claude-sonnet-5-5, $0.010)
+  [81/454] PSA-FILE-001 frontend/src/assets/i18n/ru_RU.json:99: false_positive (0.98, claude-sonnet-5-5, $0.016)
+  [82/454] PSA-FILE-001 frontend/src/assets/i18n/ru_RU.json:222: false_positive (0.97, claude-sonnet-5-5, $0.011)
+  [83/454] PSA-FILE-001 frontend/src/assets/i18n/sv_SE.json:10: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [85/454] PSA-FILE-001 frontend/src/assets/i18n/sv_SE.json:29: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [84/454] PSA-FILE-001 frontend/src/assets/i18n/sv_SE.json:28: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [86/454] PSA-FILE-001 frontend/src/assets/i18n/sv_SE.json:102: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [87/454] PSA-FILE-001 frontend/src/assets/i18n/sv_SE.json:169: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [89/454] PSA-FILE-001 frontend/src/assets/i18n/sv_SE.json:221: false_positive (0.98, claude-sonnet-5-5, $0.008)
+  [88/454] PSA-FILE-001 frontend/src/assets/i18n/sv_SE.json:188: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [91/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:10: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [90/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:8: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [92/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:11: false_positive (0.97, claude-sonnet-5-5, $0.010)
+  [94/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:28: false_positive (0.97, claude-sonnet-5-5, $0.010)
+  [93/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:27: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [95/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:29: false_positive (0.97, claude-sonnet-5-5, $0.017)
+  [96/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:30: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [97/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:97: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [98/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:98: false_positive (0.97, claude-sonnet-5-5, $0.010)
+  [99/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:99: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [100/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:100: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [101/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:101: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [102/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:102: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [103/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:157: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [104/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:158: false_positive (0.97, claude-sonnet-5-5, $0.016)
+  [105/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:169: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [106/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:221: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [108/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:301: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [107/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:300: false_positive (0.97, claude-sonnet-5-5, $0.016)
+  [109/454] PSA-FILE-001 frontend/src/assets/i18n/th_TH.json:353: false_positive (0.97, claude-sonnet-5-5, $0.016)
+  [111/454] PSA-FILE-001 frontend/src/assets/i18n/tr_TR.json:224: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [110/454] PSA-FILE-001 frontend/src/assets/i18n/tlh_AA.json:11: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [112/454] PSA-FILE-001 frontend/src/assets/i18n/zh_CN.json:27: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [113/454] PSA-FILE-001 frontend/src/assets/i18n/zh_CN.json:28: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [114/454] PSA-FILE-001 frontend/src/assets/i18n/zh_CN.json:98: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [115/454] PSA-FILE-001 frontend/src/assets/i18n/zh_CN.json:99: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [116/454] PSA-FILE-001 frontend/src/assets/i18n/zh_CN.json:200: false_positive (0.96, claude-sonnet-5-5, $0.008)
+  [117/454] PSA-FILE-001 frontend/src/assets/i18n/zh_CN.json:222: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [118/454] PSA-FILE-001 frontend/src/assets/i18n/zh_CN.json:224: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [119/454] PSA-FILE-001 frontend/src/assets/i18n/zh_CN.json:353: false_positive (0.97, claude-sonnet-5-5, $0.009)
+  [120/454] PSA-FILE-001 frontend/src/assets/i18n/zh_HK.json:27: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [121/454] PSA-FILE-001 frontend/src/assets/i18n/zh_HK.json:28: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [122/454] PSA-FILE-001 frontend/src/assets/i18n/zh_HK.json:98: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [123/454] PSA-FILE-001 frontend/src/assets/i18n/zh_HK.json:99: false_positive (0.97, claude-sonnet-5-5, $0.014)
+  [124/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:8: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [125/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:27: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [126/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:98: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [127/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:99: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [128/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:102: false_positive (0.97, claude-sonnet-5-5, $0.015)
+  [129/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:221: false_positive (0.98, claude-sonnet-5-5, $0.014)
+  [130/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:222: false_positive (0.97, claude-sonnet-5-5, $0.008)
+  [131/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:224: false_positive (0.97, claude-sonnet-5-5, $0.013)
+  [132/454] PSA-FILE-001 frontend/src/assets/i18n/zh_TW.json:353: false_positive (0.96, claude-sonnet-5-5, $0.010)
+  [133/454] PSA-FILE-001 infrastructure/terraform/networking.tf:171: true_positive (0.70, claude-sonnet-5-5, $0.018)
+  [134/454] PSA-FILE-001 lib/insecurity.ts:21: true_positive (0.85, claude-sonnet-5-5, $0.014)
+  [135/454] PSA-FILE-001 terraform/networking.tf:171: true_positive (0.75, claude-sonnet-5-5, $0.016)
+  [136/454] PSA-FILE-002 Dockerfile:23: true_positive (0.85, claude-sonnet-5-5, $0.014)
+  [138/454] PSA-FILE-006 infrastructure/terraform/networking.tf:79: false_positive (0.90, claude-sonnet-5-5, $0.012)
+  [137/454] PSA-FILE-006 infrastructure/terraform/networking.tf:72: false_positive (0.70, claude-sonnet-5-5, $0.020)
+  [139/454] PSA-FILE-006 infrastructure/terraform/networking.tf:86: false_positive (0.92, claude-sonnet-5-5, $0.012)
+  [140/454] PSA-FILE-006 infrastructure/terraform/networking.tf:112: false_positive (0.90, claude-sonnet-5-5, $0.012)
+  [141/454] PSA-FILE-006 infrastructure/terraform/networking.tf:239: false_positive (0.92, claude-sonnet-5-5, $0.011)
+  [142/454] PSA-FILE-006 terraform/networking.tf:72: false_positive (0.85, claude-sonnet-5-5, $0.013)
+  [143/454] PSA-FILE-006 terraform/networking.tf:79: false_positive (0.90, claude-sonnet-5-5, $0.011)
+  [144/454] PSA-FILE-006 terraform/networking.tf:86: false_positive (0.93, claude-sonnet-5-5, $0.011)
+  [145/454] PSA-FILE-006 terraform/networking.tf:112: false_positive (0.90, claude-sonnet-5-5, $0.011)
+  [146/454] PSA-FILE-006 terraform/networking.tf:239: false_positive (0.90, claude-sonnet-5-5, $0.011)
+  [147/454] PSA-FILE-007 frontend/package-lock.json:4745: false_positive (0.65, claude-sonnet-5-5, $0.011)
+  [148/454] PSA-FILE-007 frontend/package-lock.json:5849: true_positive (0.70, claude-sonnet-5-5, $0.012)
+  [149/454] PSA-FILE-007 frontend/package-lock.json:5900: true_positive (0.65, claude-sonnet-5-5, $0.015)
+  [150/454] PSA-FILE-007 frontend/package-lock.json:6064: true_positive (0.70, claude-sonnet-5-5, $0.015)
+  [151/454] PSA-FILE-007 frontend/package-lock.json:6103: true_positive (0.70, claude-sonnet-5-5, $0.017)
+  [152/454] PSA-FILE-007 frontend/package-lock.json:6705: true_positive (0.70, claude-sonnet-5-5, $0.015)
+  [153/454] PSA-FILE-007 frontend/package-lock.json:7941: true_positive (0.60, claude-sonnet-5-5, $0.012)
+  [154/454] PSA-FILE-007 frontend/package-lock.json:10261: true_positive (0.70, claude-sonnet-5-5, $0.016)
+  [155/454] PSA-FILE-007 frontend/package-lock.json:10558: true_positive (0.60, claude-sonnet-5-5, $0.016)
+  [156/454] PSA-FILE-007 package-lock.json:530: true_positive (0.70, claude-sonnet-5-5, $0.017)
+  [157/454] PSA-FILE-007 package-lock.json:1236: true_positive (0.70, claude-sonnet-5-5, $0.013)
+  [158/454] PSA-FILE-007 package-lock.json:1298: true_positive (0.70, claude-sonnet-5-5, $0.015)
+  [159/454] PSA-FILE-007 package-lock.json:2183: true_positive (0.75, claude-sonnet-5-5, $0.015)
+  [160/454] PSA-FILE-007 package-lock.json:2828: true_positive (0.60, claude-sonnet-5-5, $0.013)
+  [161/454] PSA-FILE-007 package-lock.json:2855: true_positive (0.70, claude-sonnet-5-5, $0.013)
+  [162/454] PSA-FILE-007 package-lock.json:3469: true_positive (0.70, claude-sonnet-5-5, $0.016)
+  [163/454] PSA-FILE-007 package-lock.json:3498: true_positive (0.70, claude-sonnet-5-5, $0.015)
+  [164/454] PSA-FILE-007 package-lock.json:3544: true_positive (0.65, claude-sonnet-5-5, $0.016)
+  [165/454] PSA-FILE-007 package-lock.json:3566: true_positive (0.60, claude-sonnet-5-5, $0.013)
+  [166/454] PSA-FILE-007 package-lock.json:3872: true_positive (0.70, claude-sonnet-5-5, $0.017)
+  [167/454] PSA-FILE-007 package-lock.json:4188: true_positive (0.70, claude-sonnet-5-5, $0.017)
+  [168/454] PSA-FILE-007 package-lock.json:4326: true_positive (0.70, claude-sonnet-5-5, $0.013)
+  [170/454] PSA-FILE-007 package-lock.json:4958: true_positive (0.80, claude-sonnet-5-5, $0.015)
+  [169/454] PSA-FILE-007 package-lock.json:4339: true_positive (0.70, claude-sonnet-5-5, $0.017)
+  [171/454] PSA-FILE-007 package-lock.json:6006: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [173/454] PSA-FILE-007 package-lock.json:6023: true_positive (0.80, claude-sonnet-5-5, $0.015)
+  [172/454] PSA-FILE-007 package-lock.json:6015: true_positive (0.85, claude-sonnet-5-5, $0.021)
+  [174/454] PSA-FILE-007 package-lock.json:6086: true_positive (0.70, claude-sonnet-5-5, $0.016)
+  [177/454] PSA-FILE-007 package-lock.json:6681: true_positive (0.70, claude-sonnet-5-5, $0.013)
+  [175/454] PSA-FILE-007 package-lock.json:6141: true_positive (0.75, claude-sonnet-5-5, $0.018)
+  [178/454] PSA-FILE-007 package-lock.json:6690: true_positive (0.60, claude-sonnet-5-5, $0.013)
+  [179/454] PSA-FILE-007 package-lock.json:6764: true_positive (0.70, claude-sonnet-5-5, $0.015)
+  [176/454] PSA-FILE-007 package-lock.json:6650: false_positive (0.70, claude-opus-5-5, escalated, $0.080)
+  [181/454] PSA-FILE-007 package-lock.json:7217: true_positive (0.70, claude-sonnet-5-5, $0.014)
+  [180/454] PSA-FILE-007 package-lock.json:6893: true_positive (0.85, claude-sonnet-5-5, $0.029)
+  [182/454] PSA-FILE-007 package-lock.json:7891: true_positive (0.70, claude-sonnet-5-5, $0.015)
+  [183/454] PSA-FILE-007 package-lock.json:7968: true_positive (0.90, claude-sonnet-5-5, $0.020)
+  [185/454] PSA-FILE-007 package-lock.json:8421: true_positive (0.80, claude-sonnet-5-5, $0.017)
+  [184/454] PSA-FILE-007 package-lock.json:8018: true_positive (0.70, claude-sonnet-5-5, $0.019)
+  [186/454] PSA-FILE-007 package-lock.json:8484: true_positive (0.70, claude-sonnet-5-5, $0.015)
+  [187/454] PSA-FILE-007 package-lock.json:8724: true_positive (0.70, claude-sonnet-5-5, $0.014)
+  [188/454] PSA-FILE-007 package-lock.json:8747: true_positive (0.70, claude-sonnet-5-5, $0.016)
+  [189/454] PSA-FILE-007 package-lock.json:8769: true_positive (0.80, claude-sonnet-5-5, $0.023)
+  [190/454] PSA-FILE-007 package-lock.json:9090: true_positive (0.85, claude-sonnet-5-5, $0.019)
+  [192/454] PSA-FILE-007 package-lock.json:10106: true_positive (0.75, claude-sonnet-5-5, $0.015)
+  [193/454] PSA-FILE-007 package-lock.json:10389: true_positive (0.72, claude-sonnet-5-5, $0.014)
+  [191/454] PSA-FILE-007 package-lock.json:9245: false_positive (0.75, claude-opus-5-5, escalated, $0.045)
+  [194/454] PSA-FILE-007 package-lock.json:10951: true_positive (0.80, claude-sonnet-5-5, $0.020)
+  [195/454] PSA-FILE-007 package-lock.json:10989: true_positive (0.80, claude-sonnet-5-5, $0.021)
+  [196/454] PSA-FILE-007 package-lock.json:12084: true_positive (0.70, claude-sonnet-5-5, $0.019)
+  [197/454] PSA-FILE-007 package-lock.json:12633: true_positive (0.60, claude-sonnet-5-5, $0.014)
+  [198/454] PSA-FILE-007 package-lock.json:13105: true_positive (0.75, claude-sonnet-5-5, $0.013)
+  [200/454] PSA-FILE-007 package-lock.json:13688: true_positive (0.70, claude-sonnet-5-5, $0.012)
+  [201/454] PSA-FILE-007 package-lock.json:13923: needs_review (0.50, claude-opus-5-5, escalated, $0.062)
+  [199/454] PSA-FILE-007 package-lock.json:13271: needs_review (0.60, claude-opus-5-5, escalated, $0.076)
+  [202/454] PSA-GHA-012 .github/workflows/update-challenges-ebook.yml:26: false_positive (0.90, claude-opus-5-5, $0.075)
+  [203/454] PSA-GHA-012 .github/workflows/update-challenges-ebook.yml:31: false_positive (0.88, claude-opus-5-5, $0.045)
+  [204/454] PSA-GHA-012 .github/workflows/update-challenges-www-legacy.yml:28: false_positive (0.90, claude-opus-5-5, $0.052)
+  [205/454] PSA-GHA-012 .github/workflows/update-challenges-www-legacy.yml:37: false_positive (0.85, claude-opus-5-5, $0.047)
+  [206/454] PSA-GHA-012 .github/workflows/update-challenges-www.yml:29: false_positive (0.85, claude-opus-5-5, $0.048)
+  [207/454] PSA-GHA-012 .github/workflows/update-challenges-www.yml:38: false_positive (0.90, claude-opus-5-5, $0.055)
+  [208/454] PSA-GHA-012 .github/workflows/update-challenges-www.yml:47: false_positive (0.88, claude-opus-5-5, $0.049)
+  [209/454] PSA-GHA-020 .github/workflows/rebase.yml:10: true_positive (0.60, claude-sonnet-5-5, $0.016)
+  [210/454] PSA-GHA-031 .github/workflows/ci.yml:198: true_positive (0.93, claude-sonnet-5-5, $0.013)
+  [211/454] PSA-GHA-031 .github/workflows/codeql-analysis.yml:23: true_positive (0.90, claude-sonnet-5-5, $0.014)
+  [212/454] PSA-GHA-031 .github/workflows/codeql-analysis.yml:34: true_positive (0.90, claude-sonnet-5-5, $0.013)
+  [213/454] PSA-GHA-031 .github/workflows/codeql-analysis.yml:36: true_positive (0.90, claude-sonnet-5-5, $0.013)
+  [214/454] PSA-GHA-031 .github/workflows/image_actions.yml:30: true_positive (0.90, claude-sonnet-5-5, $0.015)
+  [215/454] PSA-GHA-031 .github/workflows/image_actions.yml:33: true_positive (0.90, claude-sonnet-5-5, $0.014)
+  [216/454] PSA-GHA-031 .github/workflows/image_actions.yml:42: true_positive (0.90, claude-sonnet-5-5, $0.013)
+  [217/454] PSA-JS-008 data/static/codefixes/loginAdminChallenge_1.ts:15: false_positive (0.95, claude-opus-5-5, $0.052)
+  [218/454] PSA-JS-008 data/static/codefixes/loginBenderChallenge_1.ts:15: false_positive (0.93, claude-opus-5-5, $0.056)
+  [219/454] PSA-JS-008 data/static/codefixes/loginJimChallenge_4.ts:15: false_positive (0.93, claude-opus-5-5, $0.058)
+  [222/454] PSA-JS-017 routes/fileServer.ts:32: true_positive (0.62, claude-sonnet-5-5, $0.024)
+  [220/454] PSA-JS-015 lib/utils.ts:41: false_positive (0.90, claude-opus-5-5, $0.043)
+  [221/454] PSA-JS-015 server.ts:259: false_positive (0.85, claude-opus-5-5, $0.053)
+  [224/454] PSA-JS-017 routes/logfileServer.ts:14: false_positive (0.70, claude-sonnet-5-5, $0.014)
+  [223/454] PSA-JS-017 routes/keyServer.ts:14: true_positive (0.70, claude-sonnet-5-5, $0.023)
+  [226/454] PSA-JS-017 routes/quarantineServer.ts:14: false_positive (0.80, claude-sonnet-5-5, $0.015)
+  [225/454] PSA-JS-017 routes/profileImageUrlUpload.ts:29: false_positive (0.90, claude-sonnet-5-5, $0.037)
+  [227/454] PSA-JS-017 routes/vulnCodeFixes.ts:83: false_positive (0.85, claude-sonnet-5-5, $0.023)
+  [228/454] PSA-JS-017 routes/vulnCodeSnippet.ts:89: false_positive (0.90, claude-sonnet-5-5, $0.022)
+  [229/454] PSA-JS-017 routes/vulnCodeSnippet.ts:90: false_positive (0.90, claude-sonnet-5-5, $0.021)
+  [230/454] PSA-JS-033 data/static/codefixes/localXssChallenge_3.ts:6: false_positive (0.75, claude-sonnet-5-5, $0.017)
+  [231/454] PSA-JS-033 data/static/codefixes/localXssChallenge_4.ts:6: false_positive (0.75, claude-sonnet-5-5, $0.014)
+  [232/454] PSA-JS-033 frontend/src/app/search-result/search-result.component.ts:146: true_positive (0.90, claude-sonnet-5-5, $0.018)
+  [233/454] PSA-JS-035 routes/likeProductReviews.ts:25: true_positive (0.90, claude-sonnet-5-5, $0.015)
+  [234/454] PSA-JS-035 routes/likeProductReviews.ts:36: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [235/454] PSA-JS-035 routes/likeProductReviews.ts:43: true_positive (0.92, claude-sonnet-5-5, $0.016)
+  [236/454] PSA-JS-035 routes/likeProductReviews.ts:51: true_positive (0.92, claude-sonnet-5-5, $0.014)
+  [237/454] PSA-JS-035 routes/login.ts:34: true_positive (0.96, claude-sonnet-5-5, $0.013)
+  [238/454] PSA-JS-035 routes/search.ts:23: true_positive (0.95, claude-sonnet-5-5, $0.017)
+  [239/454] PSA-JS-035 routes/updateProductReviews.ts:18: true_positive (0.93, claude-sonnet-5-5, $0.013)
+  [240/454] PSA-JS-036 routes/chat.ts:150: false_positive (0.93, claude-sonnet-5-5, $0.012)
+  [241/454] PSA-JS-036 routes/showProductReviews.ts:36: true_positive (0.88, claude-sonnet-5-5, $0.017)
+  [242/454] PSA-JS-036 routes/trackOrder.ts:18: true_positive (0.85, claude-sonnet-5-5, $0.019)
+  [245/454] PSA-JS-044 lib/antiCheat.ts:188: false_positive (0.90, claude-sonnet-5-5, $0.037)
+  [243/454] PSA-JS-044 lib/accuracy.ts:71: false_positive (0.85, claude-sonnet-5-5, $0.046)
+  [244/454] PSA-JS-044 lib/accuracy.ts:72: false_positive (0.85, claude-sonnet-5-5, $0.044)
+  [246/454] PSA-JS-051 data/static/codefixes/localXssChallenge_3.ts:6: false_positive (0.72, claude-sonnet-5-5, $0.014)
+  [247/454] PSA-JS-051 data/static/codefixes/localXssChallenge_4.ts:6: false_positive (0.80, claude-sonnet-5-5, $0.014)
+  [248/454] PSA-JS-051 frontend/src/app/search-result/search-result.component.ts:146: true_positive (0.96, claude-sonnet-5-5, $0.021)
+  [250/454] PSA-JS-052 routes/likeProductReviews.ts:36: true_positive (0.90, claude-sonnet-5-5, $0.014)
+  [249/454] PSA-JS-052 routes/likeProductReviews.ts:25: true_positive (0.90, claude-sonnet-5-5, $0.015)
+  [251/454] PSA-JS-052 routes/likeProductReviews.ts:43: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [253/454] PSA-JS-052 routes/login.ts:34: true_positive (0.96, claude-sonnet-5-5, $0.013)
+  [252/454] PSA-JS-052 routes/likeProductReviews.ts:51: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [254/454] PSA-JS-052 routes/search.ts:23: true_positive (0.96, claude-sonnet-5-5, $0.017)
+  [256/454] PSA-JS-053 routes/chat.ts:150: false_positive (0.93, claude-sonnet-5-5, $0.011)
+  [255/454] PSA-JS-052 routes/updateProductReviews.ts:18: true_positive (0.93, claude-sonnet-5-5, $0.014)
+  [257/454] PSA-JS-053 routes/showProductReviews.ts:36: true_positive (0.90, claude-sonnet-5-5, $0.017)
+  [258/454] PSA-JS-053 routes/trackOrder.ts:18: true_positive (0.88, claude-sonnet-5-5, $0.019)
+  [259/454] PSA-JS-056 lib/accuracy.ts:71: false_positive (0.85, claude-sonnet-5-5, $0.038)
+  [260/454] PSA-JS-056 lib/accuracy.ts:72: false_positive (0.85, claude-sonnet-5-5, $0.041)
+  [261/454] PSA-JS-056 lib/antiCheat.ts:188: false_positive (0.93, claude-sonnet-5-5, $0.036)
+  [262/454] PSA-JS-059 lib/challengeUtils.ts:99: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [263/454] PSA-JS-072 lib/insecurity.ts:181: true_positive (0.70, claude-sonnet-5-5, $0.031)
+  [264/454] PSA-JS-072 routes/checkKeys.ts:30: true_positive (0.70, claude-sonnet-5-5, $0.031)
+  [266/454] PSA-JS-072 routes/createProductReviews.ts:32: true_positive (0.85, claude-sonnet-5-5, $0.018)
+  [267/454] PSA-JS-072 routes/likeProductReviews.ts:56: true_positive (0.80, claude-sonnet-5-5, $0.015)
+  [265/454] PSA-JS-072 routes/checkKeys.ts:39: false_positive (0.85, claude-opus-5-5, $0.061)
+  [268/454] PSA-JS-072 routes/nftMint.ts:33: true_positive (0.75, claude-sonnet-5-5, $0.017)
+  [269/454] PSA-JS-072 routes/nftMint.ts:50: true_positive (0.75, claude-sonnet-5-5, $0.019)
+  [270/454] PSA-JS-072 routes/vulnCodeSnippet.ts:52: true_positive (0.75, claude-sonnet-5-5, $0.022)
+  [271/454] PSA-JS-072 routes/vulnCodeSnippet.ts:81: true_positive (0.70, claude-sonnet-5-5, $0.028)
+  [272/454] PSA-JS-072 routes/web3Wallet.ts:36: true_positive (0.75, claude-sonnet-5-5, $0.020)
+  [273/454] PSA-JS-074 lib/antiCheat.ts:105: false_positive (0.95, claude-opus-5-5, $0.140)
+  [275/454] PSA-JS-080 routes/vulnCodeFixes.ts:42: true_positive (0.80, claude-sonnet-5-5, $0.025)
+  [276/454] PSA-JS-084 data/datacreator.ts:365: false_positive (0.96, claude-sonnet-5-5, $0.010)
+  [277/454] PSA-JS-084 data/datacreator.ts:369: false_positive (0.96, claude-sonnet-5-5, $0.010)
+  [278/454] PSA-JS-084 frontend/src/hacking-instructor/challenges/passwordStrength.ts:20: false_positive (0.96, claude-sonnet-5-5, $0.009)
+  [279/454] PSA-JS-084 frontend/src/hacking-instructor/challenges/passwordStrength.ts:41: false_positive (0.96, claude-sonnet-5-5, $0.010)
+  [274/454] PSA-JS-080 lib/accuracy.ts:68: false_positive (0.90, claude-opus-5-5, $0.118)
+  [280/454] PSA-JS-084 frontend/src/hacking-instructor/challenges/passwordStrength.ts:52: false_positive (0.97, claude-sonnet-5-5, $0.010)
+  [281/454] PSA-JS-084 frontend/src/hacking-instructor/challenges/passwordStrength.ts:64: false_positive (0.95, claude-sonnet-5-5, $0.017)
+  [283/454] PSA-JS-084 frontend/src/hacking-instructor/challenges/passwordStrength.ts:76: false_positive (0.95, claude-sonnet-5-5, $0.017)
+  [282/454] PSA-JS-084 frontend/src/hacking-instructor/challenges/passwordStrength.ts:70: false_positive (0.95, claude-sonnet-5-5, $0.017)
+  [284/454] PSA-JS-084 frontend/src/hacking-instructor/challenges/passwordStrength.ts:77: false_positive (0.95, claude-sonnet-5-5, $0.010)
+  [285/454] PSA-JS-084 lib/insecurity.ts:20: false_positive (0.85, claude-sonnet-5-5, $0.013)
+  [286/454] PSA-JS-084 lib/insecurity.ts:21: true_positive (0.90, claude-sonnet-5-5, $0.015)
+  [287/454] PSA-JS-084 lib/insecurity.ts:42: true_positive (0.85, claude-sonnet-5-5, $0.014)
+  [288/454] PSA-JS-084 lib/startup/validateConfig.ts:22: false_positive (0.93, claude-sonnet-5-5, $0.007)
+  [289/454] PSA-JS-084 lib/startup/validateConfig.ts:23: false_positive (0.90, claude-sonnet-5-5, $0.013)
+  [290/454] PSA-JS-089 server.ts:273: true_positive (0.70, claude-sonnet-5-5, $0.021)
+  [291/454] PSA-JS-089 server.ts:293: true_positive (0.70, claude-sonnet-5-5, $0.020)
+  [292/454] PSA-JS-089 server.ts:294: true_positive (0.60, claude-sonnet-5-5, $0.024)
+  [293/454] PSA-JS-089 server.ts:301: true_positive (0.70, claude-sonnet-5-5, $0.020)
+  [294/454] PSA-JS-089 server.ts:306: true_positive (0.70, claude-sonnet-5-5, $0.018)
+  [295/454] PSA-JS-089 server.ts:340: true_positive (0.70, claude-sonnet-5-5, $0.022)
+  [296/454] PSA-JS-089 server.ts:341: true_positive (0.75, claude-sonnet-5-5, $0.019)
+  [297/454] PSA-JS-090 lib/insecurity.ts:188: false_positive (0.85, claude-sonnet-5-5, $0.018)
+  [299/454] PSA-JS-090 routes/verify.ts:118: false_positive (0.88, claude-sonnet-5-5, $0.017)
+  [298/454] PSA-JS-090 routes/fileServer.ts:26: false_positive (0.70, claude-sonnet-5-5, $0.020)
+  [300/454] PSA-JS-092 routes/fileUpload.ts:28: true_positive (0.75, claude-sonnet-5-5, $0.024)
+  [302/454] PSA-JS-098 lib/insecurity.ts:41: true_positive (0.93, claude-sonnet-5-5, $0.026)
+  [301/454] PSA-JS-096 lib/insecurity.ts:41: true_positive (0.90, claude-sonnet-5-5, $0.027)
+  [303/454] PSA-JS-099 lib/insecurity.ts:53: false_positive (0.72, claude-sonnet-5-5, $0.016)
+  [305/454] PSA-JS-103 frontend/src/app/app.guard.ts:35: false_positive (0.82, claude-sonnet-5-5, $0.012)
+  [306/454] PSA-JS-103 frontend/src/app/last-login-ip/last-login-ip.component.ts:35: false_positive (0.82, claude-sonnet-5-5, $0.012)
+  [304/454] PSA-JS-102 server.ts:319: true_positive (0.85, claude-sonnet-5-5, $0.033)
+  [307/454] PSA-JS-103 frontend/src/hacking-instructor/helpers/helpers.ts:186: false_positive (0.92, claude-sonnet-5-5, $0.012)
+  [308/454] PSA-JS-103 lib/utils.ts:163: false_positive (0.85, claude-sonnet-5-5, $0.019)
+  [310/454] PSA-JS-104 frontend/src/app/app.guard.ts:35: false_positive (0.85, claude-sonnet-5-5, $0.015)
+  [309/454] PSA-JS-103 routes/authenticatedUsers.ts:17: false_positive (0.88, claude-sonnet-5-5, $0.025)
+  [311/454] PSA-JS-104 frontend/src/app/last-login-ip/last-login-ip.component.ts:35: false_positive (0.85, claude-sonnet-5-5, $0.013)
+  [312/454] PSA-JS-104 frontend/src/hacking-instructor/helpers/helpers.ts:186: false_positive (0.90, claude-sonnet-5-5, $0.011)
+  [313/454] PSA-JS-104 lib/utils.ts:163: false_positive (0.80, claude-sonnet-5-5, $0.019)
+  [314/454] PSA-JS-104 routes/authenticatedUsers.ts:17: false_positive (0.85, claude-sonnet-5-5, $0.020)
+  [315/454] PSA-JS-134 routes/profileImageUrlUpload.ts:20: true_positive (0.88, claude-sonnet-5-5, $0.018)
+  [316/454] PSA-JS-146 lib/utils.ts:118: false_positive (0.78, claude-sonnet-5-5, $0.029)
+  [317/454] PSA-JS-146 routes/profileImageUrlUpload.ts:24: true_positive (0.95, claude-sonnet-5-5, $0.020)
+  [319/454] PSA-JS-147 routes/profileImageUrlUpload.ts:24: true_positive (0.93, claude-sonnet-5-5, $0.021)
+  [320/454] PSA-JS-159 routes/redirect.ts:18: true_positive (0.96, claude-sonnet-5-5, $0.025)
+  [321/454] PSA-JS-168 lib/insecurity.ts:136: true_positive (0.72, claude-sonnet-5-5, $0.021)
+  [322/454] PSA-JS-168 routes/search.ts:22: true_positive (0.85, claude-sonnet-5-5, $0.018)
+  [318/454] PSA-JS-147 lib/utils.ts:118: false_positive (0.88, claude-opus-5-5, $0.117)
+  [323/454] PSA-JS-168 routes/vulnCodeSnippet.ts:63: true_positive (0.70, claude-sonnet-5-5, $0.025)
+  [325/454] PSA-JS-186 routes/likeProductReviews.ts:25: true_positive (0.92, claude-sonnet-5-5, $0.014)
+  [324/454] PSA-JS-168 routes/vulnCodeSnippet.ts:64: true_positive (0.70, claude-sonnet-5-5, $0.023)
+  [326/454] PSA-JS-186 routes/likeProductReviews.ts:36: true_positive (0.90, claude-sonnet-5-5, $0.014)
+  [327/454] PSA-JS-186 routes/likeProductReviews.ts:43: true_positive (0.88, claude-sonnet-5-5, $0.015)
+  [328/454] PSA-JS-186 routes/likeProductReviews.ts:51: true_positive (0.90, claude-sonnet-5-5, $0.015)
+  [329/454] PSA-JS-186 routes/updateProductReviews.ts:18: true_positive (0.92, claude-sonnet-5-5, $0.014)
+  [331/454] PSA-JS-194 server.ts:339: false_positive (0.80, claude-sonnet-5-5, $0.021)
+  [330/454] PSA-JS-191 server.ts:738: true_positive (0.85, claude-sonnet-5-5, $0.025)
+  [332/454] PSA-JS-194 server.ts:342: false_positive (0.85, claude-sonnet-5-5, $0.015)
+  [333/454] PSA-JS-195 lib/challengeUtils.ts:113: false_positive (0.85, claude-sonnet-5-5, $0.024)
+  [335/454] PSA-JS-195 routes/address.ts:18: false_positive (0.90, claude-sonnet-5-5, $0.028)
+  [334/454] PSA-JS-195 lib/challengeUtils.ts:125: false_positive (0.80, claude-sonnet-5-5, $0.026)
+  [336/454] PSA-JS-195 routes/address.ts:29: false_positive (0.92, claude-sonnet-5-5, $0.034)
+  [337/454] PSA-JS-195 routes/basket.ts:19: true_positive (0.90, claude-sonnet-5-5, $0.021)
+  [338/454] PSA-JS-195 routes/basketItems.ts:68: true_positive (0.80, claude-sonnet-5-5, $0.024)
+  [340/454] PSA-JS-195 routes/captcha.ts:37: false_positive (0.85, claude-sonnet-5-5, $0.012)
+  [339/454] PSA-JS-195 routes/basketItems.ts:88: false_positive (0.90, claude-sonnet-5-5, $0.023)
+  [341/454] PSA-JS-195 routes/coupon.ts:18: true_positive (0.90, claude-sonnet-5-5, $0.017)
+  [342/454] PSA-JS-195 routes/delivery.ts:34: false_positive (0.88, claude-sonnet-5-5, $0.017)
+  [344/454] PSA-JS-195 routes/deluxe.ts:25: false_positive (0.92, claude-sonnet-5-5, $0.020)
+  [343/454] PSA-JS-195 routes/deluxe.ts:19: false_positive (0.90, claude-sonnet-5-5, $0.021)
+  [345/454] PSA-JS-195 routes/deluxe.ts:35: false_positive (0.90, claude-sonnet-5-5, $0.021)
+  [346/454] PSA-JS-195 routes/likeProductReviews.ts:36: false_positive (0.85, claude-sonnet-5-5, $0.014)
+  [347/454] PSA-JS-195 routes/likeProductReviews.ts:51: false_positive (0.85, claude-sonnet-5-5, $0.017)
+  [348/454] PSA-JS-195 routes/order.ts:35: true_positive (0.90, claude-sonnet-5-5, $0.026)
+  [349/454] PSA-JS-195 routes/order.ts:51: true_positive (0.90, claude-sonnet-5-5, $0.025)
+  [350/454] PSA-JS-195 routes/order.ts:125: false_positive (0.88, claude-sonnet-5-5, $0.024)
+  [351/454] PSA-JS-195 routes/order.ts:148: true_positive (0.90, claude-sonnet-5-5, $0.024)
+  [352/454] PSA-JS-195 routes/passkey.ts:190: false_positive (0.80, claude-sonnet-5-5, $0.018)
+  [355/454] PSA-JS-195 routes/resetPassword.ts:35: false_positive (0.80, claude-sonnet-5-5, $0.017)
+  [354/454] PSA-JS-195 routes/payment.ts:70: false_positive (0.92, claude-sonnet-5-5, $0.033)
+  [353/454] PSA-JS-195 routes/payment.ts:41: false_positive (0.93, claude-sonnet-5-5, $0.046)
+  [357/454] PSA-JS-195 routes/updateProductReviews.ts:18: true_positive (0.95, claude-sonnet-5-5, $0.015)
+  [358/454] PSA-JS-195 routes/wallet.ts:12: false_positive (0.90, claude-sonnet-5-5, $0.019)
+  [356/454] PSA-JS-195 routes/securityQuestion.ts:15: true_positive (0.80, claude-sonnet-5-5, $0.026)
+  [359/454] PSA-JS-195 routes/wallet.ts:24: false_positive (0.92, claude-sonnet-5-5, $0.020)
+  [360/454] PSA-JS-196 lib/startup/registerWebsocketEvents.ts:19: false_positive (0.75, claude-sonnet-5-5, $0.016)
+  [361/454] PSA-JS-207 frontend/src/app/app.guard.ts:38: false_positive (0.85, claude-sonnet-5-5, $0.012)
+  [362/454] PSA-JS-207 frontend/src/app/last-login-ip/last-login-ip.component.ts:37: false_positive (0.85, claude-sonnet-5-5, $0.013)
+  [363/454] PSA-JS-207 frontend/src/hacking-instructor/helpers/helpers.ts:187: false_positive (0.90, claude-sonnet-5-5, $0.009)
+  [364/454] PSA-JS-207 routes/authenticatedUsers.ts:20: false_positive (0.85, claude-sonnet-5-5, $0.022)
+  [365/454] PSA-JS-208 server.ts:309: true_positive (0.65, claude-sonnet-5-5, $0.022)
+  [366/454] PSA-JS-208 server.ts:714: true_positive (0.85, claude-sonnet-5-5, $0.019)
+  [367/454] PSA-JS-208 server.ts:720: true_positive (0.90, claude-sonnet-5-5, $0.018)
+  [368/454] PSA-JS-208 server.ts:769: true_positive (0.85, claude-sonnet-5-5, $0.010)
+  [369/454] PSA-JS-211 lib/insecurity.ts:21: true_positive (0.90, claude-sonnet-5-5, $0.013)
+  [370/454] PSA-JS-212 models/user.ts:73: true_positive (0.95, claude-sonnet-5-5, $0.015)
+  [371/454] PSA-JS-212 routes/2fa.ts:107: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [372/454] PSA-JS-212 routes/2fa.ts:152: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [373/454] PSA-JS-212 routes/changePassword.ts:39: true_positive (0.95, claude-sonnet-5-5, $0.015)
+  [374/454] PSA-JS-212 routes/login.ts:34: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [375/454] PSA-JS-213 models/user.ts:73: true_positive (0.93, claude-sonnet-5-5, $0.015)
+  [376/454] PSA-JS-213 routes/2fa.ts:107: true_positive (0.93, claude-sonnet-5-5, $0.017)
+  [377/454] PSA-JS-213 routes/2fa.ts:152: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [378/454] PSA-JS-213 routes/changePassword.ts:39: true_positive (0.95, claude-sonnet-5-5, $0.015)
+  [379/454] PSA-JS-213 routes/login.ts:34: true_positive (0.93, claude-sonnet-5-5, $0.015)
+  [380/454] PSA-JS-214 data/static/codefixes/redirectChallenge_2.ts:15: false_positive (0.80, claude-sonnet-5-5, $0.014)
+  [381/454] PSA-JS-214 data/static/codefixes/redirectCryptoCurrencyChallenge_1.ts:14: false_positive (0.85, claude-sonnet-5-5, $0.021)
+  [382/454] PSA-JS-214 data/static/codefixes/redirectCryptoCurrencyChallenge_2.ts:14: false_positive (0.80, claude-sonnet-5-5, $0.013)
+  [383/454] PSA-JS-214 data/static/codefixes/redirectCryptoCurrencyChallenge_3_correct.ts:12: false_positive (0.80, claude-sonnet-5-5, $0.021)
+  [385/454] PSA-JS-214 lib/insecurity.ts:136: true_positive (0.95, claude-sonnet-5-5, $0.017)
+  [384/454] PSA-JS-214 data/static/codefixes/redirectCryptoCurrencyChallenge_4.ts:14: false_positive (0.85, claude-sonnet-5-5, $0.018)
+  [388/454] PSA-JS-224 lib/insecurity.ts:53: false_positive (0.88, claude-sonnet-5-5, $0.013)
+  [387/454] PSA-JS-224 lib/insecurity.ts:52: true_positive (0.85, claude-sonnet-5-5, $0.021)
+  [386/454] PSA-JS-214 routes/redirect.ts:29: false_positive (0.85, claude-sonnet-5-5, $0.029)
+  [390/454] PSA-JS-224 routes/verify.ts:125: false_positive (0.80, claude-sonnet-5-5, $0.015)
+  [391/454] PSA-JS-226 lib/insecurity.ts:52: false_positive (0.85, claude-sonnet-5-5, $0.019)
+  [389/454] PSA-JS-224 lib/insecurity.ts:189: true_positive (0.90, claude-sonnet-5-5, $0.027)
+  [392/454] PSA-JS-226 lib/insecurity.ts:189: false_positive (0.75, claude-sonnet-5-5, $0.016)
+  [393/454] PSA-JS-226 routes/verify.ts:125: false_positive (0.85, claude-sonnet-5-5, $0.013)
+  [394/454] PSA-JS-231 server.ts:279: false_positive (0.85, claude-opus-5-5, $0.056)
+  [395/454] PSA-JS-232 frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.ts:74: false_positive (0.93, claude-opus-5-5, $0.053)
+  [396/454] PSA-JS-232 frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.ts:123: false_positive (0.90, claude-opus-5-5, $0.048)
+  [397/454] PSA-JS-232 frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.ts:157: false_positive (0.93, claude-opus-5-5, $0.037)
+  [398/454] PSA-JS-232 frontend/src/app/coding-challenge-page/helpers/handle-verdict.ts:39: false_positive (0.93, claude-opus-5-5, $0.053)
+  [399/454] PSA-JS-232 frontend/src/app/faucet/faucet.component.ts:68: false_positive (0.95, claude-opus-5-5, $0.069)
+  [400/454] PSA-JS-232 frontend/src/app/faucet/faucet.component.ts:240: false_positive (0.95, claude-opus-5-5, $0.060)
+  [401/454] PSA-JS-232 frontend/src/app/faucet/faucet.component.ts:241: false_positive (0.95, claude-opus-5-5, $0.058)
+  [402/454] PSA-JS-232 frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts:67: false_positive (0.93, claude-opus-5-5, $0.039)
+  [403/454] PSA-JS-232 frontend/src/app/search-result/search-result.component.ts:202: false_positive (0.90, claude-opus-5-5, $0.040)
+  [404/454] PSA-JS-232 frontend/src/app/sidenav/sidenav.component.ts:169: false_positive (0.90, claude-opus-5-5, $0.039)
+  [406/454] PSA-JS-232 frontend/src/app/wallet-web3/wallet-web3.component.ts:73: false_positive (0.95, claude-opus-5-5, $0.048)
+  [405/454] PSA-JS-232 frontend/src/app/wallet-web3/wallet-web3.component.ts:53: false_positive (0.95, claude-opus-5-5, $0.073)
+  [407/454] PSA-JS-232 frontend/src/app/wallet-web3/wallet-web3.component.ts:91: false_positive (0.95, claude-opus-5-5, $0.051)
+  [408/454] PSA-JS-232 frontend/src/app/wallet-web3/wallet-web3.component.ts:166: false_positive (0.95, claude-opus-5-5, $0.063)
+  [410/454] PSA-JS-232 frontend/src/app/welcome-banner/welcome-banner.component.ts:60: false_positive (0.93, claude-opus-5-5, $0.045)
+  [409/454] PSA-JS-232 frontend/src/app/web3-sandbox/web3-sandbox.component.ts:59: false_positive (0.95, claude-opus-5-5, $0.077)
+  [412/454] PSA-JS-232 lib/challengeUtils.ts:25: true_positive (0.75, claude-sonnet-5-5, $0.022)
+  [411/454] PSA-JS-232 frontend/src/confetti/index.ts:39: false_positive (0.95, claude-opus-5-5, $0.039)
+  [415/454] PSA-JS-232 routes/fileUpload.ts:88: true_positive (0.60, claude-sonnet-5-5, $0.025)
+  [414/454] PSA-JS-232 lib/xml.ts:17: false_positive (0.92, claude-opus-5-5, $0.054)
+  [413/454] PSA-JS-232 lib/startup/restoreOverwrittenFilesWithOriginals.ts:17: false_positive (0.93, claude-opus-5-5, $0.062)
+  [416/454] PSA-JS-232 routes/fileUpload.ts:121: true_positive (0.60, claude-sonnet-5-5, $0.023)
+  [417/454] PSA-JS-232 routes/login.ts:76: true_positive (0.70, claude-sonnet-5-5, $0.025)
+  [418/454] PSA-JS-232 routes/restoreProgress.ts:25: true_positive (0.70, claude-sonnet-5-5, $0.033)
+  [419/454] PSA-JS-232 routes/restoreProgress.ts:30: true_positive (0.70, claude-sonnet-5-5, $0.022)
+  [420/454] PSA-JS-232 routes/search.ts:38: true_positive (0.75, claude-sonnet-5-5, $0.025)
+  [422/454] PSA-JS-232 routes/verify.ts:43: true_positive (0.75, claude-sonnet-5-5, $0.020)
+  [421/454] PSA-JS-232 routes/search.ts:59: true_positive (0.65, claude-sonnet-5-5, $0.026)
+  [423/454] PSA-JS-232 routes/verify.ts:102: true_positive (0.70, claude-sonnet-5-5, $0.022)
+  [424/454] PSA-JS-232 routes/verify.ts:108: true_positive (0.65, claude-sonnet-5-5, $0.021)
+  [425/454] PSA-JS-232 routes/verify.ts:153: true_positive (0.75, claude-sonnet-5-5, $0.022)
+  [426/454] PSA-JS-232 routes/verify.ts:164: true_positive (0.80, claude-sonnet-5-5, $0.024)
+  [427/454] PSA-JS-232 routes/verify.ts:228: true_positive (0.60, claude-sonnet-5-5, $0.019)
+  [428/454] PSA-JS-232 routes/verify.ts:238: true_positive (0.75, claude-sonnet-5-5, $0.018)
+  [429/454] PSA-JS-250 routes/chat.ts:207: true_positive (0.80, claude-sonnet-5-5, $0.025)
+  [430/454] PSA-JS-270 server.ts:271: true_positive (0.85, claude-sonnet-5-5, $0.020)
+  [431/454] PSA-JS-270 server.ts:292: true_positive (0.85, claude-sonnet-5-5, $0.018)
+  [432/454] PSA-JS-270 server.ts:296: true_positive (0.85, claude-sonnet-5-5, $0.017)
+  [433/454] PSA-JS-270 server.ts:300: true_positive (0.90, claude-sonnet-5-5, $0.016)
+  [434/454] PSA-JS-270 server.ts:304: true_positive (0.90, claude-sonnet-5-5, $0.016)
+  [436/454] PSA-JS-272 data/static/codefixes/restfulXssChallenge_3.ts:48: true_positive (0.80, claude-sonnet-5-5, $0.017)
+  [435/454] PSA-JS-271 server.ts:376: true_positive (0.65, claude-sonnet-5-5, $0.018)
+  [439/454] PSA-JS-272 frontend/src/app/administration/administration.component.ts:74: true_positive (0.88, claude-sonnet-5-5, $0.013)
+  [438/454] PSA-JS-272 frontend/src/app/about/about.component.ts:120: true_positive (0.90, claude-sonnet-5-5, $0.017)
+  [437/454] PSA-JS-272 data/static/codefixes/restfulXssChallenge_4.ts:48: false_positive (0.93, claude-opus-5-5, $0.054)
+  [440/454] PSA-JS-272 frontend/src/app/administration/administration.component.ts:92: true_positive (0.85, claude-sonnet-5-5, $0.014)
+  [443/454] PSA-JS-272 frontend/src/app/score-board/score-board.component.ts:103: false_positive (0.72, claude-sonnet-5-5, $0.013)
+  [442/454] PSA-JS-272 frontend/src/app/last-login-ip/last-login-ip.component.ts:40: false_positive (0.72, claude-sonnet-5-5, $0.029)
+  [444/454] PSA-JS-272 frontend/src/app/search-result/search-result.component.ts:113: true_positive (0.90, claude-sonnet-5-5, $0.018)
+  [441/454] PSA-JS-272 frontend/src/app/data-export/data-export.component.ts:58: false_positive (0.90, claude-opus-5-5, $0.070)
+  [446/454] PSA-JS-273 routes/passkey.ts:222: true_positive (0.93, claude-sonnet-5-5, $0.023)
+  [445/454] PSA-JS-272 frontend/src/app/track-result/track-result.component.ts:49: true_positive (0.80, claude-sonnet-5-5, $0.018)
+  [447/454] PSA-JS-274 routes/chat.ts:185: true_positive (0.90, claude-sonnet-5-5, $0.026)
+  [448/454] PSA-JS-275 data/static/codefixes/passkeySignatureChallenge_1.ts:46: false_positive (0.85, claude-sonnet-5-5, $0.016)
+  [449/454] PSA-JS-275 data/static/codefixes/passkeySignatureChallenge_2.ts:44: false_positive (0.90, claude-sonnet-5-5, $0.016)
+  [450/454] PSA-JS-275 data/static/codefixes/passkeySignatureChallenge_3_correct.ts:45: false_positive (0.90, claude-sonnet-5-5, $0.014)
+  [452/454] PSA-JS-275 routes/passkey.ts:142: true_positive (0.90, claude-sonnet-5-5, $0.019)
+  [453/454] PSA-JS-275 routes/passkey.ts:219: false_positive (0.90, claude-sonnet-5-5, $0.016)
+  [451/454] PSA-JS-275 routes/deluxe.ts:43: false_positive (0.90, claude-sonnet-5-5, $0.028)
+  [454/454] PSA-JS-277 server.ts:538: true_positive (0.93, claude-sonnet-5-5, $0.038)
+  454/454 reviewed, $9.21; sessions in C:\Program Files\Project\PR-Security-Agent\sdlc-security-agent\sessions\20261213-060248-run1
+
+Agent review of 2 task(s) (budget $75.00):
+  AGT-INF-06: 0 finding(s) (claude-sonnet-5-5, $0.037)
+  AGT-INF-05: 0 finding(s) (claude-sonnet-5-5, $0.051)
+
+Vulnerabilities: 416
+  PSA-JS-035  Database query built from user-controlled sources  [critical severity, high precision]: 7
+    routes/likeProductReviews.ts:25  This query depends on untrusted input from req.body.id.  [agent: true positive 0.90]
+    routes/likeProductReviews.ts:36  This query depends on untrusted input from req.body.id.  [agent: true positive 0.85]
+    routes/likeProductReviews.ts:43  This query depends on untrusted input from req.body.id.  [agent: true positive 0.92]
+    routes/likeProductReviews.ts:51  This query depends on untrusted input from req.body.id.  [agent: true positive 0.92]
+    routes/login.ts:34  This query depends on untrusted input from req.body.email.  [agent: true positive 0.96]
+    routes/search.ts:23  This query depends on untrusted input from req.query.q.  [agent: true positive 0.95]
+    routes/updateProductReviews.ts:18  This query depends on untrusted input from req.body.id.  [agent: true positive 0.93]
+  PSA-JS-036  Code injection  [critical severity, high precision]: 3
+    routes/chat.ts:150  This code depends on untrusted input from parameter '<param0>'. [AI-07/AI-08] The value is a tool argument chosen by a language model: validate and authorize it in the tool, not in the prompt.  [agent: false positive 0.93, kept: high severity]
+    routes/showProductReviews.ts:36  This code depends on untrusted input from req.params.id.  (+1 more source)  [agent: true positive 0.88]
+    routes/trackOrder.ts:18  This code depends on untrusted input from req.params.id.  (+1 more source)  [agent: true positive 0.85]
+  PSA-JS-052  Database query built from user-controlled sources (heuristic)  [critical severity, medium precision]: 7
+    routes/likeProductReviews.ts:25  This query depends on req.body.id, which may come from outside.  [agent: true positive 0.90]
+    routes/likeProductReviews.ts:36  This query depends on req.body.id, which may come from outside.  [agent: true positive 0.90]
+    routes/likeProductReviews.ts:43  This query depends on req.body.id, which may come from outside.  [agent: true positive 0.85]
+    routes/likeProductReviews.ts:51  This query depends on req.body.id, which may come from outside.  [agent: true positive 0.85]
+    routes/login.ts:34  This query depends on req.body.email, which may come from outside.  [agent: true positive 0.96]
+    routes/search.ts:23  This query depends on req.query.q, which may come from outside.  [agent: true positive 0.96]
+    routes/updateProductReviews.ts:18  This query depends on req.body.id, which may come from outside.  [agent: true positive 0.93]
+  PSA-JS-053  Code injection (with heuristic sources)  [critical severity, medium precision]: 3
+    routes/chat.ts:150  This code depends on parameter '<param0>', which may come from outside. [AI-07/AI-08] The value is a tool argument chosen by a language model: validate and authorize it in the tool, not in the prompt.  [agent: false positive 0.93, kept: high severity]
+    routes/showProductReviews.ts:36  This code depends on req.params.id, which may come from outside.  (+1 more source)  [agent: true positive 0.90]
+    routes/trackOrder.ts:18  This code depends on req.params.id, which may come from outside.  (+1 more source)  [agent: true positive 0.88]
+  PSA-JS-146  Server-side request forgery  [critical severity, high precision]: 2
+    lib/utils.ts:118  The URL of this request depends on untrusted input from res.headers.location.  (+1 more source)  [agent: false positive 0.78, kept: high severity]
+    routes/profileImageUrlUpload.ts:24  The URL of this request depends on untrusted input from req.body.imageUrl.  (+2 more sources)  [agent: true positive 0.95]
+  PSA-FILE-001  Secret committed in a file  [high severity, high precision]: 135
+    .github/workflows/issue-compliance.yml:349  Secret in the repository: orgAdminToken = proc************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    .github/workflows/pr-compliance.yml:484  Secret in the repository: orgAdminToken = proc************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/bg_BG.json:169  Secret in the repository: TITLE_TOKENSALE = Разп*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ca_ES.json:10  Secret in the repository: LABEL_PASSWORD = Cont*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ca_ES.json:100  Secret in the repository: LABEL_CURRENT_PASSWORD = Cont*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/cs_CZ.json:11  Secret in the repository: SHOW_PASSWORD_ADVICE = Zobr****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/cs_CZ.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = Zopa*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.96, kept: high severity]
+    frontend/src/assets/i18n/cs_CZ.json:100  Secret in the repository: LABEL_CURRENT_PASSWORD = Souč****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/cs_CZ.json:157  Secret in the repository: FORGOT_PASSWORD = Zapo*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/cs_CZ.json:158  Secret in the repository: TITLE_FORGOT_PASSWORD = Zapo******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/cs_CZ.json:300  Secret in the repository: SHOW_PWD_TOOLTIP = Zobr****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/da_DK.json:11  Secret in the repository: SHOW_PASSWORD_ADVICE = VIS_***********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/da_DK.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = Venl****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/da_DK.json:28  Secret in the repository: INVALID_PASSWORD_LENGTH = Adga********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/da_DK.json:30  Secret in the repository: PASSWORDS_NOT_MATCHING = Adga**********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/de_CH.json:29  Secret in the repository: LABEL_PASSWORD_REPEAT = Wide****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/de_CH.json:102  Secret in the repository: LABEL_REPEAT_NEW_PASSWORD = Wide****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/de_CH.json:169  Secret in the repository: TITLE_TOKENSALE = Toke**********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/de_CH.json:188  Secret in the repository: LABEL_TWO_FACTOR_AUTH_TOKEN = Zwöi************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.96, kept: high severity]
+    frontend/src/assets/i18n/de_CH.json:513  Secret in the repository: LABEL_PRIVATE_KEY = Priv****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/de_DE.json:513  Secret in the repository: LABEL_PRIVATE_KEY = Priv****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/el_GR.json:158  Secret in the repository: TITLE_FORGOT_PASSWORD = Ξεχα******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/el_GR.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = Επιβ********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/es_ES.json:10  Secret in the repository: LABEL_PASSWORD = Cont******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/es_ES.json:100  Secret in the repository: LABEL_CURRENT_PASSWORD = Cont******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/es_ES.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = Conf****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/fa_IR.json:30  Secret in the repository: PASSWORDS_NOT_MATCHING = پسور****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/fi_FI.json:200  Secret in the repository: INVALID_TWO_FACTOR_AUTH_TOKEN = Tunn**********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/fi_FI.json:224  Secret in the repository: INITIAL_TOKEN_TOOLTIP = Tunn************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/fr_FR.json:8  Secret in the repository: MANDATORY_PASSWORD = Four******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/fr_FR.json:29  Secret in the repository: LABEL_PASSWORD_REPEAT = Ré-é******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/it_IT.json:301  Secret in the repository: HIDE_PWD_TOOLTIP = Nasc****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:8  Secret in the repository: MANDATORY_PASSWORD = パスワー**********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:11  Secret in the repository: SHOW_PASSWORD_ADVICE = パスワー**********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = パスワー***********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:29  Secret in the repository: LABEL_PASSWORD_REPEAT = パスワー******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.96, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:30  Secret in the repository: PASSWORDS_NOT_MATCHING = パスワー***********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:98  Secret in the repository: MANDATORY_CURRENT_PASSWORD = 現在のパ************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:99  Secret in the repository: MANDATORY_NEW_PASSWORD = 新しいパ************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:100  Secret in the repository: LABEL_CURRENT_PASSWORD = 現在のパ****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:101  Secret in the repository: LABEL_NEW_PASSWORD = 新しいパ****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:102  Secret in the repository: LABEL_REPEAT_NEW_PASSWORD = 新しいパ*********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:157  Secret in the repository: FORGOT_PASSWORD = パスワー*********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:158  Secret in the repository: TITLE_FORGOT_PASSWORD = パスワー****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.96, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:200  Secret in the repository: INVALID_TWO_FACTOR_AUTH_TOKEN = トークン*********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = 現在のパ*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:222  Secret in the repository: LABEL_INITIAL_2FA_TOKEN = 認証シス*********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:224  Secret in the repository: INITIAL_TOKEN_TOOLTIP = 認証用ア*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:300  Secret in the repository: SHOW_PWD_TOOLTIP = パスワー****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:301  Secret in the repository: HIDE_PWD_TOOLTIP = パスワー*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ja_JP.json:353  Secret in the repository: PASSWORD_SUCCESSFULLY_CHANGED = パスワー************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/lv_LV.json:100  Secret in the repository: LABEL_CURRENT_PASSWORD = Pašr******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/my_MM.json:8  Secret in the repository: MANDATORY_PASSWORD = ကျေး*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/my_MM.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = ကျေး*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/my_MM.json:28  Secret in the repository: INVALID_PASSWORD_LENGTH = လျှိ************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/my_MM.json:29  Secret in the repository: LABEL_PASSWORD_REPEAT = လျှိ************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/my_MM.json:98  Secret in the repository: MANDATORY_CURRENT_PASSWORD = ကျေး*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/my_MM.json:99  Secret in the repository: MANDATORY_NEW_PASSWORD = ကျေး*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/nl_NL.json:10  Secret in the repository: LABEL_PASSWORD = Wach******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/nl_NL.json:11  Secret in the repository: SHOW_PASSWORD_ADVICE = Wach************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/nl_NL.json:29  Secret in the repository: LABEL_PASSWORD_REPEAT = Wach******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/nl_NL.json:30  Secret in the repository: PASSWORDS_NOT_MATCHING = Wach********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/nl_NL.json:157  Secret in the repository: FORGOT_PASSWORD = Wach******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/nl_NL.json:158  Secret in the repository: TITLE_FORGOT_PASSWORD = Wach******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/no_NO.json:188  Secret in the repository: LABEL_TWO_FACTOR_AUTH_TOKEN = 2FA-*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/pl_PL.json:100  Secret in the repository: LABEL_CURRENT_PASSWORD = Aktu****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/pl_PL.json:157  Secret in the repository: FORGOT_PASSWORD = Zapo*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/pl_PL.json:158  Secret in the repository: TITLE_FORGOT_PASSWORD = Zapo*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/pl_PL.json:169  Secret in the repository: TITLE_TOKENSALE = Wypr*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/pl_PL.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = Potw*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/pt_BR.json:102  Secret in the repository: LABEL_REPEAT_NEW_PASSWORD = Conf****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/pt_BR.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = Conf****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/pt_PT.json:158  Secret in the repository: TITLE_FORGOT_PASSWORD = Recu*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/pt_PT.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = Conf****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ro_RO.json:200  Secret in the repository: INVALID_TWO_FACTOR_AUTH_TOKEN = Toke****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ro_RO.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = Conf******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ro_RO.json:513  Secret in the repository: LABEL_PRIVATE_KEY = Intr*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ru_RU.json:8  Secret in the repository: MANDATORY_PASSWORD = Пожа******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ru_RU.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = Пожа******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ru_RU.json:98  Secret in the repository: MANDATORY_CURRENT_PASSWORD = Пожа******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/ru_RU.json:99  Secret in the repository: MANDATORY_NEW_PASSWORD = Пожа******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/ru_RU.json:222  Secret in the repository: LABEL_INITIAL_2FA_TOKEN = Изна*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/sv_SE.json:10  Secret in the repository: LABEL_PASSWORD = Löse****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/sv_SE.json:28  Secret in the repository: INVALID_PASSWORD_LENGTH = Löse******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/sv_SE.json:29  Secret in the repository: LABEL_PASSWORD_REPEAT = Bekr****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/sv_SE.json:102  Secret in the repository: LABEL_REPEAT_NEW_PASSWORD = Bekr****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/sv_SE.json:169  Secret in the repository: TITLE_TOKENSALE = Toke************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/sv_SE.json:188  Secret in the repository: LABEL_TWO_FACTOR_AUTH_TOKEN = 2FA-*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/sv_SE.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = Bekr****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:8  Secret in the repository: MANDATORY_PASSWORD = โปรด************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:10  Secret in the repository: LABEL_PASSWORD = รหัส****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:11  Secret in the repository: SHOW_PASSWORD_ADVICE = แสดง************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = โปรด************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:28  Secret in the repository: INVALID_PASSWORD_LENGTH = รหัส************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:29  Secret in the repository: LABEL_PASSWORD_REPEAT = ยืนย**********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:30  Secret in the repository: PASSWORDS_NOT_MATCHING = รหัส************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:97  Secret in the repository: TITLE_CHANGE_PASSWORD = เปลี***********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:98  Secret in the repository: MANDATORY_CURRENT_PASSWORD = โปรด************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:99  Secret in the repository: MANDATORY_NEW_PASSWORD = โปรด************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:100  Secret in the repository: LABEL_CURRENT_PASSWORD = รหัส************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:101  Secret in the repository: LABEL_NEW_PASSWORD = รหัส********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:102  Secret in the repository: LABEL_REPEAT_NEW_PASSWORD = ยืนย************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:157  Secret in the repository: FORGOT_PASSWORD = ลืมร********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:158  Secret in the repository: TITLE_FORGOT_PASSWORD = ลืมร*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:169  Secret in the repository: TITLE_TOKENSALE = โค้ด******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = ยืนย************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:300  Secret in the repository: SHOW_PWD_TOOLTIP = แสดง********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:301  Secret in the repository: HIDE_PWD_TOOLTIP = ซ่อน********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/th_TH.json:353  Secret in the repository: PASSWORD_SUCCESSFULLY_CHANGED = เปลี************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/tlh_AA.json:11  Secret in the repository: SHOW_PASSWORD_ADVICE = pass******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/tr_TR.json:224  Secret in the repository: INITIAL_TOKEN_TOOLTIP = Doğr**********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_CN.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = 请再次输******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_CN.json:28  Secret in the repository: INVALID_PASSWORD_LENGTH = 密码至少********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_CN.json:98  Secret in the repository: MANDATORY_CURRENT_PASSWORD = 请输入您*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_CN.json:99  Secret in the repository: MANDATORY_NEW_PASSWORD = 请提供一****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_CN.json:200  Secret in the repository: INVALID_TWO_FACTOR_AUTH_TOKEN = 该验证码******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.96, kept: high severity]
+    frontend/src/assets/i18n/zh_CN.json:222  Secret in the repository: LABEL_INITIAL_2FA_TOKEN = 从你的验*******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_CN.json:224  Secret in the repository: INITIAL_TOKEN_TOOLTIP = 输入的令*********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_CN.json:353  Secret in the repository: PASSWORD_SUCCESSFULLY_CHANGED = 您的密码****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_HK.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = 請再次輸******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_HK.json:28  Secret in the repository: INVALID_PASSWORD_LENGTH = 密碼必須*********. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_HK.json:98  Secret in the repository: MANDATORY_CURRENT_PASSWORD = 請輸入您*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_HK.json:99  Secret in the repository: MANDATORY_NEW_PASSWORD = 請輸入您*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:8  Secret in the repository: MANDATORY_PASSWORD = 請提供新****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:27  Secret in the repository: MANDATORY_PASSWORD_REPEAT = 請再次輸*****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:98  Secret in the repository: MANDATORY_CURRENT_PASSWORD = 請提供你******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:99  Secret in the repository: MANDATORY_NEW_PASSWORD = 請提供新****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:102  Secret in the repository: LABEL_REPEAT_NEW_PASSWORD = 請再輸入****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:221  Secret in the repository: LABEL_CONFIRM_CURRENT_PASSWORD = 確認您現****. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.98, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:222  Secret in the repository: LABEL_INITIAL_2FA_TOKEN = 從aut************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:224  Secret in the repository: INITIAL_TOKEN_TOOLTIP = 從aut************. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.97, kept: high severity]
+    frontend/src/assets/i18n/zh_TW.json:353  Secret in the repository: PASSWORD_SUCCESSFULLY_CHANGED = 你的密碼******. Remove it, rotate it, and load it from a secret store or environment variable.  [agent: false positive 0.96, kept: high severity]
+    infrastructure/terraform/networking.tf:171  Secret in the repository: Private key (----************). Remove it, rotate it, and load it from a secret store or environment variable.  [agent: true positive 0.70]
+    lib/insecurity.ts:21  Secret in the repository: Private key (----************). Remove it, rotate it, and load it from a secret store or environment variable.  [agent: true positive 0.85]
+    terraform/networking.tf:171  Secret in the repository: Private key (----************). Remove it, rotate it, and load it from a secret store or environment variable.  [agent: true positive 0.75]
+  PSA-FILE-006  Infrastructure exposed or unencrypted  [high severity, medium precision]: 10
+    infrastructure/terraform/networking.tf:72  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.70, kept: high severity]
+    infrastructure/terraform/networking.tf:79  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.90, kept: high severity]
+    infrastructure/terraform/networking.tf:86  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.92, kept: high severity]
+    infrastructure/terraform/networking.tf:112  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.90, kept: high severity]
+    infrastructure/terraform/networking.tf:239  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.92, kept: high severity]
+    terraform/networking.tf:72  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.85, kept: high severity]
+    terraform/networking.tf:79  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.90, kept: high severity]
+    terraform/networking.tf:86  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.93, kept: high severity]
+    terraform/networking.tf:112  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.90, kept: high severity]
+    terraform/networking.tf:239  Infrastructure misconfiguration: a security group rule is open to the whole internet.  [agent: false positive 0.90, kept: high severity]
+  PSA-FILE-007  Dependency with known vulnerabilities  [high severity, high precision]: 55
+    frontend/package-lock.json:4745  Vulnerable dependency: postcss-selector-parser 6.1.4 (npm) has 1 known vulnerability: CVE-2026-104844; upgrade to 7.1.6 or later.  [agent: false positive 0.65, kept: high severity]
+    frontend/package-lock.json:5849  Vulnerable dependency: cross-spawn 7.0.6 (npm) has 3 known vulnerabilities: CVE-2026-137199, CVE-2026-137198, CVE-2026-137197; upgrade to 7.1.1 or later.  [agent: true positive 0.70]
+    frontend/package-lock.json:5900  Vulnerable dependency: css-what 8.0.0 (npm) has 3 known vulnerabilities: CVE-2026-141400, CVE-2026-141401, CVE-2026-141399; upgrade to 8.1.0 or later.  [agent: true positive 0.65]
+    frontend/package-lock.json:6064  Vulnerable dependency: elliptic 6.6.1 (npm) has 1 known vulnerability: CVE-2025-14505; no fixed version is published.  [agent: true positive 0.70]
+    frontend/package-lock.json:6103  Vulnerable dependency: ws 8.21.3 (npm) has 1 known vulnerability: CVE-2026-140009; upgrade to 8.23.0 or later.  [agent: true positive 0.70]
+    frontend/package-lock.json:6705  Vulnerable dependency: fast-uri 3.1.8 (npm) has 4 known vulnerabilities: CVE-2026-110725, CVE-2026-110306, CVE-2026-110180, CVE-2026-110095; upgrade to 4.2.3 or later.  [agent: true positive 0.70]
+    frontend/package-lock.json:7941  Vulnerable dependency: minimatch 10.2.6 (npm) has 2 known vulnerabilities: CVE-2026-140006, CVE-2026-118764; upgrade to 11.0.8 or later.  [agent: true positive 0.60]
+    frontend/package-lock.json:10261  Vulnerable dependency: vite 8.3.0 (npm) has 6 known vulnerabilities: CVE-2026-112942, CVE-2026-112943, CVE-2026-112945, CVE-2026-112944, CVE-2026-112946 and 1 more; upgrade to 8.3.3 or later.  [agent: true positive 0.70]
+    frontend/package-lock.json:10558  Vulnerable dependency: ws 8.18.0 (npm) has 3 known vulnerabilities: CVE-2026-140009, CVE-2026-45736, CVE-2026-48779; upgrade to 8.23.0 or later.  [agent: true positive 0.60]
+    package-lock.json:530  Vulnerable dependency: @cyclonedx/cyclonedx-npm 4.2.1 (npm) has 2 known vulnerabilities: CVE-2026-71538, CVE-2026-55849; upgrade to 6.0.0 or later.  [agent: true positive 0.70]
+    package-lock.json:1236  Vulnerable dependency: js-yaml 4.3.0 (npm) has 2 known vulnerabilities: CVE-2026-84375, GHSA-5p4m-2wfm-xmqj; upgrade to 4.3.2 or later.  [agent: true positive 0.70]
+    package-lock.json:1298  Vulnerable dependency: @fastify/busboy 2.1.1 (npm) has 2 known vulnerabilities: CVE-2026-74866, CVE-2026-19481; upgrade to 3.2.2 or later.  [agent: true positive 0.70]
+    package-lock.json:2183  Vulnerable dependency: @tootallnate/once 1.1.2 (npm) has 1 known vulnerability: CVE-2026-3449; upgrade to 3.0.1 or later.  [agent: true positive 0.75]
+    package-lock.json:2828  Vulnerable dependency: brace-expansion 5.0.9 (npm) has 3 known vulnerabilities: CVE-2026-102276, CVE-2026-102277, CVE-2026-102278; upgrade to 5.0.12 or later.  [agent: true positive 0.60]
+    package-lock.json:2855  Vulnerable dependency: minimatch 10.2.6 (npm) has 2 known vulnerabilities: CVE-2026-140006, CVE-2026-118764; upgrade to 11.0.8 or later.  [agent: true positive 0.70]
+    package-lock.json:3469  Vulnerable dependency: base64url 0.0.6 (npm) has 1 known vulnerability: GHSA-rvg8-pwq2-xj7q; upgrade to 3.0.0 or later.  [agent: true positive 0.70]
+    package-lock.json:3498  Vulnerable dependency: basic-ftp 5.3.1 (npm) has 3 known vulnerabilities: CVE-2026-126345, CVE-2026-102990, CVE-2026-126346; upgrade to 6.2.4 or later.  [agent: true positive 0.70]
+    package-lock.json:3544  Vulnerable dependency: body-parser 1.20.6 (npm) has 1 known vulnerability: CVE-2026-111181; upgrade to 2.4.0 or later.  [agent: true positive 0.65]
+    package-lock.json:3566  Vulnerable dependency: brace-expansion 1.1.18 (npm) has 3 known vulnerabilities: CVE-2026-102276, CVE-2026-102277, CVE-2026-102278; upgrade to 5.0.12 or later.  [agent: true positive 0.60]
+    package-lock.json:3872  Vulnerable dependency: ws 7.5.13 (npm) has 1 known vulnerability: CVE-2026-140009; upgrade to 8.23.0 or later.  [agent: true positive 0.70]
+    package-lock.json:4188  Vulnerable dependency: compression 1.8.1 (npm) has 1 known vulnerability: CVE-2026-87776; upgrade to 1.8.2 or later.  [agent: true positive 0.70]
+    package-lock.json:4326  Vulnerable dependency: cross-spawn 7.0.6 (npm) has 3 known vulnerabilities: CVE-2026-137199, CVE-2026-137198, CVE-2026-137197; upgrade to 7.1.1 or later.  [agent: true positive 0.70]
+    package-lock.json:4339  Vulnerable dependency: crypto-js 3.3.0 (npm) has 2 known vulnerabilities: CVE-2026-71851, CVE-2023-46233; upgrade to 4.2.0 or later.  [agent: true positive 0.70]
+    package-lock.json:4958  Vulnerable dependency: engine.io 6.6.11 (npm) has 2 known vulnerabilities: CVE-2026-144306, CVE-2026-137200; upgrade to 6.6.13 or later.  [agent: true positive 0.80]
+    package-lock.json:6006  Vulnerable dependency: express-jwt 0.1.3 (npm) has 1 known vulnerability: CVE-2020-15084; upgrade to 6.0.0 or later.  [agent: true positive 0.85]
+    package-lock.json:6015  Vulnerable dependency: jsonwebtoken 0.1.0 (npm) has 4 known vulnerabilities: CVE-2022-23539, CVE-2015-9235, CVE-2022-23541, CVE-2022-23540; upgrade to 9.0.0 or later.  [agent: true positive 0.85]
+    package-lock.json:6023  Vulnerable dependency: moment 2.0.0 (npm) has 3 known vulnerabilities: CVE-2017-18214, CVE-2016-4055, CVE-2022-24785; upgrade to 2.29.2 or later.  [agent: true positive 0.80]
+    package-lock.json:6086  Vulnerable dependency: fast-uri 3.1.5 (npm) has 10 known vulnerabilities: CVE-2026-110725, CVE-2026-75931, CVE-2026-75975, CVE-2026-75899, CVE-2026-86472 and 5 more; upgrade to 4.2.3 or later.  [agent: true positive 0.70]
+    package-lock.json:6141  Vulnerable dependency: file-type 16.5.4 (npm) has 1 known vulnerability: CVE-2026-31808; upgrade to 21.3.1 or later.  [agent: true positive 0.75]
+    package-lock.json:6650  Vulnerable dependency: glob 10.5.0 (npm) has 2 known vulnerabilities: CVE-2026-118773, CVE-2026-144291; upgrade to 14.0.6 or later.  [agent: false positive 0.70, kept: high severity]
+    package-lock.json:6681  Vulnerable dependency: brace-expansion 2.1.4 (npm) has 3 known vulnerabilities: CVE-2026-102276, CVE-2026-102277, CVE-2026-102278; upgrade to 5.0.12 or later.  [agent: true positive 0.70]
+    package-lock.json:6690  Vulnerable dependency: minimatch 9.0.9 (npm) has 2 known vulnerabilities: CVE-2026-140006, CVE-2026-118764; upgrade to 11.0.8 or later.  [agent: true positive 0.60]
+    package-lock.json:6764  Vulnerable dependency: handlebars 4.7.9 (npm) has 3 known vulnerabilities: CVE-2026-106446, CVE-2026-106445, CVE-2026-106444; upgrade to 4.7.10 or later.  [agent: true positive 0.70]
+    package-lock.json:6893  Vulnerable dependency: hbs 4.2.1 (npm) has 1 known vulnerability: CVE-2021-32822; no fixed version is published.  [agent: true positive 0.85]
+    package-lock.json:7217  Vulnerable dependency: ip-address 10.4.0 (npm) has 5 known vulnerabilities: CVE-2026-101910, CVE-2026-101911, CVE-2026-101912, CVE-2026-101913, CVE-2026-111997; upgrade to 10.7.4 or later.  [agent: true positive 0.70]
+    package-lock.json:7891  Vulnerable dependency: js-yaml 3.15.0 (npm) has 2 known vulnerabilities: CVE-2026-84375, GHSA-5p4m-2wfm-xmqj; upgrade to 4.3.2 or later.  [agent: true positive 0.70]
+    package-lock.json:7968  Vulnerable dependency: jsonwebtoken 0.4.0 (npm) has 4 known vulnerabilities: CVE-2022-23539, CVE-2015-9235, CVE-2022-23541, CVE-2022-23540; upgrade to 9.0.0 or later.  [agent: true positive 0.90]
+    package-lock.json:8018  Vulnerable dependency: jws 0.2.6 (npm) has 2 known vulnerabilities: CVE-2025-65945, CVE-2016-1000223; upgrade to 4.0.1 or later.  [agent: true positive 0.70]
+    package-lock.json:8421  Vulnerable dependency: marsdb 0.6.11 (npm) has 1 known vulnerability: GHSA-5mrr-rgp6-x4gr; no fixed version is published.  [agent: true positive 0.80]
+    package-lock.json:8484  Vulnerable dependency: messageformat 2.3.0 (npm) has 1 known vulnerability: CVE-2025-57349; upgrade to 3.0.0-beta.0 or later.  [agent: true positive 0.70]
+    package-lock.json:8724  Vulnerable dependency: moment 2.30.1 (npm) has 1 known vulnerability: CVE-2026-17495; upgrade to 2.31.0 or later.  [agent: true positive 0.70]
+    package-lock.json:8747  Vulnerable dependency: morgan 1.11.0 (npm) has 2 known vulnerabilities: CVE-2026-87859, CVE-2026-15603; upgrade to 1.12.1 or later.  [agent: true positive 0.70]
+    package-lock.json:8769  Vulnerable dependency: multer 2.4.0 (npm) has 1 known vulnerability: CVE-2026-113872; upgrade to 2.5.0 or later.  [agent: true positive 0.80]
+    package-lock.json:9090  Vulnerable dependency: notevil 1.3.3 (npm) has 1 known vulnerability: CVE-2021-23771; no fixed version is published.  [agent: true positive 0.85]
+    package-lock.json:9245  Vulnerable dependency: glob 7.2.3 (npm) has 1 known vulnerability: CVE-2026-144291; upgrade to 14.0.6 or later.  [agent: false positive 0.75, kept: high severity]
+    package-lock.json:10106  Vulnerable dependency: proxy-addr 2.0.7 (npm) has 1 known vulnerability: CVE-2026-90711; upgrade to 2.0.8 or later.  [agent: true positive 0.75]
+    package-lock.json:10389  Vulnerable dependency: qs 6.15.3 (npm) has 3 known vulnerabilities: CVE-2026-82417, CVE-2026-110816, CVE-2026-82562; upgrade to 6.16.1 or later.  [agent: true positive 0.72]
+    package-lock.json:10951  Vulnerable dependency: sanitize-html 1.4.2 (npm) has 10 known vulnerabilities: CVE-2016-1000237, CVE-2022-25887, CVE-2026-113661, CVE-2026-63670, CVE-2021-26540 and 5 more; upgrade to 2.18.0 or later.  [agent: true positive 0.80]
+    package-lock.json:10989  Vulnerable dependency: lodash 2.4.2 (npm) has 4 known vulnerabilities: CVE-2021-23337, CVE-2018-16487, CVE-2018-3721, CVE-2019-10744; upgrade to 4.17.21 or later.  [agent: true positive 0.80]
+    package-lock.json:12084  Vulnerable dependency: tar 6.2.1 (npm) has 25 known vulnerabilities: CVE-2026-59873, CVE-2026-140118, CVE-2026-24842, CVE-2026-140119, CVE-2026-140240 and 20 more; upgrade to 8.0.2 or later.  [agent: true positive 0.70]
+    package-lock.json:12633  Vulnerable dependency: tar 7.5.22 (npm) has 23 known vulnerabilities: CVE-2026-140252, CVE-2026-140118, CVE-2026-140250, CVE-2026-140249, CVE-2026-140119 and 18 more; upgrade to 8.0.2 or later.  [agent: true positive 0.60]
+    package-lock.json:13105  Vulnerable dependency: undici 5.29.0 (npm) has 16 known vulnerabilities: CVE-2026-109383, CVE-2026-1525, CVE-2026-6733, CVE-2026-1527, CVE-2026-16728 and 11 more; upgrade to 8.12.2 or later.  [agent: true positive 0.75]
+    package-lock.json:13271  Vulnerable dependency: uuid 8.3.2 (npm) has 1 known vulnerability: CVE-2026-41907; upgrade to 13.0.1 or later.  [agent: needs review 0.60]
+    package-lock.json:13688  Vulnerable dependency: ws 8.21.0 (npm) has 1 known vulnerability: CVE-2026-140009; upgrade to 8.23.0 or later.  [agent: true positive 0.70]
+    package-lock.json:13923  Vulnerable dependency: zod 4.4.3 (npm) has 1 known vulnerability: CVE-2023-54404; upgrade to 4.6.6 or later.  [agent: needs review 0.50]
+  PSA-GHA-020  Authorization check that can be bypassed or is missing  [high severity, medium precision]: 1
+    .github/workflows/rebase.yml:10  This job is controlled by github.event.issue.pull_request != '' && contains(github.event.comment.body, '/rebase'), which an attacker can satisfy or which has no approval gate. Use an environment with required reviewers or check the sender.  [agent: true positive 0.60]
+  PSA-JS-017  Uncontrolled data used in path expression  [high severity, high precision]: 8
+    routes/fileServer.ts:32  This path depends on untrusted input from params.  [agent: true positive 0.62]
+    routes/keyServer.ts:14  This path depends on untrusted input from params.  [agent: true positive 0.70]
+    routes/logfileServer.ts:14  This path depends on untrusted input from params.  [agent: false positive 0.70, kept: high severity]
+    routes/profileImageUrlUpload.ts:29  This path depends on untrusted input from req.body.imageUrl.  [agent: false positive 0.90, kept: high severity]
+    routes/quarantineServer.ts:14  This path depends on untrusted input from params.  [agent: false positive 0.80, kept: high severity]
+    routes/vulnCodeFixes.ts:83  This path depends on untrusted input from req.body.key.  [agent: false positive 0.85, kept: high severity]
+    routes/vulnCodeSnippet.ts:89  This path depends on untrusted input from req.body.key.  [agent: false positive 0.90, kept: high severity]
+    routes/vulnCodeSnippet.ts:90  This path depends on untrusted input from req.body.key.  [agent: false positive 0.90, kept: high severity]
+  PSA-JS-033  Client-side cross-site scripting  [high severity, high precision]: 3
+    data/static/codefixes/localXssChallenge_3.ts:6  This HTML depends on this.route.snapshot.queryParams.q, which an attacker can set through a link.  [agent: false positive 0.75, kept: high severity]
+    data/static/codefixes/localXssChallenge_4.ts:6  This HTML depends on this.route.snapshot.queryParams.q, which an attacker can set through a link.  [agent: false positive 0.75, kept: high severity]
+    frontend/src/app/search-result/search-result.component.ts:146  This HTML depends on this.route.snapshot.queryParams.q, which an attacker can set through a link.  [agent: true positive 0.90]
+  PSA-JS-044  Prototype-polluting assignment  [high severity, high precision]: 3
+    lib/accuracy.ts:71  This property name depends on untrusted input from req.body.key.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    lib/accuracy.ts:72  This property name depends on untrusted input from req.body.key.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    lib/antiCheat.ts:188  This property name depends on untrusted input from req.body.key.  (+1 more source)  [agent: false positive 0.90, kept: high severity]
+  PSA-JS-051  Client-side cross-site scripting (with heuristic sources)  [high severity, medium precision]: 3
+    data/static/codefixes/localXssChallenge_3.ts:6  This HTML depends on this.route.snapshot.queryParams.q, which may come from outside.  [agent: false positive 0.72, kept: high severity]
+    data/static/codefixes/localXssChallenge_4.ts:6  This HTML depends on this.route.snapshot.queryParams.q, which may come from outside.  [agent: false positive 0.80, kept: high severity]
+    frontend/src/app/search-result/search-result.component.ts:146  This HTML depends on this.route.snapshot.queryParams.q, which may come from outside.  [agent: true positive 0.96]
+  PSA-JS-056  Prototype-polluting assignment (heuristic)  [high severity, medium precision]: 3
+    lib/accuracy.ts:71  This property name depends on req.body.key.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    lib/accuracy.ts:72  This property name depends on req.body.key.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    lib/antiCheat.ts:188  This property name depends on req.body.key.  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+  PSA-JS-084  Hard-coded credentials  [high severity, medium precision]: 14
+    data/datacreator.ts:365  The hard-coded value is used as 'john'.  [agent: false positive 0.96, kept: high severity]
+    data/datacreator.ts:369  The hard-coded value is used as 'emma'.  [agent: false positive 0.96, kept: high severity]
+    frontend/src/hacking-instructor/challenges/passwordStrength.ts:20  The hard-coded value is used as { name: 'Password Strength', hints: [ { text: "To start this challenge, you'll have to log out first.", fixture: '#na....  [agent: false positive 0.96, kept: high severity]
+    frontend/src/hacking-instructor/challenges/passwordStrength.ts:41  The hard-coded value is used as { name: 'Password Strength', hints: [ { text: "To start this challenge, you'll have to log out first.", fixture: '#na....  [agent: false positive 0.96, kept: high severity]
+    frontend/src/hacking-instructor/challenges/passwordStrength.ts:52  The hard-coded value is used as { name: 'Password Strength', hints: [ { text: "To start this challenge, you'll have to log out first.", fixture: '#na....  [agent: false positive 0.97, kept: high severity]
+    frontend/src/hacking-instructor/challenges/passwordStrength.ts:64  The hard-coded value is used as { name: 'Password Strength', hints: [ { text: "To start this challenge, you'll have to log out first.", fixture: '#na....  [agent: false positive 0.95, kept: high severity]
+    frontend/src/hacking-instructor/challenges/passwordStrength.ts:70  The hard-coded value is used as { name: 'Password Strength', hints: [ { text: "To start this challenge, you'll have to log out first.", fixture: '#na....  [agent: false positive 0.95, kept: high severity]
+    frontend/src/hacking-instructor/challenges/passwordStrength.ts:76  The hard-coded value is used as { name: 'Password Strength', hints: [ { text: "To start this challenge, you'll have to log out first.", fixture: '#na....  [agent: false positive 0.95, kept: high severity]
+    frontend/src/hacking-instructor/challenges/passwordStrength.ts:77  The hard-coded value is used as { name: 'Password Strength', hints: [ { text: "To start this challenge, you'll have to log out first.", fixture: '#na....  [agent: false positive 0.95, kept: high severity]
+    lib/insecurity.ts:20  The hard-coded value is used as publicKey.  [agent: false positive 0.85, kept: high severity]
+    lib/insecurity.ts:21  The hard-coded value is used as privateKey.  [agent: true positive 0.90]
+    lib/insecurity.ts:42  The hard-coded value is used as 'pa4qacea4VK9t9nGv7yZtwmj'.  [agent: true positive 0.85]
+    lib/startup/validateConfig.ts:22  The hard-coded value is used as 'john'.  [agent: false positive 0.93, kept: high severity]
+    lib/startup/validateConfig.ts:23  The hard-coded value is used as 'emma'.  [agent: false positive 0.90, kept: high severity]
+  PSA-JS-090  User-controlled bypass of security check  [high severity, medium precision]: 3
+    lib/insecurity.ts:188  This security decision depends on req.cookies.token, which the client controls.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    routes/fileServer.ts:26  This security decision depends on params, which the client controls.  [agent: false positive 0.70, kept: high severity]
+    routes/verify.ts:118  This security decision depends on headers, which the client controls.  [agent: false positive 0.88, kept: high severity]
+  PSA-JS-096  Use of a broken or weak cryptographic algorithm  [high severity, high precision]: 1
+    lib/insecurity.ts:41  Sensitive data from clearTextPassword is used by a broken or weak cryptographic algorithm.  (+6 more sources)  [agent: true positive 0.90]
+  PSA-JS-098  Use of password hash with insufficient computational effort  [high severity, high precision]: 1
+    lib/insecurity.ts:41  Password from clearTextPassword is hashed insecurely.  (+6 more sources)  [agent: true positive 0.93]
+  PSA-JS-099  Insecure randomness  [high severity, high precision]: 1
+    lib/insecurity.ts:53  This uses a cryptographically insecure random number generated at Math.random() in a security context.  [agent: false positive 0.72, kept: high severity]
+  PSA-JS-102  Missing CSRF middleware  [high severity, high precision]: 1
+    server.ts:319  This cookie middleware is serving a request handler without CSRF protection [JS-17]. Add csurf or an equivalent token check.  [agent: true positive 0.85]
+  PSA-JS-103  JWT missing secret or public key verification (decoded request data)  [high severity, high precision]: 5
+    frontend/src/app/app.guard.ts:35  Decoding JWT localStorage.getItem('token') without signature verification.  [agent: false positive 0.82, kept: high severity]
+    frontend/src/app/last-login-ip/last-login-ip.component.ts:35  Decoding JWT localStorage.getItem('token') without signature verification.  [agent: false positive 0.82, kept: high severity]
+    frontend/src/hacking-instructor/helpers/helpers.ts:186  Decoding JWT localStorage.getItem('token') without signature verification.  [agent: false positive 0.92, kept: high severity]
+    lib/utils.ts:163  Decoding JWT headers without signature verification.  [agent: false positive 0.85, kept: high severity]
+    routes/authenticatedUsers.ts:17  Decoding JWT security.authenticatedUsers.tokenOf(user) without signature verification.  [agent: false positive 0.88, kept: high severity]
+  PSA-JS-104  JWT missing secret or public key verification (decoded local token)  [high severity, medium precision]: 5
+    frontend/src/app/app.guard.ts:35  Decoding JWT localStorage.getItem('token') without signature verification.  [agent: false positive 0.85, kept: high severity]
+    frontend/src/app/last-login-ip/last-login-ip.component.ts:35  Decoding JWT localStorage.getItem('token') without signature verification.  [agent: false positive 0.85, kept: high severity]
+    frontend/src/hacking-instructor/helpers/helpers.ts:186  Decoding JWT localStorage.getItem('token') without signature verification.  [agent: false positive 0.90, kept: high severity]
+    lib/utils.ts:163  Decoding JWT headers without signature verification.  [agent: false positive 0.80, kept: high severity]
+    routes/authenticatedUsers.ts:17  Decoding JWT security.authenticatedUsers.tokenOf(user) without signature verification.  [agent: false positive 0.85, kept: high severity]
+  PSA-JS-186  NoSQL injection  [high severity, high precision]: 5
+    routes/likeProductReviews.ts:25  This query filter depends on untrusted input from req.body.id.  [agent: true positive 0.92]
+    routes/likeProductReviews.ts:36  This query filter depends on untrusted input from req.body.id.  [agent: true positive 0.90]
+    routes/likeProductReviews.ts:43  This query filter depends on untrusted input from req.body.id.  [agent: true positive 0.88]
+    routes/likeProductReviews.ts:51  This query filter depends on untrusted input from req.body.id.  [agent: true positive 0.90]
+    routes/updateProductReviews.ts:18  This query filter depends on untrusted input from req.body.id.  [agent: true positive 0.92]
+  PSA-JS-194  Admin route with no role or permission check  [high severity, medium precision]: 2
+    server.ts:339  Missing access control [JS-19]: state-changing route checks that the user is logged in but not a role, although other routes of its router do. Restrict the route to the administrator role (`requireRole("admin")`, `authorize`, a permission check).  [agent: false positive 0.80, kept: high severity]
+    server.ts:342  Missing access control [JS-19]: state-changing route checks that the user is logged in but not a role, although other routes of its router do. Restrict the route to the administrator role (`requireRole("admin")`, `authorize`, a permission check).  [agent: false positive 0.85, kept: high severity]
+  PSA-JS-195  Insecure direct object reference (missing owner check)  [high severity, medium precision]: 27
+    lib/challengeUtils.ts:113  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.key with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.85, kept: high severity]
+    lib/challengeUtils.ts:125  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.key with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.80, kept: high severity]
+    routes/address.ts:18  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  (+1 more source)  [agent: false positive 0.90, kept: high severity]
+    routes/address.ts:29  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  (+1 more source)  [agent: false positive 0.92, kept: high severity]
+    routes/basket.ts:19  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: true positive 0.90]
+    routes/basketItems.ts:68  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: true positive 0.80]
+    routes/basketItems.ts:88  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.ProductId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.90, kept: high severity]
+    routes/captcha.ts:37  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.captchaId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.85, kept: high severity]
+    routes/coupon.ts:18  Insecure direct object reference [JS-20]: the record is looked up by an id from params with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: true positive 0.90]
+    routes/delivery.ts:34  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.88, kept: high severity]
+    routes/deluxe.ts:19  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.UserId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.90, kept: high severity]
+    routes/deluxe.ts:25  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.UserId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.92, kept: high severity]
+    routes/deluxe.ts:35  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.paymentId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  (+1 more source)  [agent: false positive 0.90, kept: high severity]
+    routes/likeProductReviews.ts:36  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.85, kept: high severity]
+    routes/likeProductReviews.ts:51  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.85, kept: high severity]
+    routes/order.ts:35  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: true positive 0.90]
+    routes/order.ts:51  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: true positive 0.90]
+    routes/order.ts:125  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.orderDetails.deliveryMethodId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.88, kept: high severity]
+    routes/order.ts:148  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.UserId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  (+1 more source)  [agent: true positive 0.90]
+    routes/passkey.ts:190  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.80, kept: high severity]
+    routes/payment.ts:41  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+    routes/payment.ts:70  Insecure direct object reference [JS-20]: the record is looked up by an id from req.params.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  (+1 more source)  [agent: false positive 0.92, kept: high severity]
+    routes/resetPassword.ts:35  Insecure direct object reference [JS-20]: the record is looked up by an id from body with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.80, kept: high severity]
+    routes/securityQuestion.ts:15  Insecure direct object reference [JS-20]: the record is looked up by an id from query with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: true positive 0.80]
+    routes/updateProductReviews.ts:18  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.id with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: true positive 0.95]
+    routes/wallet.ts:12  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.UserId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  [agent: false positive 0.90, kept: high severity]
+    routes/wallet.ts:24  Insecure direct object reference [JS-20]: the record is looked up by an id from req.body.paymentId with no owner check. Add the owner to the query (`{ _id: id, owner: req.user.id }`) or compare `record.owner` with the current user.  (+1 more source)  [agent: false positive 0.92, kept: high severity]
+  PSA-JS-196  WebSocket / Socket.IO server without authentication  [high severity, medium precision]: 1
+    lib/startup/registerWebsocketEvents.ts:19  WebSocket security [JS-34]: Socket.IO server accepts every connection: no allowRequest and no authentication middleware or handshake check. Authenticate the handshake (verifyClient / upgrade handler / io.use) before accepting the connection.  [agent: false positive 0.75, kept: high severity]
+  PSA-JS-207  JSON Web Token with no signature, weak secret or lax verification  [high severity, high precision]: 4
+    frontend/src/app/app.guard.ts:38  JWT [JS-21]: the token is decoded without checking its signature, so the client chooses the claims the code reads.  [agent: false positive 0.85, kept: high severity]
+    frontend/src/app/last-login-ip/last-login-ip.component.ts:37  JWT [JS-21]: the token is decoded without checking its signature, so the client chooses the claims the code reads.  [agent: false positive 0.85, kept: high severity]
+    frontend/src/hacking-instructor/helpers/helpers.ts:187  JWT [JS-21]: the token is decoded without checking its signature, so the client chooses the claims the code reads.  [agent: false positive 0.90, kept: high severity]
+    routes/authenticatedUsers.ts:20  JWT [JS-21]: the token is decoded without checking its signature, so the client chooses the claims the code reads.  [agent: false positive 0.85, kept: high severity]
+  PSA-JS-211  Secret in the source code recognised by its format  [high severity, high precision]: 1
+    lib/insecurity.ts:21  Hard-coded secret [JS-24]: this string is a private key. Load it from the environment or a secret manager and rotate it.  [agent: true positive 0.90]
+  PSA-JS-212  Password passed to a wrapper around a weak hash or cipher  [high severity, high precision]: 5
+    models/user.ts:73  Password from clearTextPassword is passed to security.hash(clearTextPassword), a wrapper around a hash or cipher unsuitable for passwords.  [agent: true positive 0.95]
+    routes/2fa.ts:107  Password from password is passed to security.hash(password), a wrapper around a hash or cipher unsuitable for passwords.  [agent: true positive 0.95]
+    routes/2fa.ts:152  Password from password is passed to security.hash(password), a wrapper around a hash or cipher unsuitable for passwords.  [agent: true positive 0.95]
+    routes/changePassword.ts:39  Password from currentPassword is passed to security.hash(currentPassword), a wrapper around a hash or cipher unsuitable for passwords.  [agent: true positive 0.95]
+    routes/login.ts:34  Password from req.body.password is passed to security.hash(req.body.password || ''), a wrapper around a hash or cipher unsuitable for passwords.  [agent: true positive 0.95]
+  PSA-JS-213  Sensitive data passed to a wrapper around a weak algorithm  [high severity, high precision]: 5
+    models/user.ts:73  Sensitive data from clearTextPassword is passed to security.hash(clearTextPassword), a wrapper around a broken or weak cryptographic algorithm.  [agent: true positive 0.93]
+    routes/2fa.ts:107  Sensitive data from password is passed to security.hash(password), a wrapper around a broken or weak cryptographic algorithm.  [agent: true positive 0.93]
+    routes/2fa.ts:152  Sensitive data from password is passed to security.hash(password), a wrapper around a broken or weak cryptographic algorithm.  [agent: true positive 0.95]
+    routes/changePassword.ts:39  Sensitive data from currentPassword is passed to security.hash(currentPassword), a wrapper around a broken or weak cryptographic algorithm.  [agent: true positive 0.95]
+    routes/login.ts:34  Sensitive data from req.body.password is passed to security.hash(req.body.password || ''), a wrapper around a broken or weak cryptographic algorithm.  [agent: true positive 0.93]
+  PSA-JS-214  Flawed URL allowlist check  [high severity, medium precision]: 7
+    data/static/codefixes/redirectChallenge_2.ts:15  This URL check calls includes with each entry of an allowlist, so other URLs that contain, start or end with an allowed entry also pass. Parse the URL and compare its origin or host for equality.  [agent: false positive 0.80, kept: high severity]
+    data/static/codefixes/redirectCryptoCurrencyChallenge_1.ts:14  This URL check calls includes with each entry of an allowlist, so other URLs that contain, start or end with an allowed entry also pass. Parse the URL and compare its origin or host for equality.  [agent: false positive 0.85, kept: high severity]
+    data/static/codefixes/redirectCryptoCurrencyChallenge_2.ts:14  This URL check calls includes with each entry of an allowlist, so other URLs that contain, start or end with an allowed entry also pass. Parse the URL and compare its origin or host for equality.  [agent: false positive 0.80, kept: high severity]
+    data/static/codefixes/redirectCryptoCurrencyChallenge_3_correct.ts:12  This URL check calls includes with each entry of an allowlist, so other URLs that contain, start or end with an allowed entry also pass. Parse the URL and compare its origin or host for equality.  [agent: false positive 0.80, kept: high severity]
+    data/static/codefixes/redirectCryptoCurrencyChallenge_4.ts:14  This URL check calls includes with each entry of an allowlist, so other URLs that contain, start or end with an allowed entry also pass. Parse the URL and compare its origin or host for equality.  [agent: false positive 0.85, kept: high severity]
+    lib/insecurity.ts:136  This URL check calls includes with each entry of an allowlist, so other URLs that contain, start or end with an allowed entry also pass. Parse the URL and compare its origin or host for equality.  [agent: true positive 0.95]
+    routes/redirect.ts:29  This URL check calls startsWith with each entry of an allowlist, so other URLs that contain, start or end with an allowed entry also pass. Parse the URL and compare its origin or host for equality.  [agent: false positive 0.85, kept: high severity]
+  PSA-JS-224  JSON Web Token algorithm confusion  [high severity, medium precision]: 4
+    lib/insecurity.ts:52  JWT [JS-21]: no list of allowed algorithms is given, so the algorithm is picked from the key and the token header and an RS256 token can be re-signed as HS256 with the public key.  [agent: true positive 0.85]
+    lib/insecurity.ts:53  JWT [JS-21]: no list of allowed algorithms is given, so the algorithm is picked from the key and the token header and an RS256 token can be re-signed as HS256 with the public key.  [agent: false positive 0.88, kept: high severity]
+    lib/insecurity.ts:189  JWT [JS-21]: no list of allowed algorithms is given, so the algorithm is picked from the key and the token header and an RS256 token can be re-signed as HS256 with the public key.  [agent: true positive 0.90]
+    routes/verify.ts:125  JWT [JS-21]: no list of allowed algorithms is given, so the algorithm is picked from the key and the token header and an RS256 token can be re-signed as HS256 with the public key.  [agent: false positive 0.80, kept: high severity]
+  PSA-JS-226  JSON Web Token weak, short or default secret  [high severity, high precision]: 3
+    lib/insecurity.ts:52  JWT [JS-21]: the secret is shorter than 32 characters, so an HMAC-signed token can be brute-forced.  [agent: false positive 0.85, kept: high severity]
+    lib/insecurity.ts:189  JWT [JS-21]: the secret is shorter than 32 characters, so an HMAC-signed token can be brute-forced.  [agent: false positive 0.75, kept: high severity]
+    routes/verify.ts:125  JWT [JS-21]: the secret is shorter than 32 characters, so an HMAC-signed token can be brute-forced.  [agent: false positive 0.85, kept: high severity]
+  PSA-JS-273  Verification result does not gate the privileged action  [high severity, medium precision]: 1
+    routes/passkey.ts:222  Session, login or token issued here although the result of verifyAuthenticationResponse() earlier in this function is not used to gate it (ignored or only used for a side effect). Return an error (`if (!ok) return res.status(401)...`) or throw when the check fails, and issue the session only on success.  [agent: true positive 0.93]
+  PSA-JS-274  Language-model tool argument reaches a business action without validation  [high severity, medium precision]: 1
+    routes/chat.ts:185  Unvalidated language-model tool argument [AI-07]: this action receives a value from parameter '<param0>' that the model chose, with no limit, allow list or schema bound enforced in code. Check it against a limit before the action (`if (x > MAX) throw`), clamp it, or bound it in the tool schema (`z.number().max(MAX)`); a limit in the description is not enforced. [AI-07/AI-08] The value is a tool argument chosen by a language model: validate and authorize it in the tool, not in the prompt.  [agent: true positive 0.90]
+  PSA-JS-275  Record found by a client-supplied key is overwritten without an ownership check  [high severity, medium precision]: 6
+    data/static/codefixes/passkeySignatureChallenge_1.ts:46  Record overwritten without an ownership check [JS-20]: it was found by the client-supplied key `credentialID` and is modified here, but nothing ties it to the current user. Add the owner to the lookup (an owner key such as `userId: req.user.id`) or compare `record.userId` with the caller before writing.  [agent: false positive 0.85, kept: high severity]
+    data/static/codefixes/passkeySignatureChallenge_2.ts:44  Record overwritten without an ownership check [JS-20]: it was found by the client-supplied key `credentialID` and is modified here, but nothing ties it to the current user. Add the owner to the lookup (an owner key such as `userId: req.user.id`) or compare `record.userId` with the caller before writing.  [agent: false positive 0.90, kept: high severity]
+    data/static/codefixes/passkeySignatureChallenge_3_correct.ts:45  Record overwritten without an ownership check [JS-20]: it was found by the client-supplied key `credentialID` and is modified here, but nothing ties it to the current user. Add the owner to the lookup (an owner key such as `userId: req.user.id`) or compare `record.userId` with the caller before writing.  [agent: false positive 0.90, kept: high severity]
+    routes/deluxe.ts:43  Record overwritten without an ownership check [JS-20]: it was found by the client-supplied key `id` and is modified here, but nothing ties it to the current user. Add the owner to the lookup (an owner key such as `userId: req.user.id`) or compare `record.userId` with the caller before writing.  [agent: false positive 0.90, kept: high severity]
+    routes/passkey.ts:142  Record overwritten without an ownership check [JS-20]: it was found by the client-supplied key `credentialID` and is modified here, but nothing ties it to the current user. Add the owner to the lookup (an owner key such as `userId: req.user.id`) or compare `record.userId` with the caller before writing.  [agent: true positive 0.90]
+    routes/passkey.ts:219  Record overwritten without an ownership check [JS-20]: it was found by the client-supplied key `credentialID` and is modified here, but nothing ties it to the current user. Add the owner to the lookup (an owner key such as `userId: req.user.id`) or compare `record.userId` with the caller before writing.  [agent: false positive 0.90, kept: high severity]
+  PSA-JS-277  Mass assignment through a generated REST resource  [high severity, medium precision]: 1
+    server.ts:538  Mass assignment through a generated endpoint (role): any client can write a privilege attribute of the model through the create / update endpoints of this generated REST resource. The detail names the attribute and the model. Exclude the attribute (`excludeAttributes`, `private`, `readonly`) or overwrite it in a pre-create / pre-update hook.  [agent: true positive 0.93]
+  PSA-GHA-031  Action not pinned to a commit SHA  [medium severity, high precision]: 7
+    .github/workflows/ci.yml:198  coverallsapp/github-action@v2 is not pinned to a commit SHA. Use the full 40 character commit hash.  [agent: true positive 0.93]
+    .github/workflows/codeql-analysis.yml:23  github/codeql-action/init@v3 is not pinned to a commit SHA. Use the full 40 character commit hash.  [agent: true positive 0.90]
+    .github/workflows/codeql-analysis.yml:34  github/codeql-action/autobuild@v3 is not pinned to a commit SHA. Use the full 40 character commit hash.  [agent: true positive 0.90]
+    .github/workflows/codeql-analysis.yml:36  github/codeql-action/analyze@v3 is not pinned to a commit SHA. Use the full 40 character commit hash.  [agent: true positive 0.90]
+    .github/workflows/image_actions.yml:30  actions/checkout@v6 is not pinned to a commit SHA. Use the full 40 character commit hash.  [agent: true positive 0.90]
+    .github/workflows/image_actions.yml:33  calibreapp/image-actions@main is not pinned to a commit SHA. Use the full 40 character commit hash.  [agent: true positive 0.90]
+    .github/workflows/image_actions.yml:42  peter-evans/create-pull-request@v8 is not pinned to a commit SHA. Use the full 40 character commit hash.  [agent: true positive 0.90]
+  PSA-JS-059  Log injection  [medium severity, medium precision]: 1
+    lib/challengeUtils.ts:99  This log entry depends on untrusted input from query.  [agent: true positive 0.85]
+  PSA-JS-072  Information exposure through a stack trace  [medium severity, high precision]: 9
+    lib/insecurity.ts:181  This information exposed to the user depends on error.  [agent: true positive 0.70]
+    routes/checkKeys.ts:30  This information exposed to the user depends on error.  [agent: true positive 0.70]
+    routes/createProductReviews.ts:32  This information exposed to the user depends on err.  [agent: true positive 0.85]
+    routes/likeProductReviews.ts:56  This information exposed to the user depends on err.  [agent: true positive 0.80]
+    routes/nftMint.ts:33  This information exposed to the user depends on error.  [agent: true positive 0.75]
+    routes/nftMint.ts:50  This information exposed to the user depends on error.  [agent: true positive 0.75]
+    routes/vulnCodeSnippet.ts:52  This information exposed to the user depends on error.  [agent: true positive 0.75]
+    routes/vulnCodeSnippet.ts:81  This information exposed to the user depends on error.  [agent: true positive 0.70]
+    routes/web3Wallet.ts:36  This information exposed to the user depends on error.  [agent: true positive 0.75]
+  PSA-JS-080  Remote property injection  [medium severity, medium precision]: 1
+    routes/vulnCodeFixes.ts:42  This property name comes from untrusted input (req.params.key).  (+1 more source)  [agent: true positive 0.80]
+  PSA-JS-089  Missing rate limiting  [medium severity, medium precision]: 7
+    server.ts:273  This route handler performs a file system access, but is not rate-limited [JS-29]. Add express-rate-limit or a similar limiter.  [agent: true positive 0.70]
+    server.ts:293  This route handler performs authorization, but is not rate-limited [JS-29]. Add express-rate-limit or a similar limiter.  [agent: true positive 0.70]
+    server.ts:294  This route handler performs a file system access, but is not rate-limited [JS-29]. Add express-rate-limit or a similar limiter.  [agent: true positive 0.60]
+    server.ts:301  This route handler performs a file system access, but is not rate-limited [JS-29]. Add express-rate-limit or a similar limiter.  [agent: true positive 0.70]
+    server.ts:306  This route handler performs a file system access, but is not rate-limited [JS-29]. Add express-rate-limit or a similar limiter.  [agent: true positive 0.70]
+    server.ts:340  This route handler performs a file system access, but is not rate-limited [JS-29]. Add express-rate-limit or a similar limiter.  [agent: true positive 0.70]
+    server.ts:341  This route handler performs a file system access, but is not rate-limited [JS-29]. Add express-rate-limit or a similar limiter.  [agent: true positive 0.75]
+  PSA-JS-092  User-controlled file decompression  [medium severity, medium precision]: 1
+    routes/fileUpload.ts:28  This decompression of file has no limit on the size of its output.  [agent: true positive 0.75]
+  PSA-JS-134  Polynomial regular expression used on uncontrolled data  [medium severity, high precision]: 1
+    routes/profileImageUrlUpload.ts:20  This regular expression operation on input from req.body.imageUrl may take polynomial time.  [agent: true positive 0.88]
+  PSA-JS-147  Uncontrolled data used in network request  [medium severity, medium precision]: 1
+    routes/profileImageUrlUpload.ts:24  This request URL contains untrusted input from req.body.imageUrl.  (+2 more sources)  [agent: true positive 0.93]
+  PSA-JS-159  Server-side URL redirect  [medium severity, high precision]: 1
+    routes/redirect.ts:18  This redirect target depends on untrusted input from query.  [agent: true positive 0.96]
+  PSA-JS-168  Type confusion through parameter tampering  [medium severity, medium precision]: 4
+    lib/insecurity.ts:136  This check assumes query.to is a string; it may be an array.  [agent: true positive 0.72]
+    routes/search.ts:22  This check assumes req.query.q is a string; it may be an array.  [agent: true positive 0.85]
+    routes/vulnCodeSnippet.ts:63  This check assumes req.body.selectedLines is a string; it may be an array.  [agent: true positive 0.70]
+    routes/vulnCodeSnippet.ts:64  This check assumes req.body.selectedLines is a string; it may be an array.  [agent: true positive 0.70]
+  PSA-JS-191  File upload without a type filter or size limit  [medium severity, medium precision]: 1
+    server.ts:738  Unsafe file upload [JS-33]: multer has no size limit (set limits.fileSize). Allow only the needed extensions and MIME types (check the content, not only the name) and set a size limit.  [agent: true positive 0.85]
+  PSA-JS-208  Debug endpoint or verbose error handler exposed  [medium severity, medium precision]: 4
+    server.ts:309  Debug exposure [JS-32]: the route exposes debug, metrics or documentation without an authentication handler in front of it.  [agent: true positive 0.65]
+    server.ts:714  Debug exposure [JS-32]: the route exposes debug, metrics or documentation without an authentication handler in front of it.  [agent: true positive 0.85]
+    server.ts:720  Debug exposure [JS-32]: the errorhandler middleware sends stack traces and source excerpts to the client; mount it in development only.  [agent: true positive 0.90]
+    server.ts:769  Debug exposure [JS-32]: the route exposes debug, metrics or documentation without an authentication handler in front of it.  [agent: true positive 0.85]
+  PSA-JS-232  Unhandled promise rejection  [medium severity, medium precision]: 15
+    lib/challengeUtils.ts:25  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.75]
+    routes/fileUpload.ts:88  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.60]
+    routes/fileUpload.ts:121  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.60]
+    routes/login.ts:76  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.70]
+    routes/restoreProgress.ts:25  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.70]
+    routes/restoreProgress.ts:30  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.70]
+    routes/search.ts:38  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.75]
+    routes/search.ts:59  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.65]
+    routes/verify.ts:43  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.75]
+    routes/verify.ts:102  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.70]
+    routes/verify.ts:108  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.65]
+    routes/verify.ts:153  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.75]
+    routes/verify.ts:164  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.80]
+    routes/verify.ts:228  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.60]
+    routes/verify.ts:238  Unhandled rejection [JS-232]: this promise is neither awaited, returned nor caught, so a rejection is unhandled and ends the Node.js process.  [agent: true positive 0.75]
+  PSA-JS-250  Unbounded AI consumption  [medium severity, medium precision]: 1
+    routes/chat.ts:207  Unbounded AI consumption: this model call sets no output token limit (max_tokens, maxTokens, max_output_tokens), so one request can produce a very long, costly answer. Set max_tokens (maxTokens, max_output_tokens), trim or summarize the history and enforce a per-user quota.  [agent: true positive 0.80]
+  PSA-JS-270  Directory listing exposed  [medium severity, medium precision]: 5
+    server.ts:271  Directory listing is exposed to every client (serve-index). Serve only known files, or put an authentication middleware in front of the listing.  [agent: true positive 0.85]
+    server.ts:292  Directory listing is exposed to every client (serve-index). Serve only known files, or put an authentication middleware in front of the listing.  [agent: true positive 0.85]
+    server.ts:296  Directory listing is exposed to every client (serve-index). Serve only known files, or put an authentication middleware in front of the listing.  [agent: true positive 0.85]
+    server.ts:300  Directory listing is exposed to every client (serve-index). Serve only known files, or put an authentication middleware in front of the listing.  [agent: true positive 0.90]
+    server.ts:304  Directory listing is exposed to every client (serve-index). Serve only known files, or put an authentication middleware in front of the listing.  [agent: true positive 0.90]
+  PSA-JS-271  Rate limiter keyed on a client-controlled header  [medium severity, medium precision]: 1
+    server.ts:376  The rate limit key is read from the client-controlled header "X-Forwarded-For", so the client can rotate it to bypass the limit. Key the limiter on req.ip (with trust proxy configured) or on a user id.  [agent: true positive 0.65]
+  PSA-JS-272  Angular DomSanitizer bypass on a value that is not a constant  [medium severity, medium precision]: 8
+    data/static/codefixes/restfulXssChallenge_3.ts:48  DomSanitizer.bypassSecurityTrustHtml() is called with a value that is not known to be safe, which disables Angular sanitization. Sanitize the value first or bind it as text.  [agent: true positive 0.80]
+    frontend/src/app/about/about.component.ts:120  DomSanitizer.bypassSecurityTrustHtml() is called with a value that is not known to be safe, which disables Angular sanitization. Sanitize the value first or bind it as text.  [agent: true positive 0.90]
+    frontend/src/app/administration/administration.component.ts:74  DomSanitizer.bypassSecurityTrustHtml() is called with a value that is not known to be safe, which disables Angular sanitization. Sanitize the value first or bind it as text.  [agent: true positive 0.88]
+    frontend/src/app/administration/administration.component.ts:92  DomSanitizer.bypassSecurityTrustHtml() is called with a value that is not known to be safe, which disables Angular sanitization. Sanitize the value first or bind it as text.  [agent: true positive 0.85]
+    frontend/src/app/last-login-ip/last-login-ip.component.ts:40  DomSanitizer.bypassSecurityTrustHtml() is called with a value that is not known to be safe, which disables Angular sanitization. Sanitize the value first or bind it as text.  [agent: false positive 0.72, kept: high severity]
+    frontend/src/app/score-board/score-board.component.ts:103  DomSanitizer.bypassSecurityTrustHtml() is called with a value that is not known to be safe, which disables Angular sanitization. Sanitize the value first or bind it as text.  [agent: false positive 0.72, kept: high severity]
+    frontend/src/app/search-result/search-result.component.ts:113  DomSanitizer.bypassSecurityTrustHtml() is called with a value that is not known to be safe, which disables Angular sanitization. Sanitize the value first or bind it as text.  [agent: true positive 0.90]
+    frontend/src/app/track-result/track-result.component.ts:49  DomSanitizer.bypassSecurityTrustHtml() is called with a value that is not known to be safe, which disables Angular sanitization. Sanitize the value first or bind it as text.  [agent: true positive 0.80]
+  PSA-FILE-002  Container base image not pinned  [low severity, high precision]: 1
+    Dockerfile:23  Unpinned container image: base image 'gcr.io/distroless/nodejs24-debian13' is not pinned to a version. Pin a version tag or a digest (@sha256:...).  [agent: true positive 0.85]
+  + 355 in test files (not listed; add --include tests)
+  + 38 dismissed by the agent as false positives (not listed; add --include dismissed)
+
+809 alert(s) from 864 source-to-sink result(s) in 787 file(s)
+
+=== Report: juice-shop-master ===
+1. Query engine (485 checks, 787 files, 1218.8 s): 809 vulnerabilities (critical 22, high 548, medium 237, low 2), 0 security informational, 0 code quality
+   Agent router: engine+agent - 454 alert(s) to verify, 2 review task(s) apply
+   Agent review tasks: 2 run, 0 finding(s), $0.09
+2. Agent cross-check (claude-sonnet-5-5 -> claude-opus-5-5, 1884.9 s, $9.21): 454/454 reviewed - 180 confirmed, 272 false positive, 2 need review; 4 escalated to Opus, 38 dismissed (38 confirmed by two reviews)
+   check       severity engine confirmed false+ review not rev. tests dismissed  title
+   PSA-JS-035  critical      7         7      0      0        0     0         0  Database query built from user-controlled sources
+   PSA-JS-036  critical      3         2      1      0        0     0         0  Code injection
+   PSA-JS-052  critical      7         7      0      0        0     0         0  Database query built from user-controlled sources (heuristic)
+   PSA-JS-053  critical      3         2      1      0        0     0         0  Code injection (with heuristic sources)
+   PSA-JS-146  critical      2         1      1      0        0     0         0  Server-side request forgery
+   PSA-FILE-001 high        147         3    132      0        0    12         0  Secret committed in a file
+   PSA-FILE-006 high         10         0     10      0        0     0         0  Infrastructure exposed or unencrypted
+   PSA-FILE-007 high         55        50      3      2        0     0         0  Dependency with known vulnerabilities
+   PSA-GHA-020 high          1         1      0      0        0     0         0  Authorization check that can be bypassed or is missing
+   PSA-JS-017  high          8         2      6      0        0     0         0  Uncontrolled data used in path expression
+   PSA-JS-033  high          3         1      2      0        0     0         0  Client-side cross-site scripting
+   PSA-JS-044  high          3         0      3      0        0     0         0  Prototype-polluting assignment
+   PSA-JS-051  high          3         1      2      0        0     0         0  Client-side cross-site scripting (with heuristic sources)
+   PSA-JS-056  high          3         0      3      0        0     0         0  Prototype-polluting assignment (heuristic)
+   PSA-JS-084  high        219         2     12      0        0   205         0  Hard-coded credentials
+   PSA-JS-090  high          3         0      3      0        0     0         0  User-controlled bypass of security check
+   PSA-JS-096  high          1         1      0      0        0     0         0  Use of a broken or weak cryptographic algorithm
+   PSA-JS-098  high          1         1      0      0        0     0         0  Use of password hash with insufficient computational effort
+   PSA-JS-099  high          1         0      1      0        0     0         0  Insecure randomness
+   PSA-JS-102  high          1         1      0      0        0     0         0  Missing CSRF middleware
+   PSA-JS-103  high          5         0      5      0        0     0         0  JWT missing secret or public key verification (decoded request data)
+   PSA-JS-104  high          5         0      5      0        0     0         0  JWT missing secret or public key verification (decoded local token)
+   PSA-JS-186  high          5         5      0      0        0     0         0  NoSQL injection
+   PSA-JS-194  high          2         0      2      0        0     0         0  Admin route with no role or permission check
+   PSA-JS-195  high         27         8     19      0        0     0         0  Insecure direct object reference (missing owner check)
+   PSA-JS-196  high          1         0      1      0        0     0         0  WebSocket / Socket.IO server without authentication
+   PSA-JS-207  high          6         0      4      0        0     2         0  JSON Web Token with no signature, weak secret or lax verification
+   PSA-JS-211  high          1         1      0      0        0     0         0  Secret in the source code recognised by its format
+   PSA-JS-212  high          7         5      0      0        0     2         0  Password passed to a wrapper around a weak hash or cipher
+   PSA-JS-213  high          7         5      0      0        0     2         0  Sensitive data passed to a wrapper around a weak algorithm
+   PSA-JS-214  high          7         1      6      0        0     0         0  Flawed URL allowlist check
+   PSA-JS-224  high          4         2      2      0        0     0         0  JSON Web Token algorithm confusion
+   PSA-JS-226  high          3         0      3      0        0     0         0  JSON Web Token weak, short or default secret
+   PSA-JS-273  high          1         1      0      0        0     0         0  Verification result does not gate the privileged action
+   PSA-JS-274  high          1         1      0      0        0     0         0  Language-model tool argument reaches a business action without validation
+   PSA-JS-275  high          6         1      5      0        0     0         0  Record found by a client-supplied key is overwritten without an ownership check
+   PSA-JS-277  high          1         1      0      0        0     0         0  Mass assignment through a generated REST resource
+   PSA-FILE-003 medium        1         0      0      0        0     1         0  Container runs as root
+   PSA-GHA-012 medium        7         0      7      0        0     0         7  Code injection
+   PSA-GHA-031 medium        7         7      0      0        0     0         0  Action not pinned to a commit SHA
+   PSA-JS-004  medium        2         0      0      0        0     2         0  Incomplete URL substring sanitization
+   PSA-JS-008  medium        3         0      3      0        0     0         3  Overly permissive regular expression range
+   PSA-JS-015  medium        2         0      2      0        0     0         2  Incomplete string escaping or encoding
+   PSA-JS-059  medium        1         1      0      0        0     0         0  Log injection
+   PSA-JS-072  medium       10         9      1      0        0     0         1  Information exposure through a stack trace
+   PSA-JS-074  medium        1         0      1      0        0     0         1  Clear-text logging of sensitive information
+   PSA-JS-077  medium        6         0      0      0        0     6         0  Missing X-Frame-Options HTTP header
+   PSA-JS-080  medium        2         1      1      0        0     0         1  Remote property injection
+   PSA-JS-089  medium        7         7      0      0        0     0         0  Missing rate limiting
+   PSA-JS-092  medium        1         1      0      0        0     0         0  User-controlled file decompression
+   PSA-JS-134  medium        1         1      0      0        0     0         0  Polynomial regular expression used on uncontrolled data
+   PSA-JS-147  medium        2         1      1      0        0     0         1  Uncontrolled data used in network request
+   PSA-JS-159  medium        1         1      0      0        0     0         0  Server-side URL redirect
+   PSA-JS-168  medium        4         4      0      0        0     0         0  Type confusion through parameter tampering
+   PSA-JS-191  medium        1         1      0      0        0     0         0  File upload without a type filter or size limit
+   PSA-JS-208  medium        4         4      0      0        0     0         0  Debug endpoint or verbose error handler exposed
+   PSA-JS-227  medium        1         0      0      0        0     1         0  JSON Web Token that never expires, lives too long or ignores expiry
+   PSA-JS-231  medium        1         0      1      0        0     0         1  Symbolic link attack on a checked path
+   PSA-JS-232  medium      155        15     19      0        0   121        19  Unhandled promise rejection
+   PSA-JS-250  medium        1         1      0      0        0     0         0  Unbounded AI consumption
+   PSA-JS-270  medium        5         5      0      0        0     0         0  Directory listing exposed
+   PSA-JS-271  medium        1         1      0      0        0     0         0  Rate limiter keyed on a client-controlled header
+   PSA-JS-272  medium       10         6      4      0        0     0         2  Angular DomSanitizer bypass on a value that is not a constant
+   PSA-FILE-002 low           2         1      0      0        0     1         0  Container base image not pinned
+   (tests: alerts in test files, not sent to the agent; add --include tests)
+Report saved: C:\Program Files\Project\PR-Security-Agent\sandbox\juiceshop_reports\engine_agent\juice-shop-master_20261213-123431.json
+Readable report: C:\Program Files\Project\PR-Security-Agent\sandbox\juiceshop_reports\engine_agent\juice-shop-master_20261213-123431.md
