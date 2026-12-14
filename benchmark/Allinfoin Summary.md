@@ -8,7 +8,7 @@
 - The baselines caught 30 cases missed by both PR Security Agent runs; 41 cases were found by all four runs and 73 were missed by all four.
 - The 95% score intervals overlap for the two PR Security Agent runs and for CodeQL vs. Semgrep. These overlaps do not establish that the scores differ, nor do they prove the runs are statistically tied.
 - No run met the benchmark's "trusted for Python" requirements.
-- An extra engine-only run with all threat models (section 7) detected 197 cases and scored 67.2 against 63.6 for the engine-only run with the default threat model, with more false positives (412 against 345).
+- Two runs with all threat models (section 7) scored 67.2 (engine only) and 68.8 (engine + agent), against 63.6 and 65.6 with the default threat model. All threat models find more cases (197 and 198 against 183 and 184) and add false positives (412 and 281 against 345 and 212).
 
 ## 2. The benchmark
 
@@ -81,21 +81,26 @@ All rates below are fractions before display rounding. The scorer returns zero f
 | Label | Tool / version | Configuration | Date | Finding input to scorer | Results | Agent model | Run cost (USD) |
 |---|---|---|---|---|---:|---|---|
 | Engine | PR Security Agent | Engine only | 2026-12-08 | [Engine SARIF](nimbus/engine/nimbus-engine.sarif) | 558 | Not applicable | None (no agent) |
-| Triage | PR Security Agent | Engine + LLM triage | 2026-12-08 | [Triage SARIF](nimbus/engine_agent/nimbus-engine-agent.sarif) | 426 | `claude-sonnet-5-5` | $5.11 |
+| Triage | PR Security Agent | Engine + LLM triage | 2026-12-08 | [Triage SARIF](nimbus/engine_agent/nimbus-engine-agent.sarif) | 426 | `claude-sonnet-5-5` | $5.11\* |
 | Engine, all threat models | PR Security Agent | Engine only, `--threat-model all`, from scratch | 2026-12-13 | [Engine SARIF, all threat models](nimbus/engine_all/nimbus-engine-all.sarif) | 642 | Not applicable | None (no agent) |
+| Triage, all threat models | PR Security Agent | Engine + LLM triage, `--threat-model all`, from scratch | 2026-12-14 | [Triage SARIF, all threat models](nimbus/engine_agent_all/nimbus-engine-agent-all.sarif) | 512 | `claude-sonnet-5-5`, `claude-opus-5-5` | $23.78 |
 | Semgrep | Semgrep OSS 1.187.0 | Registry rules | 2026-12-01 | [Normalized findings](../../extra_baselines/benchmark-v1.3/semgrep-1.187.0/semgrep-1.187.0.findings.json), from [native JSON](../../extra_baselines/benchmark-v1.3/semgrep-1.187.0/nimbus-desk-semgrep-1.187.0.json) | 137 | Not applicable | Not available |
 | CodeQL | CodeQL 2.27.6 | Extended + local threat model + experimental security queries | 2026-12-02 | `codeql-extended-local-experimental.sarif`; not available in the repo, named in the [run analysis](codeql_2.27.6_analysis.md#9-files) | 287 | Not applicable | Not available |
 
 Both CodeQL owner runs are dated December 2. The selected configuration scored 45.68; the same-day Extended run scored 43.61 and reproduced the official Extended baseline. The other official configurations (Extended + local, Extended + experimental, security-and-quality) are from December 1. See the [CodeQL analysis](codeql_2.27.6_analysis.md). Costs for the Semgrep and CodeQL runs are not stated in the [manifest](../MANIFEST.csv) or the linked run analyses.
 
-**PR Security Agent runs.** The Engine and Triage runs scanned the Nimbus Desk application (293 files) with default settings: vulnerability checks at medium precision and above, the `remote` threat model and 473 checks (in `nimbus`). The extra run with all threat models is compared in section 7.
+**PR Security Agent runs.** The Engine and Triage runs scanned the Nimbus Desk application (293 files) with default settings: vulnerability checks at medium precision and above, the `remote` threat model and 473 checks (in `nimbus`). The two runs with all threat models (485 checks) are compared in section 7.
 
 | Run | Run time | Alerts reviewed by the agent | Alerts dismissed | Cost |
 |---|---:|---|---:|---:|
 | Engine | 11.9 min | Not applicable | Not applicable | None |
-| Triage | 27.4 min (of which the agent 14.9 min) | 558: 322 confirmed, 232 judged false positives, 4 left for manual review | 133 | $5.11 |
+| Triage | 27.4 min (of which the agent 14.9 min)\* | 558: 322 confirmed, 232 judged false positives, 4 left for manual review | 133 | $5.11\* |
+| Engine, all threat models | 9.9 min | Not applicable | Not applicable | None |
+| Triage, all threat models | 70.5 min (engine 8.5 min, agent 62 min) | 642: 354 confirmed, 285 judged false positives, 3 left for manual review | 131 | $23.78 |
 
-The agent removed false positives, which lifted precision, but it found no new cases: Triage detected one more case than the engine.
+\* Most of the Triage run's verdicts came from the agent's verdict cache: 433 of its 558 verdicts were cached at no cost, and only 125 were fresh reviews. Its $5.11 and its 14.9 agent minutes cover only those 125 reviews, so they are not a from-scratch cost or time. The two runs with all threat models were run from scratch with every cache off (the Triage run with all threat models had no cached verdicts), and its cost per alert (about $0.037) is close to the fresh-review cost of the Triage run (about $0.04).
+
+The agent removed false positives, which lifted precision, but it found almost no new cases: Triage detected one more case than the engine, and Triage with all threat models one more than the engine with all threat models.
 
 PR Security Agent 0.1.0, Codeblocks, Inspectra and Claude Code are listed in the [all-tools comparison](all_tools_comparison.md).
 
@@ -319,27 +324,29 @@ This is separate from the case comparison. The case CSVs record credited matches
 | Semgrep | `non-literal-import` (8), `dynamic-urllib-use-detected` (5), `django-no-csrf-token` (3); `request-data-write`, `ssrf-requests`, `direct-use-of-httpresponse`, `direct-use-of-jinja2`, `raw-html-format`, and `render-template-string` (2 each). | Tenth entry not available in the [Semgrep analysis](semgrep_1.187.0_analysis.md#45-rules). The reported names are rule-ID suffixes. |
 | CodeQL | `py/path-injection` (91), `py/reflective-xss` (14), `py/possible-timing-attack-against-hash` (11), `py/full-ssrf` (8), `py/prompt-injection` (5), `py/log-injection` (4), `py/csv-injection` (3), `py/template-injection` (3), `py/jinja2/autoescape-false` (3), `py/possible-timing-attack-sensitive-info` (3). | Full rule ranking reported in the [CodeQL analysis](codeql_2.27.6_analysis.md#4-what-the-local-threat-model-and-the-experimental-queries-added); all other rules had two or fewer. |
 
-## 7. Extra run: engine only, all threat models
+## 7. Runs with all threat models
 
-This run is not part of the five-run comparison above. It is the same engine-only scan with `--threat-model all` instead of the default `remote`, so command-line arguments, environment variables, standard input, files, database rows, queue messages and response data count as attacker-controlled input as well as HTTP input and model output. It was run from scratch (every cache off, nothing resumed, all 293 files parsed again) on 2026-12-13, with no agent and no cost, and took 9.9 minutes. Files are in `nimbus/engine_all`.
+These runs use `--threat-model all` instead of the default `remote`, so command-line arguments, environment variables, standard input, files, database rows, queue messages and response data count as attacker-controlled input as well as HTTP input and model output. They scan the same application with the same checks as the Engine and Triage runs above. Both were run from scratch (every cache off, including the agent's verdict cache, nothing resumed, all 293 files parsed again): the engine-only run on 2026-12-13 (no agent, no cost, 9.9 minutes) and the engine + agent run on 2026-12-14 (70.5 minutes, $23.78). Files are in `nimbus/engine_all` and `nimbus/engine_agent_all`.
 
-Both columns below are scored with the same scorer, the project's own reimplementation of the benchmark-v1.3 rubric (`scorers/bench_score.py`), so they can be compared with each other. The figures can differ slightly from the owner's scorer used in sections 5 and 6 (for example 345 false positives here against 343 above).
+All columns below are scored with the same scorer, the project's own reimplementation of the benchmark-v1.3 rubric (`scorers/bench_score.py`), so they can be compared with each other. The figures can differ slightly from the owner's scorer used in sections 5 and 6 (for example 345 false positives here against 343 above). The `remote` columns are the Engine and Triage runs of sections 5 and 6, scored with this scorer.
 
-| Metric | Engine, `remote` | Engine, `all` |
-| --- | --- | --- |
-| Benchmark score / 100 | 63.6 | **67.2** |
-| Grade | C | C |
-| Detected / 287 | 183 | **197** |
-| Recall | 63.8% | **68.6%** |
-| Precision | **34.7%** | 32.3% |
-| F1 | **44.9%** | 44.0% |
-| Must-find recall | 64.0% | **71.3%** |
-| Severity-weighted recall | 64.5% | **69.8%** |
-| Frequency-weighted recall | 65.2% | **69.5%** |
-| T3 + T4 recall | 65.6% | **68.8%** |
-| Exact CWE accuracy | **99.5%** | 97.5% |
-| Youden | 44.8% | **46.6%** |
-| False positives | **345** | 412 |
-| Traps flagged / 100 | **19 / 100** | 22 / 100 |
+| Metric | Engine, `remote` | Triage, `remote` | Engine, `all` | Triage, `all` |
+| --- | --- | --- | --- | --- |
+| Benchmark score / 100 | 63.6 | 65.6 | 67.2 | **68.8** |
+| Grade | **C** | **C** | **C** | **C** |
+| Detected / 287 | 183 | 184 | 197 | **198** |
+| Recall | 63.8% | 64.1% | 68.6% | **69.0%** |
+| Precision | 34.7% | **46.5%** | 32.3% | 41.3% |
+| F1 | 44.9% | **53.9%** | 44.0% | 51.7% |
+| Must-find recall | 64.0% | 64.0% | **71.3%** | **71.3%** |
+| Severity-weighted recall | 64.5% | 64.8% | 69.8% | **70.0%** |
+| Frequency-weighted recall | 65.2% | 65.6% | 69.5% | **69.9%** |
+| T3 + T4 recall | 65.6% | 66.7% | 68.8% | **69.9%** |
+| Exact CWE accuracy | **99.5%** | **99.5%** | 97.5% | 97.5% |
+| Youden | 44.8% | 54.1% | 46.6% | **55.0%** |
+| False positives | 345 | **212** | 412 | 281 |
+| Traps flagged / 100 | 19 / 100 | **10 / 100** | 22 / 100 | 14 / 100 |
 
-The 14 extra cases are in five categories: G1 path traversal and file handling (14 to 21 of 25), G9 OS command injection (8 to 11 of 13), G6 code injection (9 to 11 of 14), G11 injection (6 to 7 of 11) and A3 file access through AI tools (5 to 6 of 6). The other 26 categories have the same counts in both runs. Plain Python gains 9 cases (16 to 25 of 51). The largest false-positive rule is `PSA-PY-008`, file path built from untrusted input, which rises from 22 to 79 false positives.
+The 14 extra cases of the engine with all threat models are in five categories: G1 path traversal and file handling (14 to 21 of 25), G9 OS command injection (8 to 11 of 13), G6 code injection (9 to 11 of 14), G11 injection (6 to 7 of 11) and A3 file access through AI tools (5 to 6 of 6). The other 26 categories have the same counts in both runs. Plain Python gains 9 cases (16 to 25 of 51). The largest false-positive rule is `PSA-PY-008`, file path built from untrusted input, which rises from 22 to 79 false positives.
+
+The agent with all threat models reviewed 642 alerts (354 confirmed, 285 judged false positives, 3 left for manual review) and dismissed 131, so findings fell from 642 to 512. Its one extra case is in G3 resource exhaustion (11 to 12 of 17). It removed 131 false positives (412 to 281) and 8 flagged traps (22 to 14), but none of the 79 false positives of `PSA-PY-008`. Sonnet reviewed 501 alerts and Opus 141 (22%).

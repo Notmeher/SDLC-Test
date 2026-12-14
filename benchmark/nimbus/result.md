@@ -2,31 +2,34 @@
 
 Benchmark: Nimbus Desk, a Python application (Django, FastAPI, Flask, plain Python, and an LLM / MCP agent layer) with an answer key of **287 real vulnerabilities ("cases")** and **100 safe look-alikes ("traps")**. Each case has a file, a line and one CWE. Scored with the benchmark-v1.3 rubric (a score from 0 to 100 and a grade; A is 85 and above, B 75, C 60, D below).
 
-Scan target: 293 files. Settings common to all runs: vulnerability checks, medium precision and above. Three runs, each labelled below with its threat model: **engine only** and **engine plus agent**, where a Claude agent reviews every alert, both with the default `remote` threat model (473 checks); and **engine only with all threat models** (`--threat-model all`, 485 checks), which is also compared with the `remote` engine run in its own section below the tables.
+Scan target: 293 files. Settings common to all runs: vulnerability checks, medium precision and above. Four runs, each labelled with its threat model: **engine only** and **engine plus agent**, where a Claude agent reviews every alert, with the default `remote` threat model (473 checks); and the same two with all threat models (`--threat-model all`, 485 checks). The `all` runs are also compared with the `remote` engine run in their own sections below the tables.
 
 ## Result
 
-| Measure | Engine only, `remote` | Engine + agent, `remote` | Engine only, `all` |
-|---|---:|---:|---:|
-| **Benchmark score (0 to 100)** | **63.6** | **65.6** | **67.2** |
-| **Grade** | **C** | **C** | **C** |
-| Cases detected | 183 of 287 (63.8%) | 184 of 287 (64.1%) | 197 of 287 (68.6%) |
-| Precision | 34.7% | 46.5% | 32.3% |
-| F1 | 44.9% | 53.9% | 44.0% |
-| Must-find recall (136 critical and high cases of the two easier tiers) | 87 of 136 (64.0%) | 87 of 136 (64.0%) | 97 of 136 (71.3%) |
-| Severity-weighted recall | 64.5% | 64.8% | 69.8% |
-| Frequency-weighted recall | 65.2% | 65.6% | 69.5% |
-| CWE accuracy (exact CWE among detected cases) | 99.5% | 99.5% | 97.5% |
-| Recall on the hardest tiers (T3 and T4, 93 cases) | 65.6% | 66.7% | 68.8% |
-| Findings reported | 558 | 426 | 642 |
-| False positives | 345 | 212 | 412 |
-| Traps flagged (of 100) | 19 | 10 | 22 |
-| Youden score (recall minus trap false-positive rate) | 0.448 | 0.541 | 0.466 |
-| Run time | 11.9 min | 27.4 min (agent 14.9 min, cost $5.11) | 9.9 min (from scratch, no cache) |
+| Measure | Engine only, `remote` | Engine + agent, `remote` | Engine only, `all` | Engine + agent, `all` |
+|---|---:|---:|---:|---:|
+| **Benchmark score (0 to 100)** | **63.6** | **65.6** | **67.2** | **68.8** |
+| **Grade** | **C** | **C** | **C** | **C** |
+| Cases detected | 183 of 287 (63.8%) | 184 of 287 (64.1%) | 197 of 287 (68.6%) | 198 of 287 (69.0%) |
+| Precision | 34.7% | 46.5% | 32.3% | 41.3% |
+| F1 | 44.9% | 53.9% | 44.0% | 51.7% |
+| Must-find recall (136 critical and high cases of the two easier tiers) | 87 of 136 (64.0%) | 87 of 136 (64.0%) | 97 of 136 (71.3%) | 97 of 136 (71.3%) |
+| Severity-weighted recall | 64.5% | 64.8% | 69.8% | 70.0% |
+| Frequency-weighted recall | 65.2% | 65.6% | 69.5% | 69.9% |
+| CWE accuracy (exact CWE among detected cases) | 99.5% | 99.5% | 97.5% | 97.5% |
+| Recall on the hardest tiers (T3 and T4, 93 cases) | 65.6% | 66.7% | 68.8% | 69.9% |
+| Findings reported | 558 | 426 | 642 | 512 |
+| False positives | 345 | 212 | 412 | 281 |
+| Traps flagged (of 100) | 19 | 10 | 22 | 14 |
+| Youden score (recall minus trap false-positive rate) | 0.448 | 0.541 | 0.466 | 0.550 |
+| Run time | 11.9 min | 27.4 min (agent 14.9 min)\* | 9.9 min (from scratch, no cache) | 70.5 min (engine 8.5 min, agent 62 min; from scratch) |
+| Agent cost | none | $5.11\* | none | $23.78 |
 
-The two `remote` columns are the same scan before and after the agent's review. The `all` column is a separate engine-only scan with a wider set of input sources, so it is not comparable with the engine + agent column.
+\* Most of the `remote` agent run's verdicts came from the agent's verdict cache: 433 of its 558 verdicts were cached at no cost, and only 125 were fresh reviews. Its $5.11 and its 14.9 agent minutes therefore cover only those 125 reviews and are not a from-scratch cost or time. The `all` agent run had no cached verdicts, so all 642 alerts were reviewed by the model; its cost per alert (about $0.037) is close to the fresh-review cost of the `remote` run (about $0.04 per fresh alert).
 
-The agent run reviewed all 558 alerts (322 confirmed, 232 judged false positives, 4 left for manual review) and dismissed 133 of them. It removed false positives, which lifted precision by 12 points, but it found no new cases: recall rose by one case.
+Each engine + agent column is the scan in the column to its left plus the agent's review of its alerts. The `remote` and `all` columns are different scans with different sets of input sources, so compare engine against engine + agent within the same threat model.
+
+The `remote` agent run reviewed all 558 alerts (322 confirmed, 232 judged false positives, 4 left for manual review) and dismissed 133 of them. It removed false positives, which lifted precision by 12 points, but it found no new cases: recall rose by one case. The `all` agent run is described in its own section below.
 
 ## How the score is built
 
@@ -98,7 +101,7 @@ A case is detected when a finding is in the same file, within 3 lines of the cas
 
 ## Engine only, all threat models
 
-The same scan with `--threat-model all` instead of the default `remote`. Besides HTTP input and language-model output, command-line arguments, environment variables, standard input, files, database rows, queue messages and response data now count as attacker-controlled. The run was engine only (no agent, no cost) and from scratch: every cache was off (parse, compiled-query and result caches), nothing was resumed from an earlier run, and all 293 files were parsed again. It took 9.9 minutes in all (extraction 11 s, the Python checks about 6 min, the JavaScript checks 3 s, and about 3.7 min of start-up before the Python stage that I believe is loading the query pack with its cache off).
+The same scan with `--threat-model all` instead of the default `remote`. Besides HTTP input and language-model output, command-line arguments, environment variables, standard input, files, database rows, queue messages and response data now count as attacker-controlled. The run was engine only (no agent, no cost) and from scratch: every cache was off (parse, compiled-query and result caches), nothing was resumed, and all 293 files were parsed again. It took 9.9 minutes in all (extraction 11 s, the Python checks about 6 min, the JavaScript checks 3 s, and about 3.7 min of start-up before the Python stage that I believe is loading the query pack with its cache off).
 
 | Measure | Engine only, `remote` | Engine only, `all` |
 |---|---:|---:|
@@ -156,6 +159,44 @@ The 14 extra cases are all in five categories:
 - **What it costs:** the extra sources raise false positives from 345 to 412 and flagged traps from 19 to 22, so precision falls 2.4 points and F1 falls 0.9 points. The largest false-positive rule is `PSA-PY-008` (file path built from untrusted input), which rises from 22 to 79 false positives.
 - **Unchanged:** the other 26 categories have identical counts in both runs.
 
+## Engine + agent, all threat models
+
+The same `--threat-model all` scan, followed by the Claude agent reviewing every alert. The run was from scratch with every cache off, including the agent's verdict cache, so the model reviewed all 642 alerts and no verdict was served from a cache.
+
+| Measure | Engine only, `all` | Engine + agent, `all` |
+|---|---:|---:|
+| **Benchmark score (0 to 100)** | 67.2 | **68.8** |
+| **Grade** | C | **C** |
+| Cases detected | 197 of 287 (68.6%) | 198 of 287 (69.0%) |
+| Precision | 32.3% | **41.3%** |
+| F1 | 44.0% | **51.7%** |
+| Must-find recall | 97 of 136 (71.3%) | 97 of 136 (71.3%) |
+| Severity-weighted recall | 69.8% | 70.0% |
+| Frequency-weighted recall | 69.5% | 69.9% |
+| Recall on tiers T3 and T4 | 68.8% | 69.9% |
+| Findings reported | 642 | 512 |
+| False positives | 412 | **281** |
+| Traps flagged (of 100) | 22 | **14** |
+| Youden score | 0.466 | **0.550** |
+| Run time | 9.9 min | 70.5 min (engine 8.5 min, agent 62 min) |
+| Agent cost | none | $23.78 |
+
+| Score part | Weight | Engine only, `all` | Engine + agent, `all` |
+|---|---:|---:|---:|
+| Must-find recall | 30 points | 21.40 | 21.40 |
+| Frequency-weighted recall | 20 | 13.89 | 13.98 |
+| Severity-weighted recall | 15 | 10.47 | 10.50 |
+| Precision | 15 | 4.85 | 6.20 |
+| CWE accuracy | 10 | 9.75 | 9.75 |
+| Recall on tiers T3 and T4 | 10 | 6.88 | 6.99 |
+| **Total** | 100 | **67.24** | **68.82** |
+
+- **Verdicts:** the agent reviewed all 642 alerts: 354 confirmed, 285 judged false positives and 3 left for manual review. It dismissed 131, which is why 642 findings became 512. It dismisses a medium or low severity alert only when both Sonnet and Opus call it a confident false positive; high severity alerts are always kept.
+- **Models:** Sonnet reviewed 501 alerts and Opus 141 (22%). Opus costs more and runs more slowly, which likely explains the cost of about $0.037 per alert.
+- **What it adds:** one more case (198 instead of 197): resource exhaustion (G3) goes from 11 to 12 of 17, which also moves Tier 3 from 49 to 50 and plain Python from 25 to 26. Every other category and group has the same count.
+- **False positives:** they fall from 412 to 281 and flagged traps from 22 to 14, so precision rises 9 points. The largest false-positive rule, `PSA-PY-008` (file path built from untrusted input), keeps all 79 of its false positives; the agent removed none of them.
+- **Cost and time:** $23.72 for the alert reviews and $0.05 for two review tasks, about $0.037 per alert. The agent stage took 62 minutes (3,721 s) and the engine stage 8.5 minutes (508 s).
+
 ## Where the engine is weakest (`remote` run)
 
 The largest gaps:
@@ -176,4 +217,5 @@ The largest gaps:
 - `engine\`: the engine-only run (SARIF `nimbus-engine.sarif`, JSON and Markdown report, run log)
 - `engine_agent\`: the engine-plus-agent run (SARIF `nimbus-engine-agent.sarif`, JSON and Markdown report, run log)
 - `engine_all\`: the engine-only run with all threat models, from scratch (SARIF `nimbus-engine-all.sarif`, JSON and Markdown report, run log)
-- `engine_score.json`, `engine_agent_score.json` and `engine_all_score.json`: the scoring data (per case missed, per rule false positives, tier, framework and category breakdowns)
+- `engine_agent_all\`: the engine-plus-agent run with all threat models, from scratch (SARIF `nimbus-engine-agent-all.sarif` with dismissed alerts removed, JSON and Markdown report with every verdict, run log)
+- `engine_score.json`, `engine_agent_score.json`, `engine_all_score.json` and `engine_agent_all_score.json`: the scoring data (per case missed, per rule false positives, tier, framework and category breakdowns)

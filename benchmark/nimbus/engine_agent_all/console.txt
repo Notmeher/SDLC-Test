@@ -1,0 +1,1405 @@
+
+Agent router: engine+agent - 173 alert(s) need review, 469 alert(s) to verify, 2 review task(s) apply
+
+Agent triage of 642 vulnerability alert(s) (budget $210.00):
+  [2/642] PSA-PY-114 app/legacy_portal/views.py:102: true_positive (0.90, claude-sonnet-5-5, $0.035)
+  [3/642] PSA-PY-115 app/accounts/password_reset.py:74: false_positive (0.85, claude-sonnet-5-5, $0.040)
+  [4/642] PSA-PY-115 app/accounts/password_reset.py:93: false_positive (0.85, claude-sonnet-5-5, $0.012)
+  [5/642] PSA-PY-115 app/accounts/views.py:11: true_positive (0.80, claude-sonnet-5-5, $0.032)
+  [6/642] PSA-PY-115 app/admin/router.py:53: true_positive (0.93, claude-sonnet-5-5, $0.030)
+  [7/642] PSA-PY-115 app/admin/tenants.py:11: true_positive (0.85, claude-sonnet-5-5, $0.038)
+  [8/642] PSA-PY-115 app/core/cache.py:27: false_positive (0.88, claude-sonnet-5-5, $0.023)
+  [1/642] PSA-PY-114 app/core/datastore.py:98: needs_review (0.60, claude-opus-5-5, escalated, $0.277)
+  [10/642] PSA-PY-115 app/gateway/assistant_api.py:89: false_positive (0.90, claude-sonnet-5-5, $0.018)
+  [9/642] PSA-PY-115 app/core/settings_api.py:22: true_positive (0.78, claude-sonnet-5-5, $0.030)
+  [11/642] PSA-PY-115 app/gateway/operations_api.py:148: false_positive (0.90, claude-sonnet-5-5, $0.021)
+  [12/642] PSA-PY-115 app/gateway/operations_api.py:198: false_positive (0.85, claude-sonnet-5-5, $0.021)
+  [13/642] PSA-PY-115 app/gateway/operations_api.py:227: false_positive (0.85, claude-sonnet-5-5, $0.023)
+  [14/642] PSA-PY-115 app/gateway/product_api.py:69: false_positive (0.88, claude-sonnet-5-5, $0.024)
+  [17/642] PSA-PY-115 app/gateway/router.py:133: false_positive (0.85, claude-sonnet-5-5, $0.020)
+  [16/642] PSA-PY-115 app/gateway/product_api.py:227: false_positive (0.85, claude-sonnet-5-5, $0.033)
+  [15/642] PSA-PY-115 app/gateway/product_api.py:155: false_positive (0.92, claude-sonnet-5-5, $0.037)
+  [18/642] PSA-PY-115 app/legacy_portal/views.py:30: false_positive (0.88, claude-sonnet-5-5, $0.024)
+  [19/642] PSA-PY-115 app/legacy_portal/views.py:40: false_positive (0.88, claude-sonnet-5-5, $0.036)
+  [20/642] PSA-PY-115 app/mcp_client/api.py:20: true_positive (0.75, claude-sonnet-5-5, $0.034)
+  [21/642] PSA-PY-115 app/tools/api.py:76: true_positive (0.70, claude-sonnet-5-5, $0.030)
+  [22/642] PSA-PY-116 app/files/storage.py:38: true_positive (0.80, claude-sonnet-5-5, $0.019)
+  [23/642] PSA-PY-126 app/models/hub.py:20: true_positive (0.96, claude-sonnet-5-5, $0.023)
+  [24/642] PSA-PY-126 app/rag/embedder.py:56: true_positive (0.93, claude-sonnet-5-5, $0.020)
+  [25/642] PSA-PY-126 app/web/assistant/models.py:27: true_positive (0.95, claude-sonnet-5-5, $0.013)
+  [27/642] PSA-PY-129 app/agents/api.py:34: false_positive (0.92, claude-opus-5-5, $0.083)
+  [26/642] PSA-PY-129 app/agents/api.py:27: false_positive (0.92, claude-opus-5-5, $0.089)
+  [28/642] PSA-PY-129 app/core/entrypoints.py:74: false_positive (0.93, claude-opus-5-5, $0.093)
+  [30/642] PSA-PY-129 app/gateway/assistant_api.py:33: false_positive (0.93, claude-opus-5-5, $0.079)
+  [29/642] PSA-PY-129 app/gateway/actions_api.py:21: true_positive (0.80, claude-opus-5-5, $0.093)
+  [31/642] PSA-PY-129 app/gateway/assistant_api.py:58: false_positive (0.93, claude-opus-5-5, $0.087)
+  [32/642] PSA-PY-129 app/gateway/assistant_api.py:89: false_positive (0.93, claude-opus-5-5, $0.085)
+  [34/642] PSA-PY-129 app/gateway/operations_api.py:102: false_positive (0.92, claude-opus-5-5, $0.066)
+  [33/642] PSA-PY-129 app/gateway/assistant_api.py:107: false_positive (0.92, claude-opus-5-5, $0.078)
+  [36/642] PSA-PY-129 app/gateway/output_api.py:42: false_positive (0.92, claude-opus-5-5, $0.079)
+  [37/642] PSA-PY-129 app/gateway/product_api.py:141: false_positive (0.92, claude-opus-5-5, $0.064)
+  [35/642] PSA-PY-129 app/gateway/output_api.py:26: true_positive (0.80, claude-opus-5-5, $0.089)
+  [38/642] PSA-PY-129 app/gateway/product_api.py:155: false_positive (0.93, claude-opus-5-5, $0.082)
+  [40/642] PSA-PY-129 app/gateway/product_api.py:299: false_positive (0.92, claude-opus-5-5, $0.073)
+  [39/642] PSA-PY-129 app/gateway/product_api.py:251: false_positive (0.93, claude-opus-5-5, $0.086)
+  [41/642] PSA-PY-129 app/gateway/router.py:100: false_positive (0.93, claude-opus-5-5, $0.103)
+  [43/642] PSA-PY-129 app/gateway/router.py:256: false_positive (0.90, claude-opus-5-5, $0.074)
+  [42/642] PSA-PY-129 app/gateway/router.py:121: false_positive (0.92, claude-opus-5-5, $0.085)
+  [45/642] PSA-PY-129 app/models/serving_api.py:15: true_positive (0.85, claude-sonnet-5-5, $0.035)
+  [44/642] PSA-PY-129 app/models/api.py:39: false_positive (0.92, claude-opus-5-5, $0.070)
+  [46/642] PSA-PY-129 app/operations/router.py:1209: false_positive (0.93, claude-opus-5-5, $0.089)
+  [48/642] PSA-PY-132 app/gateway/llm.py:240: false_positive (0.75, claude-sonnet-5-5, $0.035)
+  [47/642] PSA-PY-129 app/rag/api.py:161: false_positive (0.92, claude-opus-5-5, $0.079)
+  [49/642] PSA-PY-162 app/admin/users.py:32: true_positive (0.85, claude-sonnet-5-5, $0.027)
+  [50/642] PSA-PY-163 app/accounts/auth_views.py:54: false_positive (0.93, claude-opus-5-5, $0.046)
+  [51/642] PSA-PY-163 app/billing/payments_webhooks.py:18: false_positive (0.95, claude-opus-5-5, $0.038)
+  [52/642] PSA-PY-163 app/integrations/partner_api.py:118: false_positive (0.96, claude-opus-5-5, $0.035)
+  [53/642] PSA-PY-163 app/integrations/partner_api.py:133: false_positive (0.95, claude-opus-5-5, $0.035)
+  [54/642] PSA-PY-163 app/legacy_portal/records.py:102: false_positive (0.95, claude-opus-5-5, $0.034)
+  [55/642] PSA-PY-163 app/legacy_portal/records.py:109: false_positive (0.97, claude-opus-5-5, $0.051)
+  [56/642] PSA-PY-163 app/web/assistant/review.py:39: false_positive (0.95, claude-opus-5-5, $0.034)
+  [57/642] PSA-PY-163 app/web/assistant/review.py:85: false_positive (0.95, claude-opus-5-5, $0.035)
+  [58/642] PSA-PY-163 app/web/views/library.py:98: false_positive (0.96, claude-opus-5-5, $0.045)
+  [59/642] PSA-PY-163 app/web/views/library.py:110: false_positive (0.96, claude-opus-5-5, $0.032)
+  [60/642] PSA-PY-163 app/web/views/library.py:163: false_positive (0.95, claude-opus-5-5, $0.032)
+  [61/642] PSA-PY-183 app/agents/api.py:27: true_positive (0.75, claude-sonnet-5-5, $0.031)
+  [63/642] PSA-PY-183 app/core/entrypoints.py:74: true_positive (0.75, claude-sonnet-5-5, $0.026)
+  [62/642] PSA-PY-183 app/agents/api.py:34: true_positive (0.70, claude-sonnet-5-5, $0.036)
+  [64/642] PSA-PY-183 app/gateway/actions_api.py:21: true_positive (0.60, claude-sonnet-5-5, $0.023)
+  [66/642] PSA-PY-183 app/gateway/output_api.py:42: true_positive (0.70, claude-sonnet-5-5, $0.025)
+  [67/642] PSA-PY-183 app/models/api.py:39: true_positive (0.60, claude-sonnet-5-5, $0.026)
+  [65/642] PSA-PY-183 app/gateway/output_api.py:26: false_positive (0.85, claude-opus-5-5, $0.077)
+  [68/642] PSA-PY-183 app/models/serving_api.py:15: true_positive (0.60, claude-sonnet-5-5, $0.025)
+  [70/642] PSA-PY-183 app/web/assistant/chat.py:21: true_positive (0.65, claude-sonnet-5-5, $0.032)
+  [69/642] PSA-PY-183 app/operations/router.py:1209: false_positive (0.93, claude-opus-5-5, $0.067)
+  [71/642] PSA-PY-183 app/web/assistant/chat.py:27: true_positive (0.60, claude-sonnet-5-5, $0.035)
+  [72/642] PSA-PY-183 app/web/assistant/chat.py:33: true_positive (0.85, claude-sonnet-5-5, $0.028)
+  [74/642] PSA-PY-183 app/web/assistant/chat.py:46: true_positive (0.70, claude-sonnet-5-5, $0.031)
+  [73/642] PSA-PY-183 app/web/assistant/chat.py:39: true_positive (0.70, claude-sonnet-5-5, $0.037)
+  [76/642] PSA-PY-183 app/web/assistant/delegation.py:40: true_positive (0.85, claude-sonnet-5-5, $0.022)
+  [75/642] PSA-PY-183 app/web/assistant/chat.py:52: true_positive (0.70, claude-sonnet-5-5, $0.029)
+  [78/642] PSA-PY-183 app/web/assistant/prompts.py:58: true_positive (0.60, claude-sonnet-5-5, $0.024)
+  [79/642] PSA-PY-183 app/web/assistant/prompts.py:65: true_positive (0.60, claude-sonnet-5-5, $0.029)
+  [77/642] PSA-PY-183 app/web/assistant/prompts.py:22: true_positive (0.70, claude-opus-5-5, $0.084)
+  [80/642] PSA-PY-183 app/web/assistant/review.py:28: true_positive (0.60, claude-sonnet-5-5, $0.022)
+  [82/642] PSA-PY-183 app/web/assistant/review.py:108: true_positive (0.70, claude-sonnet-5-5, $0.026)
+  [81/642] PSA-PY-183 app/web/assistant/review.py:97: true_positive (0.70, claude-sonnet-5-5, $0.039)
+  [83/642] PSA-PY-183 app/web/assistant/review.py:120: true_positive (0.70, claude-sonnet-5-5, $0.022)
+  [84/642] PSA-PY-183 app/web/assistant/trace.py:30: true_positive (0.70, claude-sonnet-5-5, $0.023)
+  [85/642] PSA-PY-183 app/web/views/chat.py:12: true_positive (0.72, claude-sonnet-5-5, $0.027)
+  [86/642] PSA-PY-183 app/web/views/chat.py:28: true_positive (0.75, claude-sonnet-5-5, $0.026)
+  [88/642] PSA-PY-210 app/core/utils.py:12: true_positive (0.80, claude-sonnet-5-5, $0.018)
+  [89/642] PSA-PY-210 app/core/utils.py:17: true_positive (0.80, claude-sonnet-5-5, $0.020)
+  [87/642] PSA-PY-183 app/web/views/links.py:18: false_positive (0.95, claude-opus-5-5, $0.046)
+  [90/642] PSA-PY-210 app/core/utils.py:35: true_positive (0.85, claude-sonnet-5-5, $0.018)
+  [92/642] PSA-PY-210 app/gateway/traces.py:37: true_positive (0.70, claude-sonnet-5-5, $0.034)
+  [91/642] PSA-PY-210 app/gateway/templates.py:81: false_positive (0.97, claude-opus-5-5, $0.047)
+  [93/642] PSA-PY-210 app/integrations/partner_api.py:99: false_positive (0.90, claude-opus-5-5, $0.076)
+  [94/642] PSA-PY-210 app/tools/registry.py:49: false_positive (0.97, claude-opus-5-5, $0.044)
+  [96/642] PSA-PY-212 app/files/archives.py:27: true_positive (0.85, claude-sonnet-5-5, $0.016)
+  [97/642] PSA-PY-212 app/integrations/config_import.py:12: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [95/642] PSA-PY-210 app/web/assistant/review.py:50: false_positive (0.90, claude-opus-5-5, $0.079)
+  [99/642] PSA-PY-212 app/integrations/xml_import.py:13: true_positive (0.85, claude-sonnet-5-5, $0.024)
+  [98/642] PSA-PY-212 app/integrations/saml.py:24: false_positive (0.85, claude-opus-5-5, $0.072)
+  [100/642] PSA-PY-212 app/web/views/library.py:98: false_positive (0.88, claude-opus-5-5, $0.091)
+  [101/642] PSA-PY-212 app/web/views/library.py:134: false_positive (0.85, claude-opus-5-5, $0.088)
+  [102/642] PSA-PY-213 app/product.py:54: false_positive (0.90, claude-opus-5-5, $0.085)
+  [103/642] PSA-PY-213 app/product.py:59: false_positive (0.90, claude-opus-5-5, $0.073)
+  [105/642] PSA-PY-236 app/accounts/urls.py:10: false_positive (0.88, claude-opus-5-5, $0.115)
+  [104/642] PSA-PY-236 app/accounts/urls.py:9: false_positive (0.88, claude-opus-5-5, $0.130)
+  [106/642] PSA-PY-236 app/accounts/urls.py:11: false_positive (0.85, claude-opus-5-5, $0.120)
+  [109/642] PSA-PY-236 app/accounts/urls.py:20: true_positive (0.80, claude-sonnet-5-5, $0.035)
+  [107/642] PSA-PY-236 app/accounts/urls.py:16: false_positive (0.88, claude-opus-5-5, $0.121)
+  [108/642] PSA-PY-236 app/accounts/urls.py:18: false_positive (0.90, claude-opus-5-5, $0.123)
+  [110/642] PSA-PY-236 app/billing/urls.py:7: false_positive (0.85, claude-opus-5-5, $0.068)
+  [111/642] PSA-PY-236 app/billing/urls.py:8: false_positive (0.88, claude-opus-5-5, $0.147)
+  [112/642] PSA-PY-236 app/billing/urls.py:9: true_positive (0.75, claude-opus-5-5, $0.141)
+  [113/642] PSA-PY-236 app/billing/urls.py:10: false_positive (0.90, claude-opus-5-5, $0.103)
+  [114/642] PSA-PY-236 app/billing/urls.py:11: false_positive (0.85, claude-opus-5-5, $0.067)
+  [117/642] PSA-PY-236 app/billing/urls.py:14: true_positive (0.85, claude-sonnet-5-5, $0.027)
+  [116/642] PSA-PY-236 app/billing/urls.py:13: false_positive (0.88, claude-opus-5-5, $0.062)
+  [115/642] PSA-PY-236 app/billing/urls.py:12: false_positive (0.86, claude-opus-5-5, $0.123)
+  [120/642] PSA-PY-236 app/billing/urls.py:17: false_positive (0.85, claude-opus-5-5, $0.119)
+  [118/642] PSA-PY-236 app/billing/urls.py:15: false_positive (0.88, claude-opus-5-5, $0.124)
+  [119/642] PSA-PY-236 app/billing/urls.py:16: false_positive (0.88, claude-opus-5-5, $0.125)
+  [123/642] PSA-PY-236 app/billing/urls.py:20: false_positive (0.88, claude-opus-5-5, $0.102)
+  [121/642] PSA-PY-236 app/billing/urls.py:18: false_positive (0.88, claude-opus-5-5, $0.133)
+  [122/642] PSA-PY-236 app/billing/urls.py:19: false_positive (0.90, claude-opus-5-5, $0.117)
+  [124/642] PSA-PY-236 app/legacy_portal/urls.py:11: false_positive (0.90, claude-opus-5-5, $0.099)
+  [125/642] PSA-PY-236 app/legacy_portal/urls.py:12: false_positive (0.92, claude-opus-5-5, $0.101)
+  [126/642] PSA-PY-236 app/legacy_portal/urls.py:13: false_positive (0.92, claude-opus-5-5, $0.094)
+  [129/642] PSA-PY-236 app/legacy_portal/urls.py:17: false_positive (0.90, claude-opus-5-5, $0.107)
+  [127/642] PSA-PY-236 app/legacy_portal/urls.py:15: false_positive (0.90, claude-opus-5-5, $0.098)
+  [128/642] PSA-PY-236 app/legacy_portal/urls.py:16: false_positive (0.92, claude-opus-5-5, $0.109)
+  [131/642] PSA-PY-236 app/legacy_portal/urls.py:19: false_positive (0.88, claude-opus-5-5, $0.065)
+  [130/642] PSA-PY-236 app/legacy_portal/urls.py:18: false_positive (0.88, claude-opus-5-5, $0.083)
+  [132/642] PSA-PY-236 app/legacy_portal/urls.py:20: false_positive (0.90, claude-opus-5-5, $0.098)
+  [134/642] PSA-PY-236 app/legacy_portal/urls.py:22: false_positive (0.92, claude-opus-5-5, $0.102)
+  [133/642] PSA-PY-236 app/legacy_portal/urls.py:21: false_positive (0.90, claude-opus-5-5, $0.124)
+  [135/642] PSA-PY-236 app/legacy_portal/urls.py:23: false_positive (0.92, claude-opus-5-5, $0.106)
+  [136/642] PSA-PY-236 app/legacy_portal/urls.py:24: false_positive (0.92, claude-opus-5-5, $0.112)
+  [137/642] PSA-PY-236 app/legacy_portal/urls.py:25: false_positive (0.92, claude-opus-5-5, $0.109)
+  [138/642] PSA-PY-236 app/legacy_portal/urls.py:26: false_positive (0.92, claude-opus-5-5, $0.101)
+  [139/642] PSA-PY-236 app/legacy_portal/urls.py:27: false_positive (0.88, claude-opus-5-5, $0.088)
+  [140/642] PSA-PY-236 app/legacy_portal/urls.py:28: false_positive (0.88, claude-opus-5-5, $0.089)
+  [141/642] PSA-PY-236 app/legacy_portal/urls.py:29: false_positive (0.90, claude-opus-5-5, $0.090)
+  [142/642] PSA-PY-236 app/legacy_portal/urls.py:31: false_positive (0.92, claude-opus-5-5, $0.126)
+  [143/642] PSA-PY-236 app/legacy_portal/urls.py:34: false_positive (0.90, claude-opus-5-5, $0.119)
+  [144/642] PSA-PY-236 app/legacy_portal/urls.py:35: true_positive (0.75, claude-opus-5-5, $0.146)
+  [145/642] PSA-PY-236 app/legacy_portal/urls.py:36: false_positive (0.90, claude-opus-5-5, $0.106)
+  [146/642] PSA-PY-236 app/legacy_portal/urls.py:37: false_positive (0.90, claude-opus-5-5, $0.123)
+  [147/642] PSA-PY-236 app/legacy_portal/urls.py:38: false_positive (0.85, claude-opus-5-5, $0.071)
+  [148/642] PSA-PY-236 app/legacy_portal/urls.py:39: false_positive (0.90, claude-opus-5-5, $0.102)
+  [151/642] PSA-PY-251 app/accounts/password_reset.py:45: false_positive (0.85, claude-sonnet-5-5, $0.017)
+  [149/642] PSA-PY-236 app/legacy_portal/urls.py:40: false_positive (0.90, claude-opus-5-5, $0.127)
+  [150/642] PSA-PY-236 app/legacy_portal/urls.py:41: false_positive (0.92, claude-opus-5-5, $0.128)
+  [152/642] PSA-PY-251 app/accounts/password_reset.py:47: false_positive (0.85, claude-sonnet-5-5, $0.019)
+  [153/642] PSA-PY-251 app/admin/router.py:42: true_positive (0.93, claude-sonnet-5-5, $0.030)
+  [155/642] PSA-PY-251 app/core/datastore.py:68: true_positive (0.85, claude-sonnet-5-5, $0.025)
+  [154/642] PSA-PY-251 app/admin/router.py:44: true_positive (0.93, claude-sonnet-5-5, $0.035)
+  [156/642] PSA-PY-251 app/jobs/worker.py:35: false_positive (0.88, claude-sonnet-5-5, $0.021)
+  [157/642] PSA-PY-251 app/models/registry_api.py:46: true_positive (0.88, claude-sonnet-5-5, $0.029)
+  [158/642] PSA-PY-251 app/operations/router.py:450: false_positive (0.93, claude-sonnet-5-5, $0.039)
+  [159/642] PSA-PY-251 app/operations/router.py:458: false_positive (0.88, claude-sonnet-5-5, $0.030)
+  [160/642] PSA-PY-252 app/agents/analyst_agent.py:20: true_positive (0.88, claude-sonnet-5-5, $0.029)
+  [162/642] PSA-PY-253 app/integrations/partner_api.py:99: false_positive (0.93, claude-sonnet-5-5, $0.018)
+  [163/642] PSA-PY-253 app/mcp_server/dispatcher.py:58: true_positive (0.85, claude-sonnet-5-5, $0.030)
+  [164/642] PSA-PY-253 app/models/loader.py:95: false_positive (0.80, claude-sonnet-5-5, $0.033)
+  [165/642] PSA-PY-253 app/pipelines/runner.py:42: false_positive (0.72, claude-sonnet-5-5, $0.032)
+  [161/642] PSA-PY-252 app/operations/router.py:1230: false_positive (0.90, claude-opus-5-5, $0.129)
+  [168/642] PSA-PY-256 app/web/assistant/access.py:29: true_positive (0.93, claude-sonnet-5-5, $0.030)
+  [169/642] PSA-PY-256 app/web/assistant/access.py:40: true_positive (0.93, claude-sonnet-5-5, $0.040)
+  [166/642] PSA-PY-256 app/rag/service.py:169: false_positive (0.88, claude-opus-5-5, $0.147)
+  [167/642] PSA-PY-256 app/rag/vector_store.py:123: true_positive (0.88, claude-opus-5-5, $0.119)
+  [171/642] PSA-PY-257 app/admin/diagnostics.py:44: true_positive (0.80, claude-sonnet-5-5, $0.028)
+  [172/642] PSA-PY-257 app/admin/router.py:53: true_positive (0.92, claude-sonnet-5-5, $0.029)
+  [174/642] PSA-FILE-007 requirements.txt:8: true_positive (0.80, claude-sonnet-5-5, $0.020)
+  [173/642] PSA-PY-257 app/core/entrypoints.py:62: true_positive (0.85, claude-sonnet-5-5, $0.031)
+  [170/642] PSA-PY-256 app/web/assistant/knowledge.py:38: false_positive (0.92, claude-opus-5-5, $0.114)
+  [175/642] PSA-FILE-007 requirements.txt:95: true_positive (0.85, claude-sonnet-5-5, $0.012)
+  [176/642] PSA-FILE-007 requirements.txt:110: true_positive (0.85, claude-sonnet-5-5, $0.023)
+  [178/642] PSA-FILE-007 requirements.txt:197: true_positive (0.70, claude-sonnet-5-5, $0.011)
+  [177/642] PSA-FILE-007 requirements.txt:195: true_positive (0.75, claude-sonnet-5-5, $0.019)
+  [179/642] PSA-FILE-007 requirements.txt:199: true_positive (0.70, claude-sonnet-5-5, $0.016)
+  [181/642] PSA-FILE-007 requirements.txt:206: true_positive (0.70, claude-sonnet-5-5, $0.014)
+  [182/642] PSA-FILE-007 requirements.txt:213: true_positive (0.80, claude-sonnet-5-5, $0.017)
+  [183/642] PSA-FILE-007 requirements.txt:215: true_positive (0.75, claude-sonnet-5-5, $0.017)
+  [184/642] PSA-FILE-007 requirements.txt:228: true_positive (0.80, claude-sonnet-5-5, $0.016)
+  [185/642] PSA-FILE-007 requirements.txt:254: true_positive (0.70, claude-sonnet-5-5, $0.015)
+  [180/642] PSA-FILE-007 requirements.txt:204: needs_review (0.60, claude-opus-5-5, escalated, $0.086)
+  [186/642] PSA-FILE-007 requirements.txt:297: true_positive (0.75, claude-sonnet-5-5, $0.013)
+  [187/642] PSA-FILE-007 requirements.txt:305: true_positive (0.80, claude-sonnet-5-5, $0.012)
+  [188/642] PSA-FILE-007 requirements.txt:307: true_positive (0.80, claude-sonnet-5-5, $0.019)
+  [189/642] PSA-FILE-007 requirements.txt:317: true_positive (0.75, claude-sonnet-5-5, $0.012)
+  [190/642] PSA-FILE-007 requirements.txt:348: true_positive (0.80, claude-sonnet-5-5, $0.016)
+  [192/642] PSA-FILE-007 requirements.txt:354: true_positive (0.75, claude-sonnet-5-5, $0.011)
+  [191/642] PSA-FILE-007 requirements.txt:350: true_positive (0.75, claude-sonnet-5-5, $0.013)
+  [193/642] PSA-FILE-007 requirements.txt:362: true_positive (0.80, claude-sonnet-5-5, $0.017)
+  [194/642] PSA-FILE-007 requirements.txt:383: true_positive (0.80, claude-sonnet-5-5, $0.014)
+  [196/642] PSA-FILE-007 requirements.txt:422: true_positive (0.70, claude-sonnet-5-5, $0.012)
+  [195/642] PSA-FILE-007 requirements.txt:420: true_positive (0.70, claude-sonnet-5-5, $0.016)
+  [197/642] PSA-FILE-007 requirements.txt:441: true_positive (0.80, claude-sonnet-5-5, $0.013)
+  [198/642] PSA-FILE-007 requirements.txt:459: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [199/642] PSA-FILE-007 requirements.txt:469: true_positive (0.80, claude-sonnet-5-5, $0.017)
+  [200/642] PSA-FILE-007 requirements.txt:511: true_positive (0.60, claude-sonnet-5-5, $0.016)
+  [202/642] PSA-PY-008 app/accounts/avatar.py:19: true_positive (0.90, claude-sonnet-5-5, $0.034)
+  [203/642] PSA-PY-008 app/accounts/avatar.py:20: true_positive (0.92, claude-sonnet-5-5, $0.026)
+  [204/642] PSA-PY-008 app/accounts/session_restore.py:22: true_positive (0.85, claude-sonnet-5-5, $0.019)
+  [205/642] PSA-PY-008 app/agents/model_loading.py:24: false_positive (0.93, claude-sonnet-5-5, $0.018)
+  [206/642] PSA-PY-008 app/core/datastore.py:33: false_positive (0.85, claude-sonnet-5-5, $0.014)
+  [207/642] PSA-PY-008 app/core/datastore.py:34: false_positive (0.85, claude-sonnet-5-5, $0.020)
+  [201/642] PSA-PY-003 app/legacy_portal/views.py:22: false_positive (0.85, claude-opus-5-5, $0.173)
+  [209/642] PSA-PY-008 app/core/i18n.py:10: true_positive (0.90, claude-sonnet-5-5, $0.024)
+  [208/642] PSA-PY-008 app/core/http.py:18: false_positive (0.80, claude-sonnet-5-5, $0.033)
+  [210/642] PSA-PY-008 app/core/paths.py:9: false_positive (0.85, claude-sonnet-5-5, $0.018)
+  [211/642] PSA-PY-008 app/core/paths.py:10: false_positive (0.90, claude-sonnet-5-5, $0.017)
+  [212/642] PSA-PY-008 app/core/paths.py:21: false_positive (0.85, claude-sonnet-5-5, $0.028)
+  [213/642] PSA-PY-008 app/core/paths.py:28: false_positive (0.85, claude-sonnet-5-5, $0.023)
+  [214/642] PSA-PY-008 app/files/downloads.py:25: false_positive (0.90, claude-sonnet-5-5, $0.020)
+  [215/642] PSA-PY-008 app/files/downloads.py:27: false_positive (0.85, claude-sonnet-5-5, $0.019)
+  [216/642] PSA-PY-008 app/files/storage.py:14: true_positive (0.93, claude-sonnet-5-5, $0.023)
+  [217/642] PSA-PY-008 app/files/storage.py:21: false_positive (0.75, claude-sonnet-5-5, $0.029)
+  [218/642] PSA-PY-008 app/files/storage.py:36: false_positive (0.88, claude-sonnet-5-5, $0.023)
+  [219/642] PSA-PY-008 app/files/storage.py:38: false_positive (0.90, claude-sonnet-5-5, $0.025)
+  [220/642] PSA-PY-008 app/files/uploads.py:21: false_positive (0.80, claude-sonnet-5-5, $0.018)
+  [221/642] PSA-PY-008 app/files/uploads.py:33: false_positive (0.88, claude-sonnet-5-5, $0.029)
+  [222/642] PSA-PY-008 app/files/uploads.py:58: false_positive (0.85, claude-sonnet-5-5, $0.025)
+  [223/642] PSA-PY-008 app/gateway/actions_api.py:34: true_positive (0.95, claude-sonnet-5-5, $0.027)
+  [224/642] PSA-PY-008 app/gateway/assistant_api.py:47: false_positive (0.85, claude-sonnet-5-5, $0.025)
+  [226/642] PSA-PY-008 app/gateway/assistant_api.py:49: false_positive (0.90, claude-sonnet-5-5, $0.024)
+  [225/642] PSA-PY-008 app/gateway/assistant_api.py:48: false_positive (0.82, claude-sonnet-5-5, $0.027)
+  [227/642] PSA-PY-008 app/gateway/assistant_api.py:52: false_positive (0.88, claude-sonnet-5-5, $0.033)
+  [228/642] PSA-PY-008 app/gateway/assistant_api.py:71: false_positive (0.85, claude-sonnet-5-5, $0.025)
+  [229/642] PSA-PY-008 app/gateway/assistant_api.py:72: false_positive (0.85, claude-sonnet-5-5, $0.027)
+  [230/642] PSA-PY-008 app/gateway/run_api.py:61: false_positive (0.82, claude-sonnet-5-5, $0.017)
+  [231/642] PSA-PY-008 app/gateway/run_api.py:62: false_positive (0.90, claude-sonnet-5-5, $0.017)
+  [232/642] PSA-PY-008 app/gateway/run_api.py:65: false_positive (0.90, claude-sonnet-5-5, $0.025)
+  [233/642] PSA-PY-008 app/gateway/static_files.py:13: true_positive (0.95, claude-sonnet-5-5, $0.019)
+  [234/642] PSA-PY-008 app/integrations/files_api.py:16: true_positive (0.96, claude-sonnet-5-5, $0.024)
+  [235/642] PSA-PY-008 app/integrations/files_api.py:17: true_positive (0.93, claude-sonnet-5-5, $0.021)
+  [236/642] PSA-PY-008 app/integrations/git_sync.py:61: false_positive (0.85, claude-sonnet-5-5, $0.021)
+  [237/642] PSA-PY-008 app/integrations/git_sync.py:63: false_positive (0.92, claude-sonnet-5-5, $0.026)
+  [238/642] PSA-PY-008 app/integrations/partner_api.py:178: false_positive (0.80, claude-sonnet-5-5, $0.034)
+  [239/642] PSA-PY-008 app/integrations/partner_api.py:179: false_positive (0.88, claude-sonnet-5-5, $0.040)
+  [240/642] PSA-PY-008 app/jobs/backups.py:26: false_positive (0.85, claude-sonnet-5-5, $0.021)
+  [241/642] PSA-PY-008 app/jobs/backups.py:27: false_positive (0.90, claude-sonnet-5-5, $0.019)
+  [244/642] PSA-PY-008 app/legacy_portal/documents.py:33: true_positive (0.90, claude-sonnet-5-5, $0.021)
+  [243/642] PSA-PY-008 app/legacy_portal/documents.py:23: true_positive (0.93, claude-sonnet-5-5, $0.025)
+  [242/642] PSA-PY-008 app/jobs/cleanup.py:13: true_positive (0.72, claude-sonnet-5-5, $0.040)
+  [245/642] PSA-PY-008 app/legacy_portal/documents.py:41: false_positive (0.85, claude-sonnet-5-5, $0.026)
+  [247/642] PSA-PY-008 app/legacy_portal/records.py:29: false_positive (0.90, claude-sonnet-5-5, $0.024)
+  [246/642] PSA-PY-008 app/legacy_portal/documents.py:60: true_positive (0.90, claude-sonnet-5-5, $0.028)
+  [248/642] PSA-PY-008 app/legacy_portal/records.py:42: false_positive (0.85, claude-sonnet-5-5, $0.020)
+  [250/642] PSA-PY-008 app/legacy_portal/records.py:53: false_positive (0.92, claude-sonnet-5-5, $0.022)
+  [249/642] PSA-PY-008 app/legacy_portal/records.py:50: false_positive (0.93, claude-sonnet-5-5, $0.020)
+  [251/642] PSA-PY-008 app/legacy_portal/records.py:60: false_positive (0.95, claude-sonnet-5-5, $0.020)
+  [252/642] PSA-PY-008 app/legacy_portal/records.py:61: false_positive (0.92, claude-sonnet-5-5, $0.021)
+  [253/642] PSA-PY-008 app/legacy_portal/records.py:63: false_positive (0.93, claude-sonnet-5-5, $0.022)
+  [254/642] PSA-PY-008 app/legacy_portal/records.py:71: false_positive (0.90, claude-sonnet-5-5, $0.020)
+  [256/642] PSA-PY-008 app/legacy_portal/records.py:119: false_positive (0.93, claude-sonnet-5-5, $0.010)
+  [255/642] PSA-PY-008 app/legacy_portal/records.py:74: false_positive (0.90, claude-sonnet-5-5, $0.021)
+  [258/642] PSA-PY-008 app/mcp_server/tools/fs_tools.py:13: true_positive (0.90, claude-sonnet-5-5, $0.021)
+  [257/642] PSA-PY-008 app/main.py:74: false_positive (0.85, claude-sonnet-5-5, $0.020)
+  [259/642] PSA-PY-008 app/mcp_server/tools/review_tools.py:58: false_positive (0.90, claude-sonnet-5-5, $0.015)
+  [260/642] PSA-PY-008 app/mcp_server/tools/review_tools.py:59: false_positive (0.93, claude-sonnet-5-5, $0.016)
+  [261/642] PSA-PY-008 app/mcp_server/tools/review_tools.py:62: false_positive (0.93, claude-sonnet-5-5, $0.018)
+  [262/642] PSA-PY-008 app/mcp_server/tools/review_tools.py:80: false_positive (0.85, claude-sonnet-5-5, $0.017)
+  [263/642] PSA-PY-008 app/mcp_server/tools/review_tools.py:128: false_positive (0.85, claude-sonnet-5-5, $0.016)
+  [264/642] PSA-PY-008 app/mcp_server/tools/review_tools.py:129: false_positive (0.92, claude-sonnet-5-5, $0.017)
+  [265/642] PSA-PY-008 app/mcp_server/tools/review_tools.py:132: false_positive (0.90, claude-sonnet-5-5, $0.018)
+  [266/642] PSA-PY-008 app/models/loader.py:124: false_positive (0.82, claude-sonnet-5-5, $0.018)
+  [267/642] PSA-PY-008 app/models/loader.py:127: false_positive (0.88, claude-sonnet-5-5, $0.019)
+  [268/642] PSA-PY-008 app/pipelines/csv_export.py:18: false_positive (0.80, claude-sonnet-5-5, $0.021)
+  [269/642] PSA-PY-008 app/pipelines/file_staging.py:19: true_positive (0.85, claude-sonnet-5-5, $0.029)
+  [270/642] PSA-PY-008 app/pipelines/file_staging.py:21: false_positive (0.75, claude-sonnet-5-5, $0.021)
+  [271/642] PSA-PY-008 app/pipelines/file_staging.py:29: true_positive (0.72, claude-sonnet-5-5, $0.023)
+  [272/642] PSA-PY-008 app/pipelines/file_staging.py:31: false_positive (0.75, claude-sonnet-5-5, $0.023)
+  [273/642] PSA-PY-008 app/pipelines/file_staging.py:38: true_positive (0.82, claude-sonnet-5-5, $0.026)
+  [274/642] PSA-PY-008 app/pipelines/file_staging.py:51: false_positive (0.82, claude-sonnet-5-5, $0.021)
+  [275/642] PSA-PY-008 app/pipelines/html_digest.py:30: false_positive (0.85, claude-sonnet-5-5, $0.019)
+  [276/642] PSA-PY-008 app/pipelines/html_digest.py:46: false_positive (0.90, claude-sonnet-5-5, $0.019)
+  [277/642] PSA-PY-008 app/pipelines/maintenance.py:35: false_positive (0.90, claude-sonnet-5-5, $0.018)
+  [278/642] PSA-PY-008 app/pipelines/maintenance.py:36: false_positive (0.88, claude-sonnet-5-5, $0.018)
+  [279/642] PSA-PY-008 app/pipelines/maintenance.py:39: false_positive (0.90, claude-sonnet-5-5, $0.019)
+  [280/642] PSA-PY-008 app/pipelines/maintenance.py:93: false_positive (0.85, claude-sonnet-5-5, $0.018)
+  [281/642] PSA-PY-008 app/pipelines/maintenance.py:102: false_positive (0.88, claude-sonnet-5-5, $0.019)
+  [282/642] PSA-PY-008 app/pipelines/maintenance.py:175: false_positive (0.85, claude-sonnet-5-5, $0.021)
+  [283/642] PSA-PY-008 app/pipelines/partner_files.py:14: true_positive (0.75, claude-sonnet-5-5, $0.023)
+  [284/642] PSA-PY-008 app/rag/embedder_cache.py:14: false_positive (0.85, claude-sonnet-5-5, $0.018)
+  [285/642] PSA-PY-008 app/rag/embedder_cache.py:16: false_positive (0.93, claude-sonnet-5-5, $0.021)
+  [286/642] PSA-PY-008 app/rag/sources_api.py:10: true_positive (0.95, claude-sonnet-5-5, $0.020)
+  [287/642] PSA-PY-008 app/rag/vector_store.py:157: true_positive (0.93, claude-sonnet-5-5, $0.018)
+  [288/642] PSA-PY-008 app/reports/csv_export.py:18: false_positive (0.85, claude-sonnet-5-5, $0.032)
+  [290/642] PSA-PY-008 app/reports/csv_export.py:28: true_positive (0.93, claude-sonnet-5-5, $0.020)
+  [289/642] PSA-PY-008 app/reports/csv_export.py:20: false_positive (0.85, claude-sonnet-5-5, $0.027)
+  [291/642] PSA-PY-008 app/reports/report_viewer.py:12: true_positive (0.93, claude-sonnet-5-5, $0.029)
+  [293/642] PSA-PY-008 app/seed.py:106: false_positive (0.85, claude-sonnet-5-5, $0.026)
+  [292/642] PSA-PY-008 app/reports/report_viewer.py:26: true_positive (0.95, claude-sonnet-5-5, $0.024)
+  [294/642] PSA-PY-008 app/seed.py:109: false_positive (0.90, claude-sonnet-5-5, $0.026)
+  [296/642] PSA-PY-008 app/tools/file_tool.py:30: true_positive (0.96, claude-sonnet-5-5, $0.020)
+  [295/642] PSA-PY-008 app/tools/file_tool.py:20: true_positive (0.85, claude-sonnet-5-5, $0.037)
+  [297/642] PSA-PY-008 app/web/assistant/files.py:15: true_positive (0.95, claude-sonnet-5-5, $0.018)
+  [298/642] PSA-PY-008 app/web/views/attachments.py:11: true_positive (0.95, claude-sonnet-5-5, $0.024)
+  [299/642] PSA-PY-008 app/web/views/library.py:36: false_positive (0.85, claude-sonnet-5-5, $0.033)
+  [300/642] PSA-PY-008 app/web/views/library.py:37: false_positive (0.85, claude-sonnet-5-5, $0.025)
+  [301/642] PSA-PY-008 app/web/views/library.py:52: false_positive (0.93, claude-sonnet-5-5, $0.018)
+  [302/642] PSA-PY-008 app/web/views/library.py:53: false_positive (0.92, claude-sonnet-5-5, $0.021)
+  [303/642] PSA-PY-008 app/web/views/library.py:55: false_positive (0.88, claude-sonnet-5-5, $0.021)
+  [304/642] PSA-PY-008 app/web/views/upload.py:20: true_positive (0.82, claude-sonnet-5-5, $0.030)
+  [305/642] PSA-PY-008 app/workspace/service.py:602: false_positive (0.90, claude-sonnet-5-5, $0.023)
+  [306/642] PSA-PY-008 app/workspace/service.py:612: false_positive (0.90, claude-sonnet-5-5, $0.024)
+  [307/642] PSA-PY-008 app/workspace/service.py:621: false_positive (0.85, claude-sonnet-5-5, $0.021)
+  [308/642] PSA-PY-008 app/workspace/service.py:631: false_positive (0.90, claude-sonnet-5-5, $0.019)
+  [309/642] PSA-PY-009 app/files/archives.py:17: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [311/642] PSA-PY-011 app/files/archives.py:17: true_positive (0.95, claude-sonnet-5-5, $0.015)
+  [310/642] PSA-PY-009 app/pipelines/file_staging.py:61: true_positive (0.80, claude-sonnet-5-5, $0.020)
+  [312/642] PSA-PY-011 app/pipelines/file_staging.py:61: true_positive (0.85, claude-sonnet-5-5, $0.020)
+  [313/642] PSA-PY-012 app/pipelines/maintenance.py:29: false_positive (0.90, claude-sonnet-5-5, $0.020)
+  [314/642] PSA-PY-015 app/notifications/email_templates.py:64: true_positive (0.96, claude-sonnet-5-5, $0.024)
+  [315/642] PSA-PY-015 app/notifications/sms.py:5: true_positive (0.93, claude-sonnet-5-5, $0.015)
+  [316/642] PSA-PY-015 app/web/views/preview.py:9: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [317/642] PSA-PY-016 app/admin/diagnostics.py:14: true_positive (0.93, claude-sonnet-5-5, $0.014)
+  [318/642] PSA-PY-016 app/admin/diagnostics.py:39: true_positive (0.96, claude-sonnet-5-5, $0.015)
+  [319/642] PSA-PY-016 app/billing/archives.py:18: true_positive (0.93, claude-sonnet-5-5, $0.017)
+  [320/642] PSA-PY-016 app/cli/maintenance.py:32: true_positive (0.92, claude-sonnet-5-5, $0.024)
+  [321/642] PSA-PY-016 app/files/thumbnails.py:18: true_positive (0.96, claude-sonnet-5-5, $0.020)
+  [322/642] PSA-PY-016 app/gateway/media.py:8: true_positive (0.96, claude-sonnet-5-5, $0.021)
+  [323/642] PSA-PY-016 app/gateway/run_api.py:32: true_positive (0.96, claude-sonnet-5-5, $0.014)
+  [324/642] PSA-PY-016 app/gateway/run_api.py:46: true_positive (0.97, claude-sonnet-5-5, $0.022)
+  [325/642] PSA-PY-016 app/integrations/git_sync.py:54: true_positive (0.96, claude-sonnet-5-5, $0.024)
+  [326/642] PSA-PY-016 app/jobs/backups.py:45: true_positive (0.80, claude-sonnet-5-5, $0.027)
+  [327/642] PSA-PY-016 app/jobs/backups.py:54: true_positive (0.85, claude-sonnet-5-5, $0.023)
+  [328/642] PSA-PY-016 app/mcp_client/config_import.py:17: true_positive (0.90, claude-sonnet-5-5, $0.020)
+  [329/642] PSA-PY-016 app/mcp_client/connect.py:17: true_positive (0.95, claude-sonnet-5-5, $0.018)
+  [331/642] PSA-PY-016 app/reports/pdf_render.py:40: true_positive (0.95, claude-sonnet-5-5, $0.021)
+  [330/642] PSA-PY-016 app/rag/loaders/pdf_loader.py:13: true_positive (0.96, claude-sonnet-5-5, $0.020)
+  [332/642] PSA-PY-016 app/reports/pdf_render.py:56: true_positive (0.95, claude-sonnet-5-5, $0.022)
+  [334/642] PSA-PY-017 app/notifications/email_templates.py:64: true_positive (0.93, claude-sonnet-5-5, $0.018)
+  [333/642] PSA-PY-016 app/web/assistant/connections.py:32: true_positive (0.80, claude-sonnet-5-5, $0.015)
+  [335/642] PSA-PY-017 app/notifications/sms.py:5: true_positive (0.90, claude-sonnet-5-5, $0.017)
+  [337/642] PSA-PY-017 app/pipelines/html_digest.py:44: true_positive (0.82, claude-sonnet-5-5, $0.016)
+  [336/642] PSA-PY-017 app/pipelines/html_digest.py:22: true_positive (0.75, claude-sonnet-5-5, $0.019)
+  [338/642] PSA-PY-017 app/pipelines/rule_engine.py:13: true_positive (0.75, claude-sonnet-5-5, $0.019)
+  [339/642] PSA-PY-018 app/files/downloads.py:57: false_positive (0.90, claude-sonnet-5-5, $0.017)
+  [340/642] PSA-PY-018 app/legacy_portal/templatetags/fmt.py:11: true_positive (0.92, claude-sonnet-5-5, $0.019)
+  [341/642] PSA-PY-018 app/legacy_portal/views.py:61: true_positive (0.95, claude-sonnet-5-5, $0.027)
+  [342/642] PSA-PY-018 app/legacy_portal/views.py:69: true_positive (0.95, claude-sonnet-5-5, $0.023)
+  [343/642] PSA-PY-018 app/notifications/email_templates.py:32: false_positive (0.80, claude-sonnet-5-5, $0.018)
+  [344/642] PSA-PY-018 app/notifications/email_templates.py:36: true_positive (0.95, claude-sonnet-5-5, $0.017)
+  [345/642] PSA-PY-018 app/notifications/email_templates.py:53: true_positive (0.92, claude-sonnet-5-5, $0.014)
+  [346/642] PSA-PY-018 app/reports/html_report.py:10: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [347/642] PSA-PY-018 app/reports/html_report.py:24: true_positive (0.93, claude-sonnet-5-5, $0.014)
+  [348/642] PSA-PY-018 app/reports/report_viewer.py:22: false_positive (0.88, claude-sonnet-5-5, $0.015)
+  [349/642] PSA-PY-018 app/reports/report_viewer.py:36: false_positive (0.85, claude-sonnet-5-5, $0.016)
+  [350/642] PSA-PY-018 app/reports/saved_reports.py:58: true_positive (0.85, claude-sonnet-5-5, $0.016)
+  [351/642] PSA-PY-018 app/web/assistant/access.py:20: false_positive (0.90, claude-sonnet-5-5, $0.019)
+  [352/642] PSA-PY-018 app/web/assistant/access.py:30: false_positive (0.88, claude-sonnet-5-5, $0.015)
+  [353/642] PSA-PY-018 app/web/assistant/chat.py:22: false_positive (0.85, claude-sonnet-5-5, $0.020)
+  [354/642] PSA-PY-018 app/web/assistant/chat.py:28: false_positive (0.85, claude-sonnet-5-5, $0.021)
+  [355/642] PSA-PY-018 app/web/assistant/chat.py:34: false_positive (0.88, claude-sonnet-5-5, $0.022)
+  [356/642] PSA-PY-018 app/web/assistant/chat.py:41: false_positive (0.85, claude-sonnet-5-5, $0.023)
+  [357/642] PSA-PY-018 app/web/assistant/chat.py:59: false_positive (0.85, claude-sonnet-5-5, $0.021)
+  [358/642] PSA-PY-018 app/web/assistant/connections.py:49: false_positive (0.88, claude-sonnet-5-5, $0.016)
+  [359/642] PSA-PY-018 app/web/assistant/delegation.py:44: false_positive (0.88, claude-sonnet-5-5, $0.025)
+  [360/642] PSA-PY-018 app/web/assistant/knowledge.py:40: false_positive (0.85, claude-sonnet-5-5, $0.029)
+  [362/642] PSA-PY-018 app/web/assistant/knowledge.py:72: false_positive (0.88, claude-sonnet-5-5, $0.015)
+  [361/642] PSA-PY-018 app/web/assistant/knowledge.py:46: false_positive (0.85, claude-sonnet-5-5, $0.017)
+  [363/642] PSA-PY-018 app/web/assistant/prompts.py:60: false_positive (0.90, claude-sonnet-5-5, $0.028)
+  [365/642] PSA-PY-018 app/web/assistant/review.py:103: false_positive (0.85, claude-sonnet-5-5, $0.022)
+  [364/642] PSA-PY-018 app/web/assistant/prompts.py:73: false_positive (0.85, claude-sonnet-5-5, $0.022)
+  [366/642] PSA-PY-018 app/web/assistant/review.py:115: false_positive (0.85, claude-sonnet-5-5, $0.025)
+  [367/642] PSA-PY-018 app/web/assistant/trace.py:31: false_positive (0.85, claude-sonnet-5-5, $0.022)
+  [368/642] PSA-PY-018 app/web/views/chat.py:15: true_positive (0.80, claude-sonnet-5-5, $0.024)
+  [369/642] PSA-PY-018 app/web/views/errors.py:11: true_positive (0.92, claude-sonnet-5-5, $0.013)
+  [371/642] PSA-PY-018 app/web/views/library.py:74: false_positive (0.90, claude-sonnet-5-5, $0.013)
+  [370/642] PSA-PY-018 app/web/views/errors.py:19: true_positive (0.90, claude-sonnet-5-5, $0.015)
+  [372/642] PSA-PY-018 app/web/views/profile.py:38: true_positive (0.93, claude-sonnet-5-5, $0.017)
+  [374/642] PSA-PY-019 app/agents/analyst_agent.py:20: true_positive (0.93, claude-sonnet-5-5, $0.031)
+  [373/642] PSA-PY-018 app/web/views/share.py:8: true_positive (0.80, claude-sonnet-5-5, $0.027)
+  [375/642] PSA-PY-019 app/gateway/output_api.py:36: true_positive (0.95, claude-sonnet-5-5, $0.019)
+  [378/642] PSA-PY-019 app/legacy_portal/views.py:128: true_positive (0.93, claude-sonnet-5-5, $0.019)
+  [377/642] PSA-PY-019 app/legacy_portal/views.py:115: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [376/642] PSA-PY-019 app/gateway/output_api.py:52: true_positive (0.90, claude-sonnet-5-5, $0.026)
+  [379/642] PSA-PY-019 app/mcp_server/tools/review_tools.py:117: false_positive (0.95, claude-sonnet-5-5, $0.023)
+  [381/642] PSA-PY-019 app/reports/sorting_views.py:38: true_positive (0.93, claude-sonnet-5-5, $0.019)
+  [380/642] PSA-PY-019 app/reports/sorting_views.py:29: true_positive (0.95, claude-sonnet-5-5, $0.017)
+  [383/642] PSA-PY-020 app/integrations/ldap_sync.py:31: true_positive (0.93, claude-sonnet-5-5, $0.020)
+  [382/642] PSA-PY-019 app/tools/sql_tool.py:17: true_positive (0.85, claude-sonnet-5-5, $0.033)
+  [384/642] PSA-PY-021 app/agents/executor.py:28: true_positive (0.95, claude-sonnet-5-5, $0.029)
+  [385/642] PSA-PY-021 app/agents/planner.py:19: true_positive (0.93, claude-sonnet-5-5, $0.022)
+  [386/642] PSA-PY-021 app/billing/pricing.py:9: true_positive (0.95, claude-sonnet-5-5, $0.021)
+  [387/642] PSA-PY-021 app/billing/pricing.py:22: true_positive (0.95, claude-sonnet-5-5, $0.024)
+  [388/642] PSA-PY-021 app/billing/pricing_rules.py:6: true_positive (0.96, claude-sonnet-5-5, $0.022)
+  [389/642] PSA-PY-021 app/core/settings_api.py:26: true_positive (0.95, claude-sonnet-5-5, $0.015)
+  [390/642] PSA-PY-021 app/gateway/structured_output.py:24: true_positive (0.93, claude-sonnet-5-5, $0.025)
+  [392/642] PSA-PY-021 app/reports/report_builder.py:13: true_positive (0.96, claude-sonnet-5-5, $0.014)
+  [391/642] PSA-PY-021 app/plugins/hooks.py:10: true_positive (0.90, claude-sonnet-5-5, $0.016)
+  [393/642] PSA-PY-021 app/tools/data_analysis.py:18: true_positive (0.85, claude-sonnet-5-5, $0.025)
+  [394/642] PSA-PY-021 app/web/assistant/knowledge.py:23: true_positive (0.93, claude-sonnet-5-5, $0.021)
+  [395/642] PSA-PY-021 app/web/assistant/run.py:19: true_positive (0.93, claude-sonnet-5-5, $0.014)
+  [396/642] PSA-PY-021 app/web/assistant/run.py:27: true_positive (0.97, claude-sonnet-5-5, $0.018)
+  [397/642] PSA-PY-023 app/pipelines/ledger_import.py:46: true_positive (0.85, claude-sonnet-5-5, $0.017)
+  [398/642] PSA-PY-024 app/integrations/mongo_store.py:29: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [399/642] PSA-PY-029 app/accounts/auth_views.py:20: true_positive (0.85, claude-sonnet-5-5, $0.021)
+  [400/642] PSA-PY-029 app/accounts/auth_views.py:54: true_positive (0.85, claude-sonnet-5-5, $0.019)
+  [402/642] PSA-PY-029 app/legacy_portal/records.py:102: true_positive (0.80, claude-sonnet-5-5, $0.019)
+  [403/642] PSA-PY-029 app/web/assistant/trace.py:17: true_positive (0.75, claude-sonnet-5-5, $0.021)
+  [405/642] PSA-PY-033 app/core/entrypoints.py:46: true_positive (0.92, claude-sonnet-5-5, $0.018)
+  [401/642] PSA-PY-029 app/billing/payments_webhooks.py:18: false_positive (0.88, claude-opus-5-5, $0.089)
+  [406/642] PSA-PY-033 app/web/views/errors.py:40: true_positive (0.80, claude-sonnet-5-5, $0.012)
+  [407/642] PSA-PY-034 app/web/app.py:129: true_positive (0.72, claude-sonnet-5-5, $0.023)
+  [404/642] PSA-PY-030 app/legacy_portal/records.py:69: false_positive (0.92, claude-opus-5-5, $0.083)
+  [408/642] PSA-PY-035 app/accounts/auth_views.py:20: true_positive (0.97, claude-sonnet-5-5, $0.022)
+  [409/642] PSA-PY-053 app/jobs/backups.py:27: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [410/642] PSA-PY-053 app/reports/csv_export.py:20: true_positive (0.85, claude-sonnet-5-5, $0.019)
+  [411/642] PSA-PY-054 app/core/config.py:3: true_positive (0.93, claude-sonnet-5-5, $0.023)
+  [412/642] PSA-PY-055 app/integrations/ldap_sync.py:28: true_positive (0.80, claude-sonnet-5-5, $0.024)
+  [413/642] PSA-PY-058 app/cli/key_tools.py:14: true_positive (0.80, claude-sonnet-5-5, $0.022)
+  [414/642] PSA-PY-061 app/accounts/passwords.py:9: true_positive (0.93, claude-sonnet-5-5, $0.018)
+  [415/642] PSA-PY-061 app/gateway/local_services.py:21: false_positive (0.85, claude-sonnet-5-5, $0.014)
+  [416/642] PSA-PY-064 app/core/crypto_utils.py:15: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [417/642] PSA-PY-066 app/web/views/security.py:28: true_positive (0.85, claude-sonnet-5-5, $0.016)
+  [418/642] PSA-PY-068 app/core/crypto_utils.py:14: true_positive (0.93, claude-sonnet-5-5, $0.016)
+  [419/642] PSA-PY-070 app/accounts/passwords.py:9: true_positive (0.93, claude-sonnet-5-5, $0.025)
+  [420/642] PSA-PY-074 app/legacy_portal/views.py:28: true_positive (0.72, claude-sonnet-5-5, $0.021)
+  [421/642] PSA-PY-074 app/web/app.py:30: true_positive (0.93, claude-sonnet-5-5, $0.025)
+  [422/642] PSA-PY-075 app/web/views/signin.py:15: true_positive (0.97, claude-sonnet-5-5, $0.014)
+  [423/642] PSA-PY-075 app/web/views/signin.py:34: true_positive (0.96, claude-sonnet-5-5, $0.018)
+  [424/642] PSA-PY-077 app/cli/scratch_files.py:14: true_positive (0.80, claude-sonnet-5-5, $0.021)
+  [425/642] PSA-PY-094 app/gateway/traces.py:19: false_positive (0.80, claude-sonnet-5-5, $0.028)
+  [426/642] PSA-PY-095 app/accounts/validators.py:6: true_positive (0.90, claude-sonnet-5-5, $0.015)
+  [427/642] PSA-PY-095 app/accounts/validators.py:14: true_positive (0.90, claude-sonnet-5-5, $0.017)
+  [428/642] PSA-PY-095 app/billing/invoices.py:12: true_positive (0.93, claude-sonnet-5-5, $0.017)
+  [429/642] PSA-PY-095 app/pipelines/batch_parser.py:15: true_positive (0.88, claude-sonnet-5-5, $0.013)
+  [430/642] PSA-PY-095 app/pipelines/batch_parser.py:27: true_positive (0.85, claude-sonnet-5-5, $0.013)
+  [432/642] PSA-PY-097 app/integrations/saml.py:29: true_positive (0.95, claude-sonnet-5-5, $0.015)
+  [431/642] PSA-PY-097 app/billing/einvoice.py:14: true_positive (0.93, claude-sonnet-5-5, $0.019)
+  [434/642] PSA-PY-099 app/accounts/session_restore.py:22: true_positive (0.85, claude-sonnet-5-5, $0.017)
+  [435/642] PSA-PY-099 app/integrations/xml_import.py:15: true_positive (0.93, claude-sonnet-5-5, $0.018)
+  [433/642] PSA-PY-098 app/legacy_portal/records.py:69: true_positive (0.70, claude-sonnet-5-5, $0.024)
+  [436/642] PSA-PY-099 app/legacy_portal/records.py:119: false_positive (0.85, claude-sonnet-5-5, $0.012)
+  [438/642] PSA-PY-101 app/accounts/avatar.py:28: true_positive (0.93, claude-sonnet-5-5, $0.022)
+  [437/642] PSA-PY-099 app/pipelines/maintenance.py:29: true_positive (0.70, claude-sonnet-5-5, $0.035)
+  [439/642] PSA-PY-101 app/accounts/avatar.py:36: true_positive (0.92, claude-sonnet-5-5, $0.020)
+  [440/642] PSA-PY-101 app/agents/browser_agent.py:46: true_positive (0.92, claude-sonnet-5-5, $0.025)
+  [442/642] PSA-PY-101 app/gateway/assistant_api.py:84: false_positive (0.80, claude-sonnet-5-5, $0.015)
+  [441/642] PSA-PY-101 app/cli/key_tools.py:14: true_positive (0.70, claude-sonnet-5-5, $0.029)
+  [443/642] PSA-PY-101 app/gateway/providers.py:61: true_positive (0.90, claude-sonnet-5-5, $0.037)
+  [445/642] PSA-PY-101 app/integrations/crm_sync.py:21: true_positive (0.96, claude-sonnet-5-5, $0.016)
+  [444/642] PSA-PY-101 app/integrations/crm_directory.py:12: true_positive (0.65, claude-sonnet-5-5, $0.028)
+  [447/642] PSA-PY-101 app/integrations/image_proxy.py:12: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [446/642] PSA-PY-101 app/integrations/crm_sync.py:29: true_positive (0.60, claude-sonnet-5-5, $0.025)
+  [448/642] PSA-PY-101 app/integrations/image_proxy.py:20: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [451/642] PSA-PY-101 app/models/loader.py:163: false_positive (0.92, claude-sonnet-5-5, $0.017)
+  [449/642] PSA-PY-101 app/mcp_server/tools/http_tools.py:16: true_positive (0.92, claude-sonnet-5-5, $0.026)
+  [450/642] PSA-PY-101 app/mcp_server/tools/review_tools.py:92: false_positive (0.82, claude-sonnet-5-5, $0.018)
+  [453/642] PSA-PY-101 app/rag/ingest_api.py:16: true_positive (0.92, claude-sonnet-5-5, $0.016)
+  [454/642] PSA-PY-101 app/tools/web_tool.py:10: true_positive (0.93, claude-sonnet-5-5, $0.019)
+  [452/642] PSA-PY-101 app/pipelines/feed_fetch.py:55: true_positive (0.60, claude-sonnet-5-5, $0.020)
+  [455/642] PSA-PY-101 app/web/assistant/knowledge.py:69: true_positive (0.93, claude-sonnet-5-5, $0.017)
+  [457/642] PSA-PY-103 app/accounts/session_restore.py:13: true_positive (0.96, claude-sonnet-5-5, $0.015)
+  [458/642] PSA-PY-103 app/accounts/session_restore.py:22: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [460/642] PSA-PY-103 app/core/sessions.py:17: true_positive (0.95, claude-sonnet-5-5, $0.018)
+  [459/642] PSA-PY-103 app/core/cache.py:19: true_positive (0.82, claude-sonnet-5-5, $0.027)
+  [456/642] PSA-PY-102 app/integrations/partner_api.py:70: false_positive (0.95, claude-opus-5-5, $0.066)
+  [461/642] PSA-PY-103 app/files/shelves.py:17: true_positive (0.85, claude-sonnet-5-5, $0.022)
+  [462/642] PSA-PY-103 app/integrations/config_import.py:13: true_positive (0.93, claude-sonnet-5-5, $0.015)
+  [463/642] PSA-PY-103 app/jobs/scheduler.py:8: true_positive (0.95, claude-sonnet-5-5, $0.022)
+  [464/642] PSA-PY-103 app/legacy_portal/views.py:87: true_positive (0.95, claude-sonnet-5-5, $0.019)
+  [465/642] PSA-PY-103 app/models/loader.py:28: true_positive (0.90, claude-sonnet-5-5, $0.023)
+  [466/642] PSA-PY-103 app/models/loader.py:36: true_positive (0.93, claude-sonnet-5-5, $0.023)
+  [468/642] PSA-PY-103 app/reports/saved_reports.py:28: true_positive (0.95, claude-sonnet-5-5, $0.020)
+  [467/642] PSA-PY-103 app/pipelines/state_restore.py:12: true_positive (0.85, claude-sonnet-5-5, $0.023)
+  [469/642] PSA-PY-103 app/reports/saved_reports.py:45: true_positive (0.96, claude-sonnet-5-5, $0.015)
+  [470/642] PSA-PY-105 app/accounts/auth_views.py:41: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [471/642] PSA-PY-105 app/legacy_portal/views.py:143: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [472/642] PSA-PY-105 app/web/views/links.py:9: true_positive (0.92, claude-sonnet-5-5, $0.013)
+  [473/642] PSA-PY-106 app/billing/einvoice.py:14: true_positive (0.95, claude-sonnet-5-5, $0.018)
+  [474/642] PSA-PY-106 app/integrations/saml.py:29: true_positive (0.96, claude-sonnet-5-5, $0.015)
+  [477/642] PSA-PY-110 app/tools/tables.py:164: false_positive (0.85, claude-opus-5-5, $0.063)
+  [475/642] PSA-PY-110 app/legacy_portal/documents.py:24: false_positive (0.90, claude-opus-5-5, $0.071)
+  [476/642] PSA-PY-110 app/reports/csv_export.py:29: false_positive (0.88, claude-opus-5-5, $0.072)
+  [479/642] PSA-PY-112 app/gateway/assistant_api.py:95: false_positive (0.85, claude-sonnet-5-5, $0.017)
+  [480/642] PSA-PY-112 app/gateway/llm.py:240: true_positive (0.82, claude-sonnet-5-5, $0.043)
+  [481/642] PSA-PY-112 app/gateway/providers.py:30: false_positive (0.85, claude-sonnet-5-5, $0.017)
+  [482/642] PSA-PY-112 app/gateway/providers.py:85: false_positive (0.85, claude-sonnet-5-5, $0.013)
+  [483/642] PSA-PY-112 app/gateway/providers.py:101: false_positive (0.85, claude-sonnet-5-5, $0.013)
+  [478/642] PSA-PY-110 app/tools/tables.py:166: false_positive (0.88, claude-opus-5-5, $0.073)
+  [484/642] PSA-PY-113 app/core/utils.py:55: true_positive (0.90, claude-sonnet-5-5, $0.024)
+  [485/642] PSA-PY-113 app/core/utils.py:58: true_positive (0.85, claude-sonnet-5-5, $0.022)
+  [486/642] PSA-PY-113 app/web/views/team.py:50: true_positive (0.93, claude-sonnet-5-5, $0.025)
+  [488/642] PSA-PY-122 app/gateway/assistant_api.py:95: true_positive (0.75, claude-sonnet-5-5, $0.036)
+  [489/642] PSA-PY-123 app/gateway/assistant_api.py:95: false_positive (0.75, claude-sonnet-5-5, $0.023)
+  [487/642] PSA-PY-117 app/gateway/llm.py:240: false_positive (0.88, claude-opus-5-5, $0.105)
+  [490/642] PSA-PY-123 app/gateway/llm.py:240: true_positive (0.72, claude-sonnet-5-5, $0.061)
+  [492/642] PSA-PY-123 app/gateway/providers.py:30: false_positive (0.72, claude-sonnet-5-5, $0.029)
+  [491/642] PSA-PY-123 app/gateway/llm.py:242: true_positive (0.85, claude-sonnet-5-5, $0.049)
+  [495/642] PSA-PY-124 app/agents/model_loading.py:25: true_positive (0.93, claude-sonnet-5-5, $0.029)
+  [496/642] PSA-PY-124 app/models/hub.py:20: true_positive (0.95, claude-sonnet-5-5, $0.021)
+  [493/642] PSA-PY-123 app/gateway/providers.py:85: false_positive (0.80, claude-opus-5-5, $0.090)
+  [494/642] PSA-PY-123 app/gateway/providers.py:101: false_positive (0.85, claude-opus-5-5, $0.109)
+  [497/642] PSA-PY-124 app/models/loader.py:28: true_positive (0.95, claude-sonnet-5-5, $0.024)
+  [499/642] PSA-PY-124 app/models/loader.py:113: true_positive (0.95, claude-sonnet-5-5, $0.024)
+  [498/642] PSA-PY-124 app/models/loader.py:36: true_positive (0.92, claude-sonnet-5-5, $0.027)
+  [502/642] PSA-PY-131 app/agents/planner.py:16: true_positive (0.93, claude-sonnet-5-5, $0.019)
+  [501/642] PSA-PY-124 app/web/assistant/models.py:27: true_positive (0.93, claude-sonnet-5-5, $0.020)
+  [500/642] PSA-PY-124 app/rag/embedder.py:56: true_positive (0.93, claude-sonnet-5-5, $0.031)
+  [504/642] PSA-PY-131 app/mcp_server/tools/review_tools.py:28: false_positive (0.75, claude-sonnet-5-5, $0.018)
+  [503/642] PSA-PY-131 app/gateway/actions_api.py:23: true_positive (0.93, claude-sonnet-5-5, $0.021)
+  [505/642] PSA-PY-131 app/web/assistant/review.py:30: false_positive (0.78, claude-sonnet-5-5, $0.018)
+  [506/642] PSA-PY-141 app/mcp_server/resources.py:19: true_positive (0.80, claude-sonnet-5-5, $0.020)
+  [508/642] PSA-PY-145 app/agents/executor.py:71: true_positive (0.90, claude-sonnet-5-5, $0.018)
+  [510/642] PSA-PY-145 app/web/assistant/delegation.py:33: true_positive (0.90, claude-sonnet-5-5, $0.022)
+  [507/642] PSA-PY-141 app/mcp_server/tools/review_tools.py:97: false_positive (0.80, claude-opus-5-5, $0.082)
+  [509/642] PSA-PY-145 app/mcp_server/tools/agent_tools.py:49: false_positive (0.93, claude-opus-5-5, $0.054)
+  [511/642] PSA-PY-148 app/gateway/access_api.py:36: true_positive (0.90, claude-sonnet-5-5, $0.032)
+  [512/642] PSA-PY-148 app/gateway/access_api.py:41: true_positive (0.90, claude-sonnet-5-5, $0.030)
+  [513/642] PSA-PY-153 app/accounts/session_restore.py:13: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [514/642] PSA-PY-153 app/integrations/config_import.py:13: true_positive (0.95, claude-sonnet-5-5, $0.014)
+  [515/642] PSA-PY-153 app/jobs/backups.py:37: true_positive (0.90, claude-sonnet-5-5, $0.014)
+  [516/642] PSA-PY-154 app/legacy_portal/settings.py:32: true_positive (0.93, claude-sonnet-5-5, $0.025)
+  [517/642] PSA-PY-155 app/cli/key_tools.py:29: true_positive (0.80, claude-sonnet-5-5, $0.022)
+  [518/642] PSA-PY-156 app/models/local_runtime.py:22: true_positive (0.70, claude-sonnet-5-5, $0.020)
+  [519/642] PSA-PY-157 app/legacy_portal/settings.py:33: true_positive (0.90, claude-sonnet-5-5, $0.017)
+  [520/642] PSA-PY-159 app/accounts/permissions.py:13: true_positive (0.85, claude-sonnet-5-5, $0.014)
+  [521/642] PSA-PY-166 app/mcp_client/connect.py:10: true_positive (0.93, claude-sonnet-5-5, $0.024)
+  [522/642] PSA-PY-166 app/mcp_server/tools/agent_tools.py:27: true_positive (0.95, claude-sonnet-5-5, $0.029)
+  [523/642] PSA-PY-166 app/mcp_server/tools/agent_tools.py:32: true_positive (0.93, claude-sonnet-5-5, $0.026)
+  [524/642] PSA-PY-166 app/mcp_server/tools/review_tools.py:33: false_positive (0.80, claude-sonnet-5-5, $0.019)
+  [525/642] PSA-PY-166 app/mcp_server/tools/review_tools.py:122: false_positive (0.78, claude-sonnet-5-5, $0.020)
+  [527/642] PSA-PY-167 app/mcp_server/tools/review_tools.py:86: false_positive (0.80, claude-sonnet-5-5, $0.023)
+  [526/642] PSA-PY-167 app/mcp_server/tools/review_tools.py:57: true_positive (0.70, claude-sonnet-5-5, $0.034)
+  [528/642] PSA-PY-173 app/mcp_client/connect.py:17: true_positive (0.93, claude-sonnet-5-5, $0.024)
+  [529/642] PSA-PY-173 app/mcp_client/connect.py:44: true_positive (0.93, claude-sonnet-5-5, $0.028)
+  [530/642] PSA-PY-173 app/mcp_client/connect.py:72: true_positive (0.60, claude-sonnet-5-5, $0.024)
+  [531/642] PSA-PY-173 app/mcp_client/connect.py:88: true_positive (0.65, claude-sonnet-5-5, $0.017)
+  [533/642] PSA-PY-191 app/web/assistant/run.py:19: true_positive (0.93, claude-sonnet-5-5, $0.020)
+  [534/642] PSA-PY-192 app/mcp_server/tools/review_tools.py:92: false_positive (0.90, claude-sonnet-5-5, $0.013)
+  [536/642] PSA-PY-198 app/plugins/loader.py:33: true_positive (0.85, claude-sonnet-5-5, $0.018)
+  [535/642] PSA-PY-198 app/core/utils.py:52: true_positive (0.85, claude-sonnet-5-5, $0.023)
+  [532/642] PSA-PY-188 app/agents/credentials.py:19: needs_review (0.40, claude-opus-5-5, escalated, $0.080)
+  [537/642] PSA-PY-198 app/reports/exporters.py:40: true_positive (0.75, claude-sonnet-5-5, $0.021)
+  [538/642] PSA-PY-199 app/billing/archives.py:51: true_positive (0.88, claude-sonnet-5-5, $0.018)
+  [539/642] PSA-PY-200 app/gateway/providers.py:27: true_positive (0.93, claude-sonnet-5-5, $0.032)
+  [540/642] PSA-PY-201 app/accounts/scopes.py:21: true_positive (0.93, claude-sonnet-5-5, $0.026)
+  [542/642] PSA-PY-202 app/admin/router.py:16: true_positive (0.93, claude-sonnet-5-5, $0.017)
+  [541/642] PSA-PY-201 app/agents/delegation.py:27: false_positive (0.80, claude-sonnet-5-5, $0.021)
+  [543/642] PSA-PY-204 app/accounts/tokens.py:13: true_positive (0.85, claude-sonnet-5-5, $0.016)
+  [546/642] PSA-PY-206 app/models/local_runtime.py:22: true_positive (0.78, claude-sonnet-5-5, $0.029)
+  [544/642] PSA-PY-206 app/gateway/access_api.py:36: true_positive (0.62, claude-sonnet-5-5, $0.043)
+  [547/642] PSA-PY-208 app/web/views/share.py:8: true_positive (0.85, claude-sonnet-5-5, $0.026)
+  [548/642] PSA-PY-209 app/jobs/cleanup.py:16: true_positive (0.80, claude-sonnet-5-5, $0.027)
+  [549/642] PSA-PY-225 app/web/assistant/cache.py:19: false_positive (0.85, claude-sonnet-5-5, $0.019)
+  [545/642] PSA-PY-206 app/gateway/access_api.py:41: true_positive (0.70, claude-opus-5-5, escalated, $0.141)
+  [551/642] PSA-PY-227 app/accounts/passwords.py:12: true_positive (0.95, claude-sonnet-5-5, $0.017)
+  [550/642] PSA-PY-226 app/gateway/router.py:271: false_positive (0.85, claude-sonnet-5-5, $0.038)
+  [552/642] PSA-PY-227 app/accounts/views.py:58: true_positive (0.95, claude-sonnet-5-5, $0.016)
+  [553/642] PSA-PY-245 app/core/config.py:3: true_positive (0.93, claude-sonnet-5-5, $0.021)
+  [554/642] PSA-PY-245 app/core/entrypoints.py:39: true_positive (0.80, claude-sonnet-5-5, $0.017)
+  [555/642] PSA-PY-245 app/core/settings.py:7: false_positive (0.85, claude-sonnet-5-5, $0.023)
+  [556/642] PSA-PY-245 app/gateway/providers.py:82: false_positive (0.75, claude-sonnet-5-5, $0.022)
+  [557/642] PSA-PY-245 app/integrations/crm_directory.py:24: true_positive (0.70, claude-sonnet-5-5, $0.021)
+  [558/642] PSA-PY-246 app/mcp_client/connect.py:71: true_positive (0.80, claude-sonnet-5-5, $0.021)
+  [559/642] PSA-PY-247 app/core/db.py:11: true_positive (0.90, claude-sonnet-5-5, $0.014)
+  [560/642] PSA-PY-249 app/core/settings.py:7: false_positive (0.90, claude-sonnet-5-5, $0.021)
+  [561/642] PSA-PY-249 app/gateway/providers.py:82: false_positive (0.85, claude-sonnet-5-5, $0.018)
+  [562/642] PSA-PY-255 app/rag/hybrid_search.py:23: true_positive (0.93, claude-sonnet-5-5, $0.023)
+  [563/642] PSA-PY-255 app/rag/hybrid_search.py:32: true_positive (0.90, claude-sonnet-5-5, $0.021)
+  [564/642] PSA-PY-260 app/agents/browser_agent.py:18: true_positive (0.80, claude-sonnet-5-5, $0.019)
+  [565/642] PSA-PY-260 app/agents/email_agent.py:12: true_positive (0.75, claude-sonnet-5-5, $0.025)
+  [567/642] PSA-PY-260 app/agents/planner.py:40: true_positive (0.80, claude-sonnet-5-5, $0.022)
+  [566/642] PSA-PY-260 app/agents/executor.py:41: true_positive (0.72, claude-sonnet-5-5, $0.029)
+  [568/642] PSA-PY-260 app/agents/planner.py:42: true_positive (0.68, claude-sonnet-5-5, $0.027)
+  [569/642] PSA-PY-260 app/agents/prompt_builder.py:9: true_positive (0.75, claude-sonnet-5-5, $0.018)
+  [570/642] PSA-PY-260 app/agents/prompt_builder.py:11: true_positive (0.72, claude-sonnet-5-5, $0.026)
+  [572/642] PSA-PY-260 app/agents/tool_router.py:17: true_positive (0.80, claude-sonnet-5-5, $0.020)
+  [573/642] PSA-PY-260 app/gateway/assistant_api.py:109: false_positive (0.93, claude-sonnet-5-5, $0.013)
+  [571/642] PSA-PY-260 app/agents/prompt_builder.py:21: true_positive (0.60, claude-sonnet-5-5, $0.028)
+  [574/642] PSA-PY-260 app/gateway/assistant_api.py:110: false_positive (0.95, claude-sonnet-5-5, $0.015)
+  [576/642] PSA-PY-260 app/gateway/chat_api.py:27: true_positive (0.80, claude-sonnet-5-5, $0.017)
+  [575/642] PSA-PY-260 app/gateway/chat_api.py:18: true_positive (0.70, claude-sonnet-5-5, $0.025)
+  [577/642] PSA-PY-260 app/gateway/llm.py:234: true_positive (0.85, claude-sonnet-5-5, $0.039)
+  [578/642] PSA-PY-260 app/gateway/llm.py:240: true_positive (0.78, claude-sonnet-5-5, $0.041)
+  [579/642] PSA-PY-260 app/rag/answer_chain.py:27: true_positive (0.80, claude-sonnet-5-5, $0.024)
+  [580/642] PSA-PY-260 app/web/assistant/delegation.py:18: true_positive (0.82, claude-sonnet-5-5, $0.026)
+  [582/642] PSA-PY-261 app/agents/browser_agent.py:26: true_positive (0.72, claude-sonnet-5-5, $0.023)
+  [583/642] PSA-PY-261 app/agents/executor.py:42: true_positive (0.80, claude-sonnet-5-5, $0.023)
+  [584/642] PSA-PY-261 app/agents/executor.py:72: false_positive (0.70, claude-sonnet-5-5, $0.023)
+  [585/642] PSA-PY-261 app/agents/tool_router.py:20: true_positive (0.72, claude-sonnet-5-5, $0.022)
+  [581/642] PSA-PY-261 app/agents/api.py:41: false_positive (0.85, claude-opus-5-5, $0.101)
+  [586/642] PSA-PY-261 app/gateway/chat_api.py:21: true_positive (0.70, claude-sonnet-5-5, $0.029)
+  [587/642] PSA-PY-261 app/gateway/chat_api.py:30: true_positive (0.80, claude-sonnet-5-5, $0.019)
+  [588/642] PSA-PY-261 app/gateway/chat_api.py:49: false_positive (0.85, claude-opus-5-5, $0.108)
+  [589/642] PSA-PY-261 app/gateway/router.py:115: false_positive (0.85, claude-opus-5-5, $0.075)
+  [590/642] PSA-PY-261 app/gateway/router.py:122: false_positive (0.88, claude-opus-5-5, $0.077)
+  [591/642] PSA-PY-261 app/mcp_server/tools/agent_tools.py:28: true_positive (0.95, claude-sonnet-5-5, $0.019)
+  [592/642] PSA-PY-261 app/mcp_server/tools/review_tools.py:102: false_positive (0.85, claude-opus-5-5, $0.089)
+  [594/642] PSA-PY-261 app/mcp_server/tools/review_tools.py:144: false_positive (0.85, claude-opus-5-5, $0.087)
+  [593/642] PSA-PY-261 app/mcp_server/tools/review_tools.py:109: false_positive (0.85, claude-opus-5-5, $0.119)
+  [595/642] PSA-PY-261 app/rag/service.py:190: false_positive (0.85, claude-opus-5-5, $0.090)
+  [596/642] PSA-PY-261 app/web/assistant/review.py:103: false_positive (0.85, claude-opus-5-5, $0.084)
+  [598/642] PSA-PY-262 app/agents/memory_store.py:38: true_positive (0.82, claude-sonnet-5-5, $0.022)
+  [597/642] PSA-PY-261 app/web/assistant/review.py:115: false_positive (0.85, claude-opus-5-5, $0.084)
+  [599/642] PSA-PY-262 app/gateway/llm.py:234: true_positive (0.80, claude-sonnet-5-5, $0.031)
+  [600/642] PSA-PY-262 app/gateway/llm.py:240: true_positive (0.82, claude-sonnet-5-5, $0.030)
+  [601/642] PSA-PY-262 app/web/assistant/chat.py:56: true_positive (0.80, claude-sonnet-5-5, $0.015)
+  [602/642] PSA-PY-263 app/gateway/llm.py:234: true_positive (0.80, claude-sonnet-5-5, $0.047)
+  [604/642] PSA-PY-263 app/rag/answer_chain.py:27: true_positive (0.80, claude-sonnet-5-5, $0.024)
+  [603/642] PSA-PY-263 app/gateway/llm.py:240: true_positive (0.80, claude-sonnet-5-5, $0.048)
+  [606/642] PSA-PY-265 app/gateway/llm.py:234: true_positive (0.80, claude-sonnet-5-5, $0.046)
+  [607/642] PSA-PY-265 app/gateway/llm.py:240: true_positive (0.85, claude-sonnet-5-5, $0.048)
+  [605/642] PSA-PY-264 app/agents/api.py:41: false_positive (0.85, claude-opus-5-5, $0.087)
+  [608/642] PSA-PY-265 app/web/assistant/delegation.py:18: true_positive (0.80, claude-sonnet-5-5, $0.032)
+  [610/642] PSA-PY-270 app/files/uploads.py:40: true_positive (0.78, claude-sonnet-5-5, $0.027)
+  [609/642] PSA-PY-267 app/agents/executor.py:76: false_positive (0.88, claude-opus-5-5, $0.081)
+  [611/642] PSA-PY-270 app/files/uploads.py:56: true_positive (0.70, claude-sonnet-5-5, $0.026)
+  [612/642] PSA-PY-271 app/mcp_server/tools/desk_tools.py:34: false_positive (0.92, claude-opus-5-5, $0.089)
+  [613/642] PSA-PY-271 app/operations/foundation.py:426: false_positive (0.90, claude-opus-5-5, $0.071)
+  [615/642] PSA-PY-271 app/rag/hybrid_search.py:32: true_positive (0.65, claude-sonnet-5-5, $0.028)
+  [614/642] PSA-PY-271 app/rag/hybrid_search.py:23: false_positive (0.92, claude-opus-5-5, $0.110)
+  [618/642] PSA-PY-271 app/search/search_api.py:17: true_positive (0.85, claude-sonnet-5-5, $0.015)
+  [616/642] PSA-PY-271 app/rag/vector_store.py:115: false_positive (0.92, claude-opus-5-5, $0.067)
+  [617/642] PSA-PY-271 app/rag/vector_store.py:133: false_positive (0.90, claude-opus-5-5, $0.107)
+  [620/642] PSA-PY-272 app/gateway/chat_api.py:49: true_positive (0.90, claude-sonnet-5-5, $0.037)
+  [619/642] PSA-PY-271 app/web/assistant/access.py:29: false_positive (0.90, claude-opus-5-5, $0.079)
+  [621/642] PSA-PY-272 app/gateway/llm.py:242: true_positive (0.85, claude-sonnet-5-5, $0.043)
+  [623/642] PSA-PY-273 app/web/assistant/knowledge.py:69: true_positive (0.85, claude-sonnet-5-5, $0.022)
+  [624/642] PSA-PY-275 app/cli/service_login.py:24: true_positive (0.90, claude-sonnet-5-5, $0.024)
+  [625/642] PSA-PY-275 app/cli/service_login.py:48: true_positive (0.80, claude-sonnet-5-5, $0.025)
+  [622/642] PSA-PY-273 app/mcp_client/config_import.py:16: false_positive (0.85, claude-opus-5-5, $0.106)
+  [627/642] PSA-PY-275 app/operations/foundation.py:524: false_positive (0.92, claude-opus-5-5, $0.059)
+  [626/642] PSA-PY-275 app/gateway/drafts.py:95: false_positive (0.93, claude-opus-5-5, $0.077)
+  [628/642] PSA-PY-275 app/operations/governance.py:392: false_positive (0.92, claude-opus-5-5, $0.056)
+  [629/642] PSA-PY-275 app/operations/governance.py:420: false_positive (0.92, claude-opus-5-5, $0.061)
+  [631/642] PSA-PY-275 app/operations/governance.py:789: false_positive (0.92, claude-opus-5-5, $0.050)
+  [630/642] PSA-PY-275 app/operations/governance.py:778: false_positive (0.92, claude-opus-5-5, $0.068)
+  [632/642] PSA-PY-275 app/operations/inventory.py:405: false_positive (0.95, claude-opus-5-5, $0.047)
+  [633/642] PSA-PY-275 app/operations/notifications.py:163: false_positive (0.95, claude-opus-5-5, $0.050)
+  [634/642] PSA-PY-275 app/operations/reports.py:934: false_positive (0.93, claude-opus-5-5, $0.050)
+  [637/642] PSA-PY-277 app/accounts/password_reset.py:49: true_positive (0.85, claude-sonnet-5-5, $0.025)
+  [636/642] PSA-PY-276 app/legacy_portal/views.py:22: false_positive (0.80, claude-sonnet-5-5, $0.029)
+  [635/642] PSA-PY-275 app/rag/revisions.py:181: false_positive (0.93, claude-opus-5-5, $0.049)
+  [638/642] PSA-PY-280 app/web/views/upload.py:14: true_positive (0.93, claude-sonnet-5-5, $0.017)
+  [639/642] PSA-PY-283 app/accounts/password_reset.py:75: true_positive (0.93, claude-sonnet-5-5, $0.014)
+  [640/642] PSA-PY-285 app/accounts/auth_views.py:20: true_positive (0.96, claude-sonnet-5-5, $0.014)
+  [641/642] PSA-PY-285 app/cli/diagnostics.py:16: true_positive (0.90, claude-sonnet-5-5, $0.015)
+  [642/642] PSA-PY-285 app/seed.py:156: false_positive (0.95, claude-opus-5-5, $0.063)
+  642/642 reviewed, $23.72; sessions in C:\Program Files\Project\PR-Security-Agent\sdlc-security-agent\sessions\20261214-073114-run1
+
+Agent review of 2 task(s) (budget $90.00):
+  AGT-PY-LOOP: 1 finding(s) (claude-sonnet-5-5, $0.021)
+  AGT-AI-GUARDRAILS: 0 finding(s) (claude-sonnet-5-5, $0.033)
+
+Vulnerabilities: 511
+  PSA-PY-015  Template built from untrusted input  [critical severity, high precision]: 3
+    app/notifications/email_templates.py:64  This template is constructed from untrusted input from request.  [agent: true positive 0.96]
+    app/notifications/sms.py:5  This template is constructed from untrusted input from request.  [agent: true positive 0.93]
+    app/web/views/preview.py:9  This template is constructed from untrusted input from request.  [agent: true positive 0.95]
+  PSA-PY-016  Operating-system command built from untrusted input  [critical severity, high precision]: 17
+    app/admin/diagnostics.py:14  This command depends on untrusted input from parameter 'host'.  [agent: true positive 0.93]
+    app/admin/diagnostics.py:39  This command depends on untrusted input from parameter 'host'.  [agent: true positive 0.96]
+    app/billing/archives.py:18  This command depends on untrusted input from parameter 'request'.  [agent: true positive 0.93]
+    app/cli/maintenance.py:32  This command depends on untrusted input from sys.stdin.  (+1 more source)  [agent: true positive 0.92]
+    app/files/thumbnails.py:18  This command depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.96]
+    app/gateway/media.py:8  This command depends on untrusted input from parameter 'request'.  [agent: true positive 0.96]
+    app/gateway/run_api.py:32  This command depends on untrusted input from parameter 'host'.  [agent: true positive 0.96]
+    app/gateway/run_api.py:46  This command depends on untrusted input from parameter 'request'.  [agent: true positive 0.97]
+    app/integrations/git_sync.py:54  This command depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.96]
+    app/jobs/backups.py:45  This command depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: true positive 0.80]
+    app/jobs/backups.py:54  This command depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.85]
+    app/mcp_client/config_import.py:17  This command depends on untrusted input from request.  [agent: true positive 0.90]
+    app/mcp_client/connect.py:17  This command depends on untrusted input from parameter 'server_cmd'. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.95]
+    app/rag/loaders/pdf_loader.py:13  This command depends on untrusted input from parameter 'request'.  [agent: true positive 0.96]
+    app/reports/pdf_render.py:40  This command depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.95]
+    app/reports/pdf_render.py:56  This command depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.95]
+    app/web/assistant/connections.py:32  This command depends on untrusted input from request.  [agent: true positive 0.80]
+  PSA-PY-021  Code built from untrusted input  [critical severity, high precision]: 13
+    app/agents/executor.py:28  Code executed here depends on untrusted input from response.choices[0].message.content. [AI-12] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: true positive 0.95]
+    app/agents/planner.py:19  Code executed here depends on untrusted input from parameter 'prompt'. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.93]
+    app/billing/pricing.py:9  Code executed here depends on untrusted input from parameter 'request'.  [agent: true positive 0.95]
+    app/billing/pricing.py:22  Code executed here depends on untrusted input from parameter 'request'.  [agent: true positive 0.95]
+    app/billing/pricing_rules.py:6  Code executed here depends on untrusted input from parameter 'request'.  [agent: true positive 0.96]
+    app/core/settings_api.py:26  Code executed here depends on untrusted input from parameter 'body'.  [agent: true positive 0.95]
+    app/gateway/structured_output.py:24  Code executed here depends on untrusted input from response.choices[0].message.content. [AI-12] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: true positive 0.93]
+    app/plugins/hooks.py:10  Code executed here depends on untrusted input from sys.stdin.read().  [agent: true positive 0.90]
+    app/reports/report_builder.py:13  Code executed here depends on untrusted input from parameter 'body'.  [agent: true positive 0.96]
+    app/tools/data_analysis.py:18  Code executed here depends on untrusted input from response.choices[0].message.content. [AI-12] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: true positive 0.85]
+    app/web/assistant/knowledge.py:23  Code executed here depends on untrusted input from response.choices[0].message.content. [AI-12] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: true positive 0.93]
+    app/web/assistant/run.py:19  Code executed here depends on untrusted input from request.  [agent: true positive 0.93]
+    app/web/assistant/run.py:27  Code executed here depends on untrusted input from request.  [agent: true positive 0.97]
+  PSA-PY-103  Deserialization of untrusted data  [critical severity, high precision]: 13
+    app/accounts/session_restore.py:13  Unsafe deserialization depends on untrusted input from parameter 'request'.  [agent: true positive 0.96]
+    app/accounts/session_restore.py:22  Unsafe deserialization depends on untrusted input from parameter 'request'.  [agent: true positive 0.95]
+    app/core/cache.py:19  Unsafe deserialization depends on untrusted input from parameter 'cache'.  [agent: true positive 0.82]
+    app/core/sessions.py:17  Unsafe deserialization depends on untrusted input from parameter 'cookie'.  [agent: true positive 0.95]
+    app/files/shelves.py:17  Unsafe deserialization depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.85]
+    app/integrations/config_import.py:13  Unsafe deserialization depends on untrusted input from parameter 'request'.  [agent: true positive 0.93]
+    app/jobs/scheduler.py:8  Unsafe deserialization depends on untrusted input from stream.readline().  [agent: true positive 0.95]
+    app/legacy_portal/views.py:87  Unsafe deserialization depends on untrusted input from parameter 'request'.  [agent: true positive 0.95]
+    app/models/loader.py:28  Unsafe deserialization depends on untrusted input from parameter 'request'.  [agent: true positive 0.90]
+    app/models/loader.py:36  Unsafe deserialization depends on untrusted input from parameter 'path'. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.93]
+    app/pipelines/state_restore.py:12  Unsafe deserialization depends on untrusted input from stream.read().  [agent: true positive 0.85]
+    app/reports/saved_reports.py:28  Unsafe deserialization depends on untrusted input from request.  [agent: true positive 0.95]
+    app/reports/saved_reports.py:45  Unsafe deserialization depends on untrusted input from request.  [agent: true positive 0.96]
+  PSA-PY-204  JWT algorithm taken from the token  [critical severity, high precision]: 1
+    app/accounts/tokens.py:13  the accepted algorithms are read from the token's own header. Pass a fixed list of the algorithms your keys use (algorithms=['RS256']).  [agent: true positive 0.85]
+  PSA-PY-249  Token-prefixed secret literal  [critical severity, high precision]: 2
+    app/core/settings.py:7  Hard-coded an OpenAI-style secret key (sk-) [CWE-798]. Revoke it and load secrets from a secret store.  [agent: false positive 0.90, kept: high severity]
+    app/gateway/providers.py:82  Hard-coded an OpenAI-style secret key (sk-) [CWE-798]. Revoke it and load secrets from a secret store.  [agent: false positive 0.85, kept: high severity]
+  PSA-FILE-007  Dependency with known vulnerabilities  [high severity, high precision]: 27
+    requirements.txt:8  Vulnerable dependency: aiohttp 3.12.13 (PyPI) has 50 known vulnerabilities: CVE-2026-128127, CVE-2026-128130, CVE-2026-54279, CVE-2026-123817, CVE-2026-34514 and 45 more; upgrade to 3.14.4 or later.  [agent: true positive 0.80]
+    requirements.txt:95  Vulnerable dependency: django 5.2.2 (PyPI) has 43 known vulnerabilities: CVE-2026-15337, CVE-2025-13473, CVE-2026-115868, CVE-2025-14550, CVE-2026-48588 and 38 more; upgrade to 6.1.4 or later.  [agent: true positive 0.85]
+    requirements.txt:110  Vulnerable dependency: flask 3.1.1 (PyPI) has 1 known vulnerability: CVE-2026-27205; upgrade to 3.1.3 or later.  [agent: true positive 0.85]
+    requirements.txt:195  Vulnerable dependency: langchain 0.3.30 (PyPI) has 1 known vulnerability: CVE-2026-55443; upgrade to 1.3.9 or later.  [agent: true positive 0.75]
+    requirements.txt:197  Vulnerable dependency: langchain-community 0.3.25 (PyPI) has 1 known vulnerability: CVE-2025-6984; upgrade to 0.3.27 or later.  [agent: true positive 0.70]
+    requirements.txt:199  Vulnerable dependency: langchain-core 0.3.86 (PyPI) has 2 known vulnerabilities: CVE-2026-26013, CVE-2026-34070; upgrade to 1.2.22 or later.  [agent: true positive 0.70]
+    requirements.txt:204  Vulnerable dependency: langchain-text-splitters 0.3.11 (PyPI) has 1 known vulnerability: CVE-2026-41481; upgrade to 1.1.2 or later.  [agent: needs review 0.60]
+    requirements.txt:206  Vulnerable dependency: langsmith 0.3.45 (PyPI) has 3 known vulnerabilities: CVE-2026-45134, CVE-2026-59152, CVE-2026-41182; upgrade to 0.8.18 or later.  [agent: true positive 0.70]
+    requirements.txt:213  Vulnerable dependency: lxml 5.4.0 (PyPI) has 1 known vulnerability: CVE-2026-41066; upgrade to 6.1.0 or later.  [agent: true positive 0.80]
+    requirements.txt:215  Vulnerable dependency: markdown 3.8 (PyPI) has 1 known vulnerability: CVE-2025-69534; upgrade to 3.8.1 or later.  [agent: true positive 0.75]
+    requirements.txt:228  Vulnerable dependency: mcp 1.9.4 (PyPI) has 7 known vulnerabilities: CVE-2026-116685, CVE-2026-59951, CVE-2025-66416, CVE-2025-53365, CVE-2026-52869 and 2 more; upgrade to 2.2.0 or later.  [agent: true positive 0.80]
+    requirements.txt:254  Vulnerable dependency: opentelemetry-api 1.25.0 (PyPI) has 2 known vulnerabilities: CVE-2026-126360, CVE-2026-114603; upgrade to 1.45.2 or later.  [agent: true positive 0.70]
+    requirements.txt:297  Vulnerable dependency: paramiko 4.0.0 (PyPI) has 1 known vulnerability: CVE-2026-44405; upgrade to 5.0.0 or later.  [agent: true positive 0.75]
+    requirements.txt:305  Vulnerable dependency: pg8000 1.31.2 (PyPI) has 1 known vulnerability: CVE-2025-61385; upgrade to 1.31.5 or later.  [agent: true positive 0.80]
+    requirements.txt:307  Vulnerable dependency: pillow 11.2.1 (PyPI) has 60 known vulnerabilities: CVE-2026-112390, CVE-2026-96638, CVE-2026-112391, CVE-2026-112392, CVE-2026-112393 and 55 more; upgrade to 13.0.0 or later.  [agent: true positive 0.80]
+    requirements.txt:317  Vulnerable dependency: protobuf 4.25.9 (PyPI) has 1 known vulnerability: CVE-2026-0994; upgrade to 6.33.5 or later.  [agent: true positive 0.75]
+    requirements.txt:348  Vulnerable dependency: pyjwt 2.10.1 (PyPI) has 17 known vulnerabilities: CVE-2026-101917, CVE-2026-101918, CVE-2026-32597, CVE-2026-48522, CVE-2026-102267 and 12 more; upgrade to 2.15.0 or later.  [agent: true positive 0.80]
+    requirements.txt:350  Vulnerable dependency: pymongo 4.13.1 (PyPI) has 5 known vulnerabilities: CVE-2026-88029, CVE-2026-106435, CVE-2026-96747, CVE-2026-96749, CVE-2026-96748; upgrade to 4.18.3 or later.  [agent: true positive 0.75]
+    requirements.txt:354  Vulnerable dependency: pytest 8.4.0 (PyPI) has 1 known vulnerability: CVE-2025-71176; upgrade to 9.0.3 or later.  [agent: true positive 0.75]
+    requirements.txt:362  Vulnerable dependency: python-multipart 0.0.20 (PyPI) has 7 known vulnerabilities: CVE-2026-53539, CVE-2026-53538, CVE-2026-40347, CVE-2026-42561, CVE-2026-53540 and 2 more; upgrade to 0.0.31 or later.  [agent: true positive 0.80]
+    requirements.txt:383  Vulnerable dependency: requests 2.32.4 (PyPI) has 1 known vulnerability: CVE-2026-25645; upgrade to 2.33.0 or later.  [agent: true positive 0.80]
+    requirements.txt:420  Vulnerable dependency: sentence-transformers 4.1.0 (PyPI) has 1 known vulnerability: CVE-2026-68770; upgrade to 5.6.0 or later.  [agent: true positive 0.70]
+    requirements.txt:422  Vulnerable dependency: setuptools 80.9.0 (PyPI) has 2 known vulnerabilities: CVE-2026-59890, GHSA-xmj3-9gf7-h52w; upgrade to 84.1.0 or later.  [agent: true positive 0.70]
+    requirements.txt:441  Vulnerable dependency: starlette 0.46.2 (PyPI) has 7 known vulnerabilities: CVE-2025-54121, CVE-2025-62727, CVE-2026-54283, CVE-2026-48710, CVE-2026-54282 and 2 more; upgrade to 1.3.1 or later.  [agent: true positive 0.80]
+    requirements.txt:459  Vulnerable dependency: torch 2.7.1+cpu (PyPI) has 9 known vulnerabilities: CVE-2026-24747, CVE-2025-3730, CVE-2025-3001, CVE-2025-3000, CVE-2025-2999 and 4 more; upgrade to 2.13.0 or later.  [agent: true positive 0.85]
+    requirements.txt:469  Vulnerable dependency: transformers 4.52.4 (PyPI) has 17 known vulnerabilities: CVE-2026-4372, CVE-2025-6921, CVE-2025-6638, CVE-2026-1839, CVE-2025-5197 and 12 more; upgrade to 5.10.0 or later.  [agent: true positive 0.80]
+    requirements.txt:511  Vulnerable dependency: wcmatch 8.5.2 (PyPI) has 1 known vulnerability: CVE-2026-132276; upgrade to 11.2 or later.  [agent: true positive 0.60]
+  PSA-PY-008  File path built from untrusted input  [high severity, high precision]: 107
+    app/accounts/avatar.py:19  This path depends on untrusted input from parameter 'request'.  [agent: true positive 0.90]
+    app/accounts/avatar.py:20  This path depends on untrusted input from parameter 'request'.  (+1 more source)  [agent: true positive 0.92]
+    app/accounts/session_restore.py:22  This path depends on untrusted input from parameter 'request'.  [agent: true positive 0.85]
+    app/agents/model_loading.py:24  This path depends on untrusted input from parameter 'cache_name'. [MCP-13] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+    app/core/datastore.py:33  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/core/datastore.py:34  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/core/http.py:18  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.80, kept: high severity]
+    app/core/i18n.py:10  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.90]
+    app/core/paths.py:9  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/core/paths.py:10  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/core/paths.py:21  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/core/paths.py:28  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/files/downloads.py:25  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/files/downloads.py:27  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/files/storage.py:14  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.93]
+    app/files/storage.py:21  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.75, kept: high severity]
+    app/files/storage.py:36  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.88, kept: high severity]
+    app/files/storage.py:38  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.90, kept: high severity]
+    app/files/uploads.py:21  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.80, kept: high severity]
+    app/files/uploads.py:33  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.88, kept: high severity]
+    app/files/uploads.py:58  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/gateway/actions_api.py:34  This path depends on untrusted input from parameter 'request'.  (+1 more source)  [agent: true positive 0.95]
+    app/gateway/assistant_api.py:47  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/gateway/assistant_api.py:48  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.82, kept: high severity]
+    app/gateway/assistant_api.py:49  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.90, kept: high severity]
+    app/gateway/assistant_api.py:52  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.88, kept: high severity]
+    app/gateway/assistant_api.py:71  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/gateway/assistant_api.py:72  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/gateway/run_api.py:61  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.82, kept: high severity]
+    app/gateway/run_api.py:62  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.90, kept: high severity]
+    app/gateway/run_api.py:65  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.90, kept: high severity]
+    app/gateway/static_files.py:13  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.95]
+    app/integrations/files_api.py:16  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.96]
+    app/integrations/files_api.py:17  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.93]
+    app/integrations/git_sync.py:61  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/integrations/git_sync.py:63  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.92, kept: high severity]
+    app/integrations/partner_api.py:178  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.80, kept: high severity]
+    app/integrations/partner_api.py:179  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.88, kept: high severity]
+    app/jobs/backups.py:26  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/jobs/backups.py:27  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/jobs/cleanup.py:13  This path depends on untrusted input from os.environ.get("NIMBUS_EXPIRED_DIRECTORY", "expired").  (+1 more source)  [agent: true positive 0.72]
+    app/legacy_portal/documents.py:23  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.93]
+    app/legacy_portal/documents.py:33  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.90]
+    app/legacy_portal/documents.py:41  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/legacy_portal/documents.py:60  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: true positive 0.90]
+    app/legacy_portal/records.py:29  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/legacy_portal/records.py:42  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/legacy_portal/records.py:50  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+    app/legacy_portal/records.py:53  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.92, kept: high severity]
+    app/legacy_portal/records.py:60  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.95, kept: high severity]
+    app/legacy_portal/records.py:61  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.92, kept: high severity]
+    app/legacy_portal/records.py:63  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+    app/legacy_portal/records.py:71  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/legacy_portal/records.py:74  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/legacy_portal/records.py:119  This path depends on untrusted input from parameter 'request'.  [agent: false positive 0.93, kept: high severity]
+    app/main.py:74  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/mcp_server/tools/fs_tools.py:13  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.90]
+    app/mcp_server/tools/review_tools.py:58  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/mcp_server/tools/review_tools.py:59  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+    app/mcp_server/tools/review_tools.py:62  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+    app/mcp_server/tools/review_tools.py:80  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/mcp_server/tools/review_tools.py:128  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/mcp_server/tools/review_tools.py:129  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.92, kept: high severity]
+    app/mcp_server/tools/review_tools.py:132  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/models/loader.py:124  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.82, kept: high severity]
+    app/models/loader.py:127  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.88, kept: high severity]
+    app/pipelines/csv_export.py:18  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.80, kept: high severity]
+    app/pipelines/file_staging.py:19  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: true positive 0.85]
+    app/pipelines/file_staging.py:21  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.75, kept: high severity]
+    app/pipelines/file_staging.py:29  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.72]
+    app/pipelines/file_staging.py:31  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.75, kept: high severity]
+    app/pipelines/file_staging.py:38  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.82]
+    app/pipelines/file_staging.py:51  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.82, kept: high severity]
+    app/pipelines/html_digest.py:30  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/pipelines/html_digest.py:46  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/pipelines/maintenance.py:35  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/pipelines/maintenance.py:36  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.88, kept: high severity]
+    app/pipelines/maintenance.py:39  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/pipelines/maintenance.py:93  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/pipelines/maintenance.py:102  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.88, kept: high severity]
+    app/pipelines/maintenance.py:175  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/pipelines/partner_files.py:14  This path depends on untrusted input from Path(config).read_text(encoding="utf-8").  [agent: true positive 0.75]
+    app/rag/embedder_cache.py:14  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/rag/embedder_cache.py:16  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+    app/rag/sources_api.py:10  This path depends on untrusted input from request.  [agent: true positive 0.95]
+    app/rag/vector_store.py:157  This path depends on untrusted input from parameter 'path'. [MCP-13] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.93]
+    app/reports/csv_export.py:18  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/reports/csv_export.py:20  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/reports/csv_export.py:28  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.93]
+    app/reports/report_viewer.py:12  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.93]
+    app/reports/report_viewer.py:26  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.95]
+    app/seed.py:106  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/seed.py:109  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/tools/file_tool.py:20  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: true positive 0.85]
+    app/tools/file_tool.py:30  This path depends on untrusted input from parameter 'request'.  [agent: true positive 0.96]
+    app/web/assistant/files.py:15  This path depends on untrusted input from request.  [agent: true positive 0.95]
+    app/web/views/attachments.py:11  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: true positive 0.95]
+    app/web/views/library.py:36  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/web/views/library.py:37  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/web/views/library.py:52  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.93, kept: high severity]
+    app/web/views/library.py:53  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.92, kept: high severity]
+    app/web/views/library.py:55  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  (+1 more source)  [agent: false positive 0.88, kept: high severity]
+    app/web/views/upload.py:20  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: true positive 0.82]
+    app/workspace/service.py:602  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/workspace/service.py:612  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+    app/workspace/service.py:621  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.85, kept: high severity]
+    app/workspace/service.py:631  This path depends on untrusted input from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+  PSA-PY-009  Arbitrary file write during tar extraction  [high severity, medium precision]: 2
+    app/files/archives.py:17  This file extraction depends on a potentially untrusted archive from tarfile.open(fileobj=io.BytesIO(content), mode="r:*").  [agent: true positive 0.95]
+    app/pipelines/file_staging.py:61  This file extraction depends on a potentially untrusted archive from tarfile.open(fileobj=io.BytesIO(content), mode="r:*").  [agent: true positive 0.80]
+  PSA-PY-011  Arbitrary file write during tar extraction (extended)  [high severity, high precision]: 2
+    app/files/archives.py:17  Extraction of the tar archive from tarfile.open(fileobj=io.BytesIO(content), mode="r:*") to a potentially unsafe location.  [agent: true positive 0.95]
+    app/pipelines/file_staging.py:61  Extraction of the tar archive from tarfile.open(fileobj=io.BytesIO(content), mode="r:*") to a potentially unsafe location.  [agent: true positive 0.85]
+  PSA-PY-012  Unsafe unpacking of an untrusted archive  [high severity, medium precision]: 1
+    app/pipelines/maintenance.py:29  Unsafe extraction of an archive from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: false positive 0.90, kept: high severity]
+  PSA-PY-018  Reflected cross-site scripting  [high severity, high precision]: 35
+    app/files/downloads.py:57  This HTML response depends on untrusted input from request.  [agent: false positive 0.90, kept: high severity]
+    app/legacy_portal/templatetags/fmt.py:11  This HTML response depends on untrusted input from parameter 'request'.  [agent: true positive 0.92]
+    app/legacy_portal/views.py:61  This HTML response depends on untrusted input from parameter 'request'.  [agent: true positive 0.95]
+    app/legacy_portal/views.py:69  This HTML response depends on untrusted input from parameter 'request'.  [agent: true positive 0.95]
+    app/notifications/email_templates.py:32  This HTML response depends on untrusted input from request.  [agent: false positive 0.80, kept: high severity]
+    app/notifications/email_templates.py:36  This HTML response depends on untrusted input from request.  [agent: true positive 0.95]
+    app/notifications/email_templates.py:53  This HTML response depends on untrusted input from request.  [agent: true positive 0.92]
+    app/reports/html_report.py:10  This HTML response depends on untrusted input from parameter 'title'.  [agent: true positive 0.95]
+    app/reports/html_report.py:24  This HTML response depends on untrusted input from parameter 'title'.  [agent: true positive 0.93]
+    app/reports/report_viewer.py:22  This HTML response depends on untrusted input from Path(root, report).read_text(encoding="utf-8").  [agent: false positive 0.88, kept: high severity]
+    app/reports/report_viewer.py:36  This HTML response depends on untrusted input from Path(root, report).read_text(encoding="utf-8").  [agent: false positive 0.85, kept: high severity]
+    app/reports/saved_reports.py:58  This HTML response depends on untrusted input from request.  [agent: true positive 0.85]
+    app/web/assistant/access.py:20  This HTML response depends on untrusted input from request.  [agent: false positive 0.90, kept: high severity]
+    app/web/assistant/access.py:30  This HTML response depends on untrusted input from request.  [agent: false positive 0.88, kept: high severity]
+    app/web/assistant/chat.py:22  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/chat.py:28  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/chat.py:34  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.88, kept: high severity]
+    app/web/assistant/chat.py:41  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/chat.py:59  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/connections.py:49  This HTML response depends on untrusted input from parameter 'server_id'.  [agent: false positive 0.88, kept: high severity]
+    app/web/assistant/delegation.py:44  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.88, kept: high severity]
+    app/web/assistant/knowledge.py:40  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/knowledge.py:46  This HTML response depends on untrusted input from stream.read(128_000).  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/knowledge.py:72  This HTML response depends on untrusted input from request.  [agent: false positive 0.88, kept: high severity]
+    app/web/assistant/prompts.py:60  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.90, kept: high severity]
+    app/web/assistant/prompts.py:73  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/review.py:103  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/review.py:115  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    app/web/assistant/trace.py:31  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.85, kept: high severity]
+    app/web/views/chat.py:15  This HTML response depends on untrusted input from response.choices[0].message.content. [AI-27] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: true positive 0.80]
+    app/web/views/errors.py:11  This HTML response depends on untrusted input from parameter 'path'.  [agent: true positive 0.92]
+    app/web/views/errors.py:19  This HTML response depends on untrusted input from request.  [agent: true positive 0.90]
+    app/web/views/library.py:74  This HTML response depends on untrusted input from request.  [agent: false positive 0.90, kept: high severity]
+    app/web/views/profile.py:38  This HTML response depends on untrusted input from request.  [agent: true positive 0.93]
+    app/web/views/share.py:8  This HTML response depends on untrusted input from parameter 'body'.  (+1 more source)  [agent: true positive 0.80]
+  PSA-PY-019  SQL query built from untrusted input  [high severity, high precision]: 9
+    app/agents/analyst_agent.py:20  SQL query depends on untrusted input from response.choices[0].message.content. [AI-09] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: true positive 0.93]
+    app/gateway/output_api.py:36  SQL query depends on untrusted input from parameter 'request'.  [agent: true positive 0.95]
+    app/gateway/output_api.py:52  SQL query depends on untrusted input from response.choices[0].message.content. [AI-09] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: true positive 0.90]
+    app/legacy_portal/views.py:115  SQL query depends on untrusted input from parameter 'request'.  [agent: true positive 0.95]
+    app/legacy_portal/views.py:128  SQL query depends on untrusted input from parameter 'request'.  [agent: true positive 0.93]
+    app/mcp_server/tools/review_tools.py:117  SQL query depends on untrusted input from response.choices[0].message.content. [AI-09] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: false positive 0.95, kept: high severity]
+    app/reports/sorting_views.py:29  SQL query depends on untrusted input from parameter 'column'.  [agent: true positive 0.95]
+    app/reports/sorting_views.py:38  SQL query depends on untrusted input from request.  [agent: true positive 0.93]
+    app/tools/sql_tool.py:17  SQL query depends on untrusted input from response.choices[0].message.content. [AI-09] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: true positive 0.85]
+  PSA-PY-020  LDAP query built from untrusted input  [high severity, high precision]: 1
+    app/integrations/ldap_sync.py:31  This LDAP query depends on untrusted input from parameter 'body'.  [agent: true positive 0.93]
+  PSA-PY-023  XPath expression built from untrusted input  [high severity, high precision]: 1
+    app/pipelines/ledger_import.py:46  This XPath expression depends on untrusted input from Path(config).read_text(encoding="utf-8").  [agent: true positive 0.85]
+  PSA-PY-024  NoSQL query built from untrusted input  [high severity, high precision]: 1
+    app/integrations/mongo_store.py:29  This NoSQL query contains untrusted input from parameter 'n'.  [agent: true positive 0.95]
+  PSA-PY-034  Flask app run in debug mode  [high severity, high precision]: 1
+    app/web/app.py:129  A Flask app appears to be run in debug mode. This may allow an attacker to run arbitrary code through the debugger.  [agent: true positive 0.72]
+  PSA-PY-035  Clear-text logging of sensitive information  [high severity, high precision]: 1
+    app/accounts/auth_views.py:20  This expression logs sensitive data from parameter 'password' as clear text.  (+1 more source)  [agent: true positive 0.97]
+  PSA-PY-054  Constant Flask secret key  [high severity, high precision]: 1
+    app/core/config.py:3  The SECRET_KEY config variable is set from the constant "nimbus-local-session-signing-material".  [agent: true positive 0.93]
+  PSA-PY-055  Improper LDAP authentication  [high severity, medium precision]: 1
+    app/integrations/ldap_sync.py:28  This LDAP bind operation is executed without authentication.  [agent: true positive 0.80]
+  PSA-PY-058  Request without certificate validation  [high severity, medium precision]: 1
+    app/cli/key_tools.py:14  This request may run without certificate validation because it is disabled.  [agent: true positive 0.80]
+  PSA-PY-061  Weak hashing of sensitive data  [high severity, high precision]: 2
+    app/accounts/passwords.py:9  Sensitive data from parameter 'password' is hashed with an algorithm unsuitable for it.  (+2 more sources)  [agent: true positive 0.93]
+    app/gateway/local_services.py:21  Sensitive data from request.headers.get("x-api-key", "") is hashed with an algorithm unsuitable for it.  [agent: false positive 0.85, kept: high severity]
+  PSA-PY-064  Use of a broken or weak cryptographic algorithm  [high severity, high precision]: 1
+    app/core/crypto_utils.py:15  The block mode ECB is broken or weak, and should not be used.  [agent: true positive 0.95]
+  PSA-PY-066  Use of an insecure SSL/TLS version  [high severity, high precision]: 1
+    app/web/views/security.py:28  Insecure SSL/TLS protocol version allowed by ssl.SSLContext(ssl.PROTOCOL_TLSv1).  [agent: true positive 0.85]
+  PSA-PY-068  Weak block mode  [high severity, high precision]: 1
+    app/core/crypto_utils.py:14  This cipher uses the ECB block mode.  [agent: true positive 0.93]
+  PSA-PY-074  CSRF protection weakened or disabled  [high severity, high precision]: 2
+    app/legacy_portal/views.py:28  CSRF protection is disabled here (csrf_exempt).  [agent: true positive 0.72]
+    app/web/app.py:30  CSRF protection is disabled here (WTF_CSRF_ENABLED).  [agent: true positive 0.93]
+  PSA-PY-075  JWT missing secret or public key verification  [high severity, medium precision]: 2
+    app/web/views/signin.py:15  This token is not verified with a cryptographic secret or public key.  [agent: true positive 0.97]
+    app/web/views/signin.py:34  This token is not verified with a cryptographic secret or public key.  [agent: true positive 0.96]
+  PSA-PY-094  Polynomial regular expression on uncontrolled data  [high severity, high precision]: 1
+    app/gateway/traces.py:19  This regular expression run on input from parameter 'request' may take polynomial time.  (+1 more source)  [agent: false positive 0.80, kept: high severity]
+  PSA-PY-095  Inefficient regular expression  [high severity, high precision]: 5
+    app/accounts/validators.py:6  This part of the regular expression may cause exponential backtracking on strings containing many repetitions of '0'.  [agent: true positive 0.90]
+    app/accounts/validators.py:14  This part of the regular expression may cause exponential backtracking on strings containing many repetitions of '0'.  [agent: true positive 0.90]
+    app/billing/invoices.py:12  This part of the regular expression may cause exponential backtracking on strings containing many repetitions of '9'.  [agent: true positive 0.93]
+    app/pipelines/batch_parser.py:15  This part of the regular expression may cause exponential backtracking on strings containing many repetitions of 'a'.  [agent: true positive 0.88]
+    app/pipelines/batch_parser.py:27  This part of the regular expression may cause exponential backtracking on strings containing many repetitions of 'a'.  [agent: true positive 0.85]
+  PSA-PY-099  Decompression bomb  [high severity, high precision]: 4
+    app/accounts/session_restore.py:22  This decompression depends on a user-controlled file from parameter 'request'.  [agent: true positive 0.85]
+    app/integrations/xml_import.py:15  This decompression depends on a user-controlled file from parameter 'request'.  [agent: true positive 0.93]
+    app/legacy_portal/records.py:119  This decompression depends on a user-controlled file from parameter 'request'.  [agent: false positive 0.85, kept: high severity]
+    app/pipelines/maintenance.py:29  This decompression depends on a user-controlled file from os.environ.get("NIMBUS_DATA_DIR", "var").  [agent: true positive 0.70]
+  PSA-PY-101  Full server-side request forgery  [high severity, high precision]: 18
+    app/accounts/avatar.py:28  The full URL of this request depends on untrusted input from parameter 'request'.  [agent: true positive 0.93]
+    app/accounts/avatar.py:36  The full URL of this request depends on untrusted input from parameter 'request'.  [agent: true positive 0.92]
+    app/agents/browser_agent.py:46  The full URL of this request depends on untrusted input from parameter 'prompt'. [MCP-07] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.92]
+    app/cli/key_tools.py:14  The full URL of this request depends on untrusted input from os.environ.get("NIMBUS_LEGACY_CRM_URL", crm_url("/legacy")).  (+1 more source)  [agent: true positive 0.70]
+    app/gateway/assistant_api.py:84  The full URL of this request depends on untrusted input from parameter 'request'.  [agent: false positive 0.80, kept: high severity]
+    app/gateway/providers.py:61  The full URL of this request depends on untrusted input from parameter 'store'.  (+3 more sources)  [agent: true positive 0.90]
+    app/integrations/crm_directory.py:12  The full URL of this request depends on untrusted input from os.environ.get("NIMBUS_CRM_URL", "https://crm.nimbus.local").rstrip("/").  [agent: true positive 0.65]
+    app/integrations/crm_sync.py:21  The full URL of this request depends on untrusted input from parameter 'body'.  [agent: true positive 0.96]
+    app/integrations/crm_sync.py:29  The full URL of this request depends on untrusted input from os.environ.get("NIMBUS_CRM_URL", "https://crm.nimbus.local").rstrip("/").  [agent: true positive 0.60]
+    app/integrations/image_proxy.py:12  The full URL of this request depends on untrusted input from parameter 'url'.  [agent: true positive 0.95]
+    app/integrations/image_proxy.py:20  The full URL of this request depends on untrusted input from parameter 'url'.  [agent: true positive 0.95]
+    app/mcp_server/tools/http_tools.py:16  The full URL of this request depends on untrusted input from parameter 'url'. [MCP-07] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.92]
+    app/mcp_server/tools/review_tools.py:92  The full URL of this request depends on untrusted input from parameter 'url'. [MCP-07] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: false positive 0.82, kept: high severity]
+    app/models/loader.py:163  The full URL of this request depends on untrusted input from parameter 'request'.  [agent: false positive 0.92, kept: high severity]
+    app/pipelines/feed_fetch.py:55  The full URL of this request depends on untrusted input from os.environ.get("NIMBUS_STATUS_WEBHOOK_URL", "https://delivery.nimbus.local/events").  [agent: true positive 0.60]
+    app/rag/ingest_api.py:16  The full URL of this request depends on untrusted input from request.  [agent: true positive 0.92]
+    app/tools/web_tool.py:10  The full URL of this request depends on untrusted input from parameter 'request'.  [agent: true positive 0.93]
+    app/web/assistant/knowledge.py:69  The full URL of this request depends on untrusted input from request.  [agent: true positive 0.93]
+  PSA-PY-106  XML external entity expansion  [high severity, high precision]: 2
+    app/billing/einvoice.py:14  XML parsing depends on untrusted input from parameter 'request' without guarding against external entity expansion.  [agent: true positive 0.95]
+    app/integrations/saml.py:29  XML parsing depends on untrusted input from request without guarding against external entity expansion.  [agent: true positive 0.96]
+  PSA-PY-112  Prompt injection  [high severity, high precision]: 5
+    app/gateway/assistant_api.py:95  This prompt depends on untrusted input from parameter 'request'.  [agent: false positive 0.85, kept: high severity]
+    app/gateway/llm.py:240  This prompt depends on untrusted input from parameter 'request'.  (+20 more sources)  [agent: true positive 0.82]
+    app/gateway/providers.py:30  This prompt depends on untrusted input from parameter 'request'.  [agent: false positive 0.85, kept: high severity]
+    app/gateway/providers.py:85  This prompt depends on untrusted input from parameter 'request'.  [agent: false positive 0.85, kept: high severity]
+    app/gateway/providers.py:101  This prompt depends on untrusted input from parameter 'request'.  [agent: false positive 0.85, kept: high severity]
+  PSA-PY-113  Mass assignment from untrusted input  [high severity, medium precision]: 3
+    app/core/utils.py:55  Object attributes are set from untrusted input from parameter 'body'.  [agent: true positive 0.90]
+    app/core/utils.py:58  Object attributes are set from untrusted input from parameter 'body'.  [agent: true positive 0.85]
+    app/web/views/team.py:50  Object attributes are set from untrusted input from parameter 'attributes'.  [agent: true positive 0.93]
+  PSA-PY-114  Object loaded by a user-supplied id without an ownership check  [high severity, low precision]: 2
+    app/core/datastore.py:98  Object looked up by an identifier from parameter 'body' with no owner or current-user check.  (+23 more sources)  [agent: needs review 0.60]
+    app/legacy_portal/views.py:102  Object looked up by an identifier from parameter 'request' with no owner or current-user check.  [agent: true positive 0.90]
+  PSA-PY-115  Data-changing request handler without an authorization check  [high severity, low precision]: 19
+    app/accounts/password_reset.py:74  Handler 'create_reset' changes stored data with no visible authorization check.  [agent: false positive 0.85, kept: high severity]
+    app/accounts/password_reset.py:93  Handler 'complete_recovery' changes stored data with no visible authorization check.  [agent: false positive 0.85, kept: high severity]
+    app/accounts/views.py:11  Handler 'upload_avatar' changes stored data with no visible authorization check.  [agent: true positive 0.80]
+    app/admin/router.py:53  Handler 'rotate_provider_key' changes stored data with no visible authorization check.  [agent: true positive 0.93]
+    app/admin/tenants.py:11  Handler 'delete_workspace' changes stored data with no visible authorization check.  [agent: true positive 0.85]
+    app/core/cache.py:27  Handler 'widget_state' changes stored data with no visible authorization check.  [agent: false positive 0.88, kept: high severity]
+    app/core/settings_api.py:22  Handler 'expression_setting' changes stored data with no visible authorization check.  [agent: true positive 0.78]
+    app/gateway/assistant_api.py:89  Handler 'preset_completion' changes stored data with no visible authorization check.  [agent: false positive 0.90, kept: high severity]
+    app/gateway/operations_api.py:148  Handler 'create_table' changes stored data with no visible authorization check.  [agent: false positive 0.90, kept: high severity]
+    app/gateway/operations_api.py:198  Handler 'create_collection' changes stored data with no visible authorization check.  [agent: false positive 0.85, kept: high severity]
+    app/gateway/operations_api.py:227  Handler 'remove_collection_document' changes stored data with no visible authorization check.  [agent: false positive 0.85, kept: high severity]
+    app/gateway/product_api.py:69  Handler 'create_workflow' changes stored data with no visible authorization check.  [agent: false positive 0.88, kept: high severity]
+    app/gateway/product_api.py:155  Handler 'create_draft' changes stored data with no visible authorization check.  [agent: false positive 0.92, kept: high severity]
+    app/gateway/product_api.py:227  Handler 'create_template' changes stored data with no visible authorization check.  [agent: false positive 0.85, kept: high severity]
+    app/gateway/router.py:133  Handler 'create_conversation' changes stored data with no visible authorization check.  [agent: false positive 0.85, kept: high severity]
+    app/legacy_portal/views.py:30  Handler 'update_display_name' changes stored data with no visible authorization check.  [agent: false positive 0.88, kept: high severity]
+    app/legacy_portal/views.py:40  Handler 'upload_document' changes stored data with no visible authorization check.  [agent: false positive 0.88, kept: high severity]
+    app/mcp_client/api.py:20  Handler 'register_catalog' changes stored data with no visible authorization check.  [agent: true positive 0.75]
+    app/tools/api.py:76  Handler 'delete_remote_tool' changes stored data with no visible authorization check.  [agent: true positive 0.70]
+  PSA-PY-124  Unsafe model loading  [high severity, high precision]: 7
+    app/agents/model_loading.py:25  Unsafe model loading [AI-21]: torch.load without weights_only=True unpickles the file (code execution with PyTorch < 2.6). Load safetensors weights, keep remote code off (or pin and review it), and only load models and indexes you produced or trust.  [agent: true positive 0.93]
+    app/models/hub.py:20  Unsafe model loading [AI-21]: trust_remote_code=True runs Python code from the model repository. Load safetensors weights, keep remote code off (or pin and review it), and only load models and indexes you produced or trust.  [agent: true positive 0.95]
+    app/models/loader.py:28  Unsafe model loading [AI-21]: torch.load without weights_only=True unpickles the file (code execution with PyTorch < 2.6). Load safetensors weights, keep remote code off (or pin and review it), and only load models and indexes you produced or trust.  [agent: true positive 0.95]
+    app/models/loader.py:36  Unsafe model loading [AI-21]: torch.load without weights_only=True unpickles the file (code execution with PyTorch < 2.6). Load safetensors weights, keep remote code off (or pin and review it), and only load models and indexes you produced or trust.  [agent: true positive 0.92]
+    app/models/loader.py:113  Unsafe model loading [AI-21]: torch.load without weights_only=True unpickles the file (code execution with PyTorch < 2.6). Load safetensors weights, keep remote code off (or pin and review it), and only load models and indexes you produced or trust.  [agent: true positive 0.95]
+    app/rag/embedder.py:56  Unsafe model loading [AI-21]: trust_remote_code=True runs Python code from the model repository. Load safetensors weights, keep remote code off (or pin and review it), and only load models and indexes you produced or trust.  [agent: true positive 0.93]
+    app/web/assistant/models.py:27  Unsafe model loading [AI-21]: trust_remote_code=True runs Python code from the model repository. Load safetensors weights, keep remote code off (or pin and review it), and only load models and indexes you produced or trust.  [agent: true positive 0.93]
+  PSA-PY-126  Model or dataset chosen by the user  [high severity, high precision]: 3
+    app/models/hub.py:20  The model loaded here is chosen by request [AI-20/AI-21]. Map user choices to an allow-list of vetted model ids.  [agent: true positive 0.96]
+    app/rag/embedder.py:56  The model loaded here is chosen by parameter 'request' [AI-20/AI-21]. Map user choices to an allow-list of vetted model ids.  [agent: true positive 0.93]
+    app/web/assistant/models.py:27  The model loaded here is chosen by request [AI-20/AI-21]. Map user choices to an allow-list of vetted model ids.  [agent: true positive 0.95]
+  PSA-PY-148  Agent server without authentication  [high severity, medium precision]: 2
+    app/gateway/access_api.py:36  Agent identity risk [MAS-03/MAS-06]: agent / MCP server exposed over the network with no authentication. Require authentication (OAuth / bearer tokens, mTLS, signed agent cards) and check the caller's identity before acting on its messages.  [agent: true positive 0.90]
+    app/gateway/access_api.py:41  Agent identity risk [MAS-03/MAS-06]: agent / MCP server exposed over the network with no authentication. Require authentication (OAuth / bearer tokens, mTLS, signed agent cards) and check the caller's identity before acting on its messages.  [agent: true positive 0.90]
+  PSA-PY-153  Unsafe YAML loader  [high severity, high precision]: 3
+    app/accounts/session_restore.py:13  Unsafe YAML loading [PY-09]: yaml.load with an unsafe Loader. Use yaml.safe_load (or Loader=yaml.SafeLoader).  [agent: true positive 0.95]
+    app/integrations/config_import.py:13  Unsafe YAML loading [PY-09]: yaml.load with an unsafe Loader. Use yaml.safe_load (or Loader=yaml.SafeLoader).  [agent: true positive 0.95]
+    app/jobs/backups.py:37  Unsafe YAML loading [PY-09]: yaml.load with an unsafe Loader. Use yaml.safe_load (or Loader=yaml.SafeLoader).  [agent: true positive 0.90]
+  PSA-PY-154  Debug mode enabled  [high severity, high precision]: 1
+    app/legacy_portal/settings.py:32  Debug mode [PY-14]: Django DEBUG = True in a settings module. Turn debug off in production (read it from an environment setting that defaults to off).  [agent: true positive 0.93]
+  PSA-PY-155  Certificate verification disabled  [high severity, high precision]: 1
+    app/cli/key_tools.py:29  Insecure TLS [PY-18]: unverified TLS context (ssl._create_unverified_context). Keep certificate and hostname verification on; trust a private CA with a CA bundle instead.  [agent: true positive 0.80]
+  PSA-PY-159  Security check fails open  [high severity, medium precision]: 1
+    app/accounts/permissions.py:13  Fail-open check in _read_permission [PY-29]. Deny access when a security check fails; log and return an error.  [agent: true positive 0.85]
+  PSA-PY-162  Sensitive endpoint without proper access control  [high severity, low precision]: 1
+    app/admin/users.py:32  Access control [PY-19/PY-20]: sensitive route with no authentication. Require authentication and an explicit role / permission check.  [agent: true positive 0.85]
+  PSA-PY-166  MCP tool with high-impact permissions and no scope check  [high severity, medium precision]: 5
+    app/mcp_client/connect.py:10  MCP tool connect_stdio has high-impact effects and no scope / role check [MCP-04]. Check the caller's scopes (get_access_token) before acting, and split dangerous actions into separately authorized tools.  [agent: true positive 0.93]
+    app/mcp_server/tools/agent_tools.py:27  MCP tool run_code has high-impact effects and no scope / role check [MCP-04]. Check the caller's scopes (get_access_token) before acting, and split dangerous actions into separately authorized tools.  [agent: true positive 0.95]
+    app/mcp_server/tools/agent_tools.py:32  MCP tool notebook_cell has high-impact effects and no scope / role check [MCP-04]. Check the caller's scopes (get_access_token) before acting, and split dangerous actions into separately authorized tools.  [agent: true positive 0.93]
+    app/mcp_server/tools/review_tools.py:33  MCP tool repository_status has high-impact effects and no scope / role check [MCP-04]. Check the caller's scopes (get_access_token) before acting, and split dangerous actions into separately authorized tools.  [agent: false positive 0.80, kept: high severity]
+    app/mcp_server/tools/review_tools.py:122  MCP tool remove_scratch has high-impact effects and no scope / role check [MCP-04]. Check the caller's scopes (get_access_token) before acting, and split dangerous actions into separately authorized tools.  [agent: false positive 0.78, kept: high severity]
+  PSA-PY-167  MCP server tools can exfiltrate data  [high severity, medium precision]: 2
+    app/mcp_server/tools/review_tools.py:57  Data exfiltration risk [MCP-09]: this tool sends data out, and a tool of the same server reads private data. Restrict outbound destinations to an allow-list and keep private-data tools on a separate server.  [agent: true positive 0.70]
+    app/mcp_server/tools/review_tools.py:86  Data exfiltration risk [MCP-09]: this tool sends data out, and a tool of the same server reads private data. Restrict outbound destinations to an allow-list and keep private-data tools on a separate server.  [agent: false positive 0.80, kept: high severity]
+  PSA-PY-173  MCP server chosen by untrusted data  [high severity, high precision]: 4
+    app/mcp_client/connect.py:17  The MCP server connected to here is chosen by parameter 'server_cmd' [MCP-01]. Connect only to servers from a reviewed allow-list (exact URLs / pinned packages). [MCP-07] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.93]
+    app/mcp_client/connect.py:44  The MCP server connected to here is chosen by parameter 'server_url' [MCP-01]. Connect only to servers from a reviewed allow-list (exact URLs / pinned packages). [MCP-07] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.93]
+    app/mcp_client/connect.py:72  The MCP server connected to here is chosen by os.environ.get("NIMBUS_TEAM_MCP_URL", "http://127.0.0.1:8090/team/mcp") [MCP-01]. Connect only to servers from a reviewed allow-list (exact URLs / pinned packages).  [agent: true positive 0.60]
+    app/mcp_client/connect.py:88  The MCP server connected to here is chosen by os.environ.get("NIMBUS_ASSISTANT_MCP_URL", "http://127.0.0.1:8090/mcp") [MCP-01]. Connect only to servers from a reviewed allow-list (exact URLs / pinned packages).  [agent: true positive 0.65]
+  PSA-PY-188  Environment or settings dumped to logs or responses  [high severity, high precision]: 1
+    app/agents/credentials.py:19  request.headers is logged or returned in full [INF-02]. Log only the specific, non-secret values needed; mask headers such as Authorization.  [agent: needs review 0.40]
+  PSA-PY-191  Weak sandbox for generated code  [high severity, high precision]: 1
+    app/web/assistant/run.py:19  Sandbox escape risk [INF-08]: exec / eval with restricted __builtins__ is not a sandbox (escapable through object introspection). Run generated code in an isolated sandbox (container / microVM / remote executor such as E2B or Docker) with no secrets, network or host access.  [agent: true positive 0.93]
+  PSA-PY-192  Agent fetch tool without address checks  [high severity, medium precision]: 1
+    app/mcp_server/tools/review_tools.py:92  Tool fetch_reference fetches any URL the model chooses [INF-09]. Resolve the host and block private, loopback and link-local addresses (or use an allow-list), and disable redirects to them.  [agent: false positive 0.90, kept: high severity]
+  PSA-PY-198  Code chosen by name from untrusted input  [high severity, high precision]: 3
+    app/core/utils.py:52  parameter 'body' chooses the module / attribute loaded here. Map allowed names to code with a fixed dictionary or check the name against an allow-list.  [agent: true positive 0.85]
+    app/plugins/loader.py:33  sys.stdin.readline().strip() chooses the module / attribute loaded here. Map allowed names to code with a fixed dictionary or check the name against an allow-list.  [agent: true positive 0.85]
+    app/reports/exporters.py:40  parameter 'body' chooses the module / attribute loaded here. Map allowed names to code with a fixed dictionary or check the name against an allow-list.  [agent: true positive 0.75]
+  PSA-PY-199  Argument injection into a process  [high severity, high precision]: 1
+    app/billing/archives.py:51  parameter 'request' is passed as a process argument that can start with '-'. Put '--' before user values, or reject values starting with '-'.  [agent: true positive 0.88]
+  PSA-PY-200  LLM endpoint chosen by untrusted input  [high severity, high precision]: 1
+    app/gateway/providers.py:27  parameter 'request' sets the LLM endpoint here. Allow only configured endpoints (allow-list of hosts) and never send the server's API key to user-chosen URLs.  [agent: true positive 0.93]
+  PSA-PY-201  Privileges taken from the request  [high severity, medium precision]: 2
+    app/accounts/scopes.py:21  request sets a privilege here. Derive roles and scopes on the server from the caller's own permissions; only let administrators change them, against an allow-list.  [agent: true positive 0.93]
+    app/agents/delegation.py:27  parameter 'role' sets a privilege here. Derive roles and scopes on the server from the caller's own permissions; only let administrators change them, against an allow-list. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: false positive 0.80, kept: high severity]
+  PSA-PY-202  Assert used as an access check  [high severity, high precision]: 1
+    app/admin/router.py:16  Access check written as an assert: is_admin. Use an explicit `if not ...: raise PermissionError` (or abort with 403).  [agent: true positive 0.93]
+  PSA-PY-206  Local HTTP server open to DNS rebinding  [high severity, medium precision]: 3
+    app/gateway/access_api.py:36  MCP server served over HTTP without Host / Origin validation. Enable DNS-rebinding protection (TransportSecuritySettings with allowed_hosts / allowed_origins, TrustedHostMiddleware) and require authentication.  [agent: true positive 0.62]
+    app/gateway/access_api.py:41  MCP server served over HTTP without Host / Origin validation. Enable DNS-rebinding protection (TransportSecuritySettings with allowed_hosts / allowed_origins, TrustedHostMiddleware) and require authentication.  [agent: true positive 0.70]
+    app/models/local_runtime.py:22  local API allows every Origin and checks no Host header. Enable DNS-rebinding protection (TransportSecuritySettings with allowed_hosts / allowed_origins, TrustedHostMiddleware) and require authentication.  [agent: true positive 0.78]
+  PSA-PY-225  Stored cross-site scripting  [high severity, medium precision]: 1
+    app/web/assistant/cache.py:19  This HTML output contains parameter 'request', which was stored and is written here without escaping.  [agent: false positive 0.85, kept: high severity]
+  PSA-PY-226  Untrusted input stored and later rendered as HTML  [high severity, medium precision]: 1
+    app/gateway/router.py:271  This untrusted input is stored and later written into an HTML page without escaping.  [agent: false positive 0.85, kept: high severity]
+  PSA-PY-227  Sensitive data passed to a wrapper around a weak hash or cipher  [high severity, high precision]: 2
+    app/accounts/passwords.py:12  Sensitive data from parameter 'password' is passed to self.digest(password), a wrapper around a hash or cipher unsuitable for it.  (+1 more source)  [agent: true positive 0.95]
+    app/accounts/views.py:58  Sensitive data from api.json_body(request)["password"] is passed to PasswordService().set_legacy_password(request.actor, session, str(api.json_body(request)["password"])), a wrapper around a hash or cipher unsuitable for it.  [agent: true positive 0.95]
+  PSA-PY-245  Hard-coded secret bound to a secret-like name  [high severity, medium precision]: 5
+    app/core/config.py:3  Hard-coded credential in SECRET_KEY [CWE-798]. Load it from the environment or a secret store and rotate the exposed value.  [agent: true positive 0.93]
+    app/core/entrypoints.py:39  Hard-coded credential in password [CWE-798]. Load it from the environment or a secret store and rotate the exposed value.  [agent: true positive 0.80]
+    app/core/settings.py:7  Hard-coded credential in OPENAI_API_KEY [CWE-798]. Load it from the environment or a secret store and rotate the exposed value.  [agent: false positive 0.85, kept: high severity]
+    app/gateway/providers.py:82  Hard-coded credential in api_key [CWE-798]. Load it from the environment or a secret store and rotate the exposed value.  [agent: false positive 0.75, kept: high severity]
+    app/integrations/crm_directory.py:24  Hard-coded credential in password [CWE-798]. Load it from the environment or a secret store and rotate the exposed value.  [agent: true positive 0.70]
+  PSA-PY-246  Hard-coded password in an authentication call or header  [high severity, medium precision]: 1
+    app/mcp_client/connect.py:71  Hard-coded credential [CWE-798]: a bearer / basic token is written in an Authorization header. Read it from the environment or a secret store.  [agent: true positive 0.80]
+  PSA-PY-247  Connection URL or DSN with an embedded password  [high severity, medium precision]: 1
+    app/core/db.py:11  Hard-coded credential [CWE-798]: a connection string with an embedded password. Build the URL from environment variables or a secret store.  [agent: true positive 0.90]
+  PSA-PY-251  State-changing operation reachable from an entry point with no authorization check  [high severity, low precision]: 9
+    app/accounts/password_reset.py:45  Data-changing call create is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: false positive 0.85, kept: high severity]
+    app/accounts/password_reset.py:47  Data-changing call update is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: false positive 0.85, kept: high severity]
+    app/admin/router.py:42  Data-changing call create is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: true positive 0.93]
+    app/admin/router.py:44  Data-changing call update is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: true positive 0.93]
+    app/core/datastore.py:68  Data-changing call add is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: true positive 0.85]
+    app/jobs/worker.py:35  Data-changing call delete is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: false positive 0.88, kept: high severity]
+    app/models/registry_api.py:46  Data-changing call create is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: true positive 0.88]
+    app/operations/router.py:450  Data-changing call issue_credit is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: false positive 0.93, kept: high severity]
+    app/operations/router.py:458  Data-changing call credit is reachable from an entry point with no authorization check on the way. Check that the caller may perform it, or confirm that the entry point is trusted.  [agent: false positive 0.88, kept: high severity]
+  PSA-PY-253  Handler chosen by a caller-supplied name with no allowlist or permission check  [high severity, low precision]: 4
+    app/integrations/partner_api.py:99  Dispatch with handler chosen by the caller: any handler in the table can be invoked by name with no allowlist or permission check.  [agent: false positive 0.93, kept: high severity]
+    app/mcp_server/dispatcher.py:58  Dispatch with handler chosen by the caller: any handler in the table can be invoked by name with no allowlist or permission check.  [agent: true positive 0.85]
+    app/models/loader.py:95  Dispatch with handler chosen by the caller: any handler in the table can be invoked by name with no allowlist or permission check.  [agent: false positive 0.80, kept: high severity]
+    app/pipelines/runner.py:42  Dispatch with handler chosen by the caller: any handler in the table can be invoked by name with no allowlist or permission check.  [agent: false positive 0.72, kept: high severity]
+  PSA-PY-255  Tenant or owner filter value of a retrieval or query taken from the caller  [high severity, medium precision]: 2
+    app/rag/hybrid_search.py:23  Tenant or owner filter value comes from parameter 'tenant_id'. Take it from the authenticated identity on the server. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.93]
+    app/rag/hybrid_search.py:32  Tenant or owner filter value comes from parameter 'tenant_id'. Take it from the authenticated identity on the server. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.90]
+  PSA-PY-257  Privileged or data-changing route without authentication  [high severity, low precision]: 3
+    app/admin/diagnostics.py:44  Unauthenticated privileged route: no authentication dependency, decorator, hook or middleware protects it.  [agent: true positive 0.80]
+    app/admin/router.py:53  Unauthenticated privileged route: no authentication dependency, decorator, hook or middleware protects it.  [agent: true positive 0.92]
+    app/core/entrypoints.py:62  Unauthenticated privileged route: no authentication dependency, decorator, hook or middleware protects it.  [agent: true positive 0.85]
+  PSA-PY-260  Untrusted input in the instructions of a model call (any client)  [high severity, medium precision]: 17
+    app/agents/browser_agent.py:18  Untrusted input from parameter 'page_text' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.80]
+    app/agents/email_agent.py:12  Untrusted input from parameter 'body' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.75]
+    app/agents/executor.py:41  Untrusted input from parameter 'result' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.72]
+    app/agents/planner.py:40  Untrusted input from parameter 'request' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: true positive 0.80]
+    app/agents/planner.py:42  Untrusted input from parameter 'request' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: true positive 0.68]
+    app/agents/prompt_builder.py:9  Untrusted input from parameter 'name' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.75]
+    app/agents/prompt_builder.py:11  Untrusted input from parameter 'name' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.72]
+    app/agents/prompt_builder.py:21  Untrusted input from parameter 'name' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.60]
+    app/agents/tool_router.py:17  Untrusted input from request is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: true positive 0.80]
+    app/gateway/assistant_api.py:109  Untrusted input from parameter 'request' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: false positive 0.93, kept: high severity]
+    app/gateway/assistant_api.py:110  Untrusted input from parameter 'request' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: false positive 0.95, kept: high severity]
+    app/gateway/chat_api.py:18  Untrusted input from request is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: true positive 0.70]
+    app/gateway/chat_api.py:27  Untrusted input from request is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: true positive 0.80]
+    app/gateway/llm.py:234  Untrusted input from parameter 'request' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  (+49 more sources)  [agent: true positive 0.85]
+    app/gateway/llm.py:240  Untrusted input from parameter 'request' is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  (+49 more sources)  [agent: true positive 0.78]
+    app/rag/answer_chain.py:27  Untrusted input from request is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: true positive 0.80]
+    app/web/assistant/delegation.py:18  Untrusted input from request is placed in the instructions of a model call [AI-01]. Keep instructions constant, pass user text as a user message and delimit it as data.  [agent: true positive 0.82]
+  PSA-PY-262  Stored or remembered text in the instructions of a model call (any client)  [high severity, medium precision]: 4
+    app/agents/memory_store.py:38  Stored text read at self.memory.recent() is placed in the instructions of a model call [AI-02]. Treat memory and database content as data in the user turn, never as instructions.  [agent: true positive 0.82]
+    app/gateway/llm.py:234  Stored text read at self.memory.recent() is placed in the instructions of a model call [AI-02]. Treat memory and database content as data in the user turn, never as instructions.  (+1 more source)  [agent: true positive 0.80]
+    app/gateway/llm.py:240  Stored text read at self.memory.recent() is placed in the instructions of a model call [AI-02]. Treat memory and database content as data in the user turn, never as instructions.  (+1 more source)  [agent: true positive 0.82]
+    app/web/assistant/chat.py:56  Stored text read at shared_memory.recent() is placed in the instructions of a model call [AI-02]. Treat memory and database content as data in the user turn, never as instructions.  [agent: true positive 0.80]
+  PSA-PY-263  Retrieved or external content in the instructions of a model call (any client)  [high severity, medium precision]: 3
+    app/gateway/llm.py:234  External content from response.text[:128_000] is placed in the instructions of a model call [AI-02]. Put retrieved text in a delimited user message and never give it instruction authority.  (+1 more source)  [agent: true positive 0.80]
+    app/gateway/llm.py:240  External content from response.text[:128_000] is placed in the instructions of a model call [AI-02]. Put retrieved text in a delimited user message and never give it instruction authority.  (+1 more source)  [agent: true positive 0.80]
+    app/rag/answer_chain.py:27  External content from knowledge.search(g.actor, question, int(body.get("limit", 5)), list(body.get("tags", []))) is placed in the instructions of a model call [AI-02]. Put retrieved text in a delimited user message and never give it instruction authority.  [agent: true positive 0.80]
+  PSA-PY-276  Session created under a caller-supplied identifier  [high severity, medium precision]: 1
+    app/legacy_portal/views.py:22  The session identifier from parameter 'request' is used to create or store a session. Generate a new random identifier with secrets.token_urlsafe() when the session is created or the user authenticates.  [agent: false positive 0.80, kept: high severity]
+  PSA-PY-277  Password reset link built from the Host header  [high severity, medium precision]: 1
+    app/accounts/password_reset.py:49  The reset or verification link is built from the request host from request.headers["host"]. Build it from a configured base URL (for example settings.SITE_URL) instead.  [agent: true positive 0.85]
+  PSA-PY-280  Uploaded file saved under its client-supplied name  [high severity, medium precision]: 1
+    app/web/views/upload.py:14  The file name supplied by the client (file.filename) decides where an uploaded file is written, and no extension, content type or size check is made.  [agent: true positive 0.93]
+  PSA-PY-283  Security value generated with a predictable random generator  [high severity, medium precision]: 1
+    app/accounts/password_reset.py:75  Predictable randomness: predictable random generator used for a security value. Generate security values with the secrets module (token_urlsafe, token_hex, choice, randbelow) or random.SystemRandom.  [agent: true positive 0.93]
+  PSA-PY-017  Jinja2 templating with autoescape off  [medium severity, medium precision]: 5
+    app/notifications/email_templates.py:64  Using jinja2 templates with autoescape off can allow XSS attacks.  [agent: true positive 0.93]
+    app/notifications/sms.py:5  Using jinja2 templates with autoescape off can allow XSS attacks.  [agent: true positive 0.90]
+    app/pipelines/html_digest.py:22  Using jinja2 templates with autoescape off can allow XSS attacks.  [agent: true positive 0.75]
+    app/pipelines/html_digest.py:44  Using jinja2 templates with autoescape off can allow XSS attacks.  [agent: true positive 0.82]
+    app/pipelines/rule_engine.py:13  Using jinja2 templates with autoescape off can allow XSS attacks.  [agent: true positive 0.75]
+  PSA-PY-029  Log entry built from untrusted input  [medium severity, medium precision]: 4
+    app/accounts/auth_views.py:20  This log entry depends on untrusted input from parameter 'request'.  [agent: true positive 0.85]
+    app/accounts/auth_views.py:54  This log entry depends on untrusted input from form.cleaned_data.get("username", "").  [agent: true positive 0.85]
+    app/legacy_portal/records.py:102  This log entry depends on untrusted input from parameter 'request'.  [agent: true positive 0.80]
+    app/web/assistant/trace.py:17  This log entry depends on untrusted input from request.  [agent: true positive 0.75]
+  PSA-PY-033  Information exposure through an exception  [medium severity, high precision]: 2
+    app/core/entrypoints.py:46  This response contains exception information from traceback.format_exc().  [agent: true positive 0.92]
+    app/web/views/errors.py:40  This response contains exception information from error.  [agent: true positive 0.80]
+  PSA-PY-053  Overly permissive file permissions  [medium severity, medium precision]: 2
+    app/jobs/backups.py:27  Overly permissive mask sets the file to world writable.  [agent: true positive 0.85]
+    app/reports/csv_export.py:20  Overly permissive mask sets the file to world writable.  [agent: true positive 0.85]
+  PSA-PY-070  Weak hashes  [medium severity, high precision]: 1
+    app/accounts/passwords.py:9  This uses a broken hash algorithm (MD5 / SHA-1).  [agent: true positive 0.93]
+  PSA-PY-077  Insecure temporary file  [medium severity, high precision]: 1
+    app/cli/scratch_files.py:14  Call to a deprecated function that may create an insecure temporary file.  [agent: true positive 0.80]
+  PSA-PY-097  XML internal entity expansion  [medium severity, high precision]: 2
+    app/billing/einvoice.py:14  XML parsing depends on untrusted input from parameter 'request' without guarding against uncontrolled entity expansion.  [agent: true positive 0.93]
+    app/integrations/saml.py:29  XML parsing depends on untrusted input from request without guarding against uncontrolled entity expansion.  [agent: true positive 0.95]
+  PSA-PY-098  Unicode normalization of unbounded untrusted input  [medium severity, high precision]: 1
+    app/legacy_portal/records.py:69  This Unicode normalization depends on untrusted input from parameter 'request' of unchecked length.  [agent: true positive 0.70]
+  PSA-PY-105  Open redirect  [medium severity, high precision]: 3
+    app/accounts/auth_views.py:41  This redirect location depends on untrusted input from parameter 'next'.  [agent: true positive 0.95]
+    app/legacy_portal/views.py:143  This redirect location depends on untrusted input from parameter 'return_to'.  [agent: true positive 0.95]
+    app/web/views/links.py:9  This redirect location depends on untrusted input from request.  [agent: true positive 0.92]
+  PSA-PY-116  File used after a separate check (TOCTOU race)  [medium severity, low precision]: 1
+    app/files/storage.py:38  This file operation depends on an earlier check of the same path, which an attacker can race.  [agent: true positive 0.80]
+  PSA-PY-122  Unbounded language-model usage  [medium severity, medium precision]: 1
+    app/gateway/assistant_api.py:95  Unbounded model usage [AI-14]: model call in a request handler with no output-token limit. Set token, iteration and time limits, and rate-limit or budget model calls per user.  [agent: true positive 0.75]
+  PSA-PY-129  Model endpoint without authentication  [medium severity, low precision]: 3
+    app/gateway/actions_api.py:21  Handler clean_workspace exposes a model without authentication [AI-17]. Require authentication, rate-limit per client, and never serve weight files publicly.  [agent: true positive 0.80]
+    app/gateway/output_api.py:26  Handler query_records exposes a model without authentication [AI-17]. Require authentication, rate-limit per client, and never serve weight files publicly.  [agent: true positive 0.80]
+    app/models/serving_api.py:15  Handler infer exposes a model without authentication [AI-17]. Require authentication, rate-limit per client, and never serve weight files publicly.  [agent: true positive 0.85]
+  PSA-PY-131  Model output used without validation  [medium severity, medium precision]: 4
+    app/agents/planner.py:16  Model output from response.choices[0].message.content is parsed and used without validation [AI-28]. Validate it against a schema (Pydantic / JSON Schema, or structured outputs) and check values before acting on them. [AI-05] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: true positive 0.93]
+    app/gateway/actions_api.py:23  Model output from response.choices[0].message.content is parsed and used without validation [AI-28]. Validate it against a schema (Pydantic / JSON Schema, or structured outputs) and check values before acting on them. [AI-05] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: true positive 0.93]
+    app/mcp_server/tools/review_tools.py:28  Model output from response.choices[0].message.content is parsed and used without validation [AI-28]. Validate it against a schema (Pydantic / JSON Schema, or structured outputs) and check values before acting on them. [AI-05] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: false positive 0.75, kept: high severity]
+    app/web/assistant/review.py:30  Model output from response.choices[0].message.content is parsed and used without validation [AI-28]. Validate it against a schema (Pydantic / JSON Schema, or structured outputs) and check values before acting on them. [AI-05] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  [agent: false positive 0.78, kept: high severity]
+  PSA-PY-145  Agent loop without a limit  [medium severity, medium precision]: 2
+    app/agents/executor.py:71  Agent loop risk [MAS-19]: model called in a `while True` loop with no iteration limit. Add an exit condition and hard limits (recursion_limit, max_turns, max_round) and stop on repeated states.  [agent: true positive 0.90]
+    app/web/assistant/delegation.py:33  Agent loop risk [MAS-19]: agent function calls itself with no depth limit. Add an exit condition and hard limits (recursion_limit, max_turns, max_round) and stop on repeated states.  [agent: true positive 0.90]
+  PSA-PY-156  Overly permissive CORS  [medium severity, medium precision]: 1
+    app/models/local_runtime.py:22  Permissive CORS [PY-24]: CORS allows every origin. Allow only the origins that need access; never reflect Origin unchecked.  [agent: true positive 0.70]
+  PSA-PY-157  Proxy headers trusted from any client  [medium severity, medium precision]: 1
+    app/legacy_portal/settings.py:33  Proxy / host trust [PY-25]: Django accepts any Host header (ALLOWED_HOSTS = ['*']). Trust forwarded headers only from your proxy's addresses and list the real host names.  [agent: true positive 0.90]
+  PSA-PY-183  Inference endpoint without usage controls  [medium severity, low precision]: 24
+    app/agents/api.py:27  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.75]
+    app/agents/api.py:34  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/core/entrypoints.py:74  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.75]
+    app/gateway/actions_api.py:21  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.60]
+    app/gateway/output_api.py:42  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/models/api.py:39  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.60]
+    app/models/serving_api.py:15  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.60]
+    app/web/assistant/chat.py:21  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.65]
+    app/web/assistant/chat.py:27  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.60]
+    app/web/assistant/chat.py:33  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.85]
+    app/web/assistant/chat.py:39  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/web/assistant/chat.py:46  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/web/assistant/chat.py:52  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/web/assistant/delegation.py:40  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.85]
+    app/web/assistant/prompts.py:22  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/web/assistant/prompts.py:58  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.60]
+    app/web/assistant/prompts.py:65  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.60]
+    app/web/assistant/review.py:28  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.60]
+    app/web/assistant/review.py:97  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/web/assistant/review.py:108  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/web/assistant/review.py:120  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/web/assistant/trace.py:30  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.70]
+    app/web/views/chat.py:12  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.72]
+    app/web/views/chat.py:28  Inference endpoint [ML-13/ML-14]: model inference endpoint with no rate limiting (unlimited queries enable model extraction and exhaust compute). Rate-limit per client, and run inference under torch.inference_mode().  [agent: true positive 0.75]
+  PSA-PY-208  Markdown from untrusted input rendered as HTML  [medium severity, high precision]: 1
+    app/web/views/share.py:8  parameter 'body' is rendered from markdown to HTML without sanitizing. Sanitize the HTML (bleach / nh3) or disable raw HTML in the renderer.  (+1 more source)  [agent: true positive 0.85]
+  PSA-PY-209  Symbolic links not resolved  [medium severity, medium precision]: 1
+    app/jobs/cleanup.py:16  Symlink following: files found by walking a directory are changed without checking for symlinks. Resolve with os.path.realpath / Path.resolve() before checking, and skip links (os.path.islink, follow_symlinks=False).  [agent: true positive 0.80]
+  PSA-PY-210  Recursion over nested data without a depth limit  [medium severity, low precision]: 4
+    app/core/utils.py:12  '_flatten_import' recurses into nested input with no depth limit. Pass a depth counter and stop at a fixed maximum, or iterate with an explicit stack.  [agent: true positive 0.80]
+    app/core/utils.py:17  '_flatten_import' recurses into nested input with no depth limit. Pass a depth counter and stop at a fixed maximum, or iterate with an explicit stack.  [agent: true positive 0.80]
+    app/core/utils.py:35  'flatten_document' recurses into nested input with no depth limit. Pass a depth counter and stop at a fixed maximum, or iterate with an explicit stack.  [agent: true positive 0.85]
+    app/gateway/traces.py:37  'scrub_attributes' recurses into nested input with no depth limit. Pass a depth counter and stop at a fixed maximum, or iterate with an explicit stack.  [agent: true positive 0.70]
+  PSA-PY-212  Unbounded read in a request handler  [medium severity, low precision]: 3
+    app/files/archives.py:27  the whole request body is read into memory with no size limit. Enforce a maximum body size (check Content-Length, stream with a limit, MAX_CONTENT_LENGTH) and paginate queries (LIMIT / fetchmany).  [agent: true positive 0.85]
+    app/integrations/config_import.py:12  the whole request body is read into memory with no size limit. Enforce a maximum body size (check Content-Length, stream with a limit, MAX_CONTENT_LENGTH) and paginate queries (LIMIT / fetchmany).  [agent: true positive 0.85]
+    app/integrations/xml_import.py:13  the whole request body is read into memory with no size limit. Enforce a maximum body size (check Content-Length, stream with a limit, MAX_CONTENT_LENGTH) and paginate queries (LIMIT / fetchmany).  [agent: true positive 0.85]
+  PSA-PY-236  State-changing route without authentication (inconsistent with its peers)  [medium severity, low precision]: 4
+    app/accounts/urls.py:20  Inconsistent access control [PY-19]: URL is routed to a view with no authentication, although other views of the URLconf are protected. Add the authentication the other routes use, or confirm that this route is meant to be public.  [agent: true positive 0.80]
+    app/billing/urls.py:9  Inconsistent access control [PY-19]: URL is routed to a view with no authentication, although other views of the URLconf are protected. Add the authentication the other routes use, or confirm that this route is meant to be public.  [agent: true positive 0.75]
+    app/billing/urls.py:14  Inconsistent access control [PY-19]: URL is routed to a view with no authentication, although other views of the URLconf are protected. Add the authentication the other routes use, or confirm that this route is meant to be public.  [agent: true positive 0.85]
+    app/legacy_portal/urls.py:35  Inconsistent access control [PY-19]: URL is routed to a view with no authentication, although other views of the URLconf are protected. Add the authentication the other routes use, or confirm that this route is meant to be public.  [agent: true positive 0.75]
+  PSA-PY-252  Bulk read or export of stored data reachable from an entry point with no authorization check  [medium severity, low precision]: 1
+    app/agents/analyst_agent.py:20  Bulk read all of stored data is reachable from an entry point with no authorization check on the way.  [agent: true positive 0.88]
+  PSA-PY-256  Retrieval reachable from a route or tool with no tenant or owner condition  [medium severity, low precision]: 3
+    app/rag/vector_store.py:123  Unscoped similarity search: no tenant, owner or namespace condition and no authorization check on the way from the entry point.  [agent: true positive 0.88]
+    app/web/assistant/access.py:29  Unscoped similarity search: no tenant, owner or namespace condition and no authorization check on the way from the entry point.  [agent: true positive 0.93]
+    app/web/assistant/access.py:40  Unscoped similarity search: no tenant, owner or namespace condition and no authorization check on the way from the entry point.  [agent: true positive 0.93]
+  PSA-PY-261  Untrusted input in the prompt of a model call (any client)  [medium severity, medium precision]: 7
+    app/agents/browser_agent.py:26  Untrusted input from parameter 'question' is the prompt of a model call [AI-01]. Wrap it as delimited data inside a constant instruction and limit what the model output may do. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.72]
+    app/agents/executor.py:42  Untrusted input from parameter 'result' is the prompt of a model call [AI-01]. Wrap it as delimited data inside a constant instruction and limit what the model output may do. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.80]
+    app/agents/executor.py:72  Untrusted input from parameter 'prompt' is the prompt of a model call [AI-01]. Wrap it as delimited data inside a constant instruction and limit what the model output may do. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: false positive 0.70, kept: high severity]
+    app/agents/tool_router.py:20  Untrusted input from request is the prompt of a model call [AI-01]. Wrap it as delimited data inside a constant instruction and limit what the model output may do.  [agent: true positive 0.72]
+    app/gateway/chat_api.py:21  Untrusted input from request is the prompt of a model call [AI-01]. Wrap it as delimited data inside a constant instruction and limit what the model output may do.  [agent: true positive 0.70]
+    app/gateway/chat_api.py:30  Untrusted input from request is the prompt of a model call [AI-01]. Wrap it as delimited data inside a constant instruction and limit what the model output may do.  [agent: true positive 0.80]
+    app/mcp_server/tools/agent_tools.py:28  Untrusted input from parameter 'prompt' is the prompt of a model call [AI-01]. Wrap it as delimited data inside a constant instruction and limit what the model output may do. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  [agent: true positive 0.95]
+  PSA-PY-265  Model output in the instructions of another model call (any client)  [medium severity, medium precision]: 3
+    app/gateway/llm.py:234  Model output from client.complete(context, mode="continue") is placed in the instructions of another model call [AI-02]. Pass it as data in a user message and validate its structure first.  (+2 more sources)  [agent: true positive 0.80]
+    app/gateway/llm.py:240  Model output from client.complete(context, mode="continue") is placed in the instructions of another model call [AI-02]. Pass it as data in a user message and validate its structure first.  (+2 more sources)  [agent: true positive 0.85]
+    app/web/assistant/delegation.py:18  Model output from response.choices[0].message.content is placed in the instructions of another model call [AI-02]. Pass it as data in a user message and validate its structure first. [AI-05] The value is generated by a language model, which a prompt injection can control: treat it as untrusted input.  (+1 more source)  [agent: true positive 0.80]
+  PSA-PY-270  Request body read without a size limit  [medium severity, medium precision]: 2
+    app/files/uploads.py:40  the request stream is read to the end with no size limit. Pass a maximum to read(), check Content-Length first, or configure a body size limit (MAX_CONTENT_LENGTH).  [agent: true positive 0.78]
+    app/files/uploads.py:56  the request stream is read to the end with no size limit. Pass a maximum to read(), check Content-Length first, or configure a body size limit (MAX_CONTENT_LENGTH).  [agent: true positive 0.70]
+  PSA-PY-271  Page size or result limit controlled by the user  [medium severity, medium precision]: 2
+    app/rag/hybrid_search.py:32  parameter 'limit' sets how many results are returned. Clamp it (min(limit, MAX_PAGE_SIZE)), validate it (Query(le=...)) or use a fixed server-side value. [MCP-08] The value is an MCP tool / resource argument chosen by the client or its model: validate and authorize it in the tool.  (+1 more source)  [agent: true positive 0.65]
+    app/search/search_api.py:17  parameter 'limit' sets how many results are returned. Clamp it (min(limit, MAX_PAGE_SIZE)), validate it (Query(le=...)) or use a fixed server-side value.  [agent: true positive 0.85]
+  PSA-PY-272  Output or compute size parameter controlled by the user  [medium severity, medium precision]: 2
+    app/gateway/chat_api.py:49  parameter 'user_value' sets a size, count or timeout of this call. Clamp it (min(value, LIMIT)), validate it (Query(le=...)) or use a fixed server-side value.  [agent: true positive 0.90]
+    app/gateway/llm.py:242  parameter 'max_tokens' sets a size, count or timeout of this call. Clamp it (min(value, LIMIT)), validate it (Query(le=...)) or use a fixed server-side value.  [agent: true positive 0.85]
+  PSA-PY-273  Fan-out over an untrusted list without a length cap  [medium severity, medium precision]: 1
+    app/web/assistant/knowledge.py:69  request decides how many times this costly call runs. Cap the number of items (len(items) > MAX, items[:MAX]) before the loop.  [agent: true positive 0.85]
+  PSA-PY-275  Secret compared without a constant-time comparison  [medium severity, medium precision]: 2
+    app/cli/service_login.py:24  a value that looks like a secret is compared with == / != instead of a constant-time comparison. Use hmac.compare_digest() or secrets.compare_digest() for secrets, signatures and tokens.  [agent: true positive 0.90]
+    app/cli/service_login.py:48  a value that looks like a secret is compared with == / != instead of a constant-time comparison. Use hmac.compare_digest() or secrets.compare_digest() for secrets, signatures and tokens.  [agent: true positive 0.80]
+  PSA-PY-285  Secrets, tokens or whole request bodies written to logs  [medium severity, medium precision]: 2
+    app/accounts/auth_views.py:20  Sensitive data in a log: a variable or field named like a secret. Log an identifier or a redacted value, never the secret or the raw request.  [agent: true positive 0.96]
+    app/cli/diagnostics.py:16  Sensitive data in a log: a variable or field named like a secret. Log an identifier or a redacted value, never the secret or the raw request.  [agent: true positive 0.90]
+  PSA-PY-123  Model request size controlled by the user  [low severity, medium precision]: 4
+    app/gateway/assistant_api.py:95  parameter 'request' sets the size of a model request [AI-13/AI-25]. Check its length (or truncate it) and fix limits such as max_tokens on the server.  [agent: false positive 0.75, kept: high severity]
+    app/gateway/llm.py:240  parameter 'request' sets the size of a model request [AI-13/AI-25]. Check its length (or truncate it) and fix limits such as max_tokens on the server.  (+18 more sources)  [agent: true positive 0.72]
+    app/gateway/llm.py:242  parameter 'request' sets the size of a model request [AI-13/AI-25]. Check its length (or truncate it) and fix limits such as max_tokens on the server.  (+2 more sources)  [agent: true positive 0.85]
+    app/gateway/providers.py:30  parameter 'request' sets the size of a model request [AI-13/AI-25]. Check its length (or truncate it) and fix limits such as max_tokens on the server.  [agent: false positive 0.72, kept: high severity]
+  PSA-PY-132  Guardrail only in the prompt  [low severity, low precision]: 1
+    app/gateway/llm.py:240  This prompt enforces rules only by asking the model [AI-29]. Enforce them in code too: authorization checks, output filters / moderation, and tool permissions.  (+2 more sources)  [agent: false positive 0.75, kept: high severity]
+  PSA-PY-141  Ambiguous agent tool  [low severity, medium precision]: 1
+    app/mcp_server/resources.py:19  This tool has no description (the model picks tools by name and description) [MAS-17]. Give every tool a unique name and a precise description of what it does and when to use it.  [agent: true positive 0.80]
+  + 131 dismissed by the agent as false positives (not listed; add --include dismissed)
+
+643 alert(s) from 908 source-to-sink result(s) in 293 file(s)
+
+Agent findings: 1
+  AGT-PY-LOOP  Input-driven loop that may not terminate  [medium severity, medium precision]: 1
+    app/pipelines/batch_parser.py:44  parse_expression loops forever on any character that is not alphanumeric or whitespace: The outer `while cursor < len(query)` at line 44 only advances `cursor` in the alnum branch (line 48) and the whitespace branch (line 51). There is no `else`. For a character such as `!`, `(`, `,` or `"`, neither branch runs and `cursor` stays the same, so the loop spins forever at 100% CPU. A query such as `foo!` triggers it. If the query comes from a user or a batch file, one request can hang a worker. I did not trace the callers.  [agent: finding 0.95]
+
+=== Report: nimbus-desk-scan-v1.3 ===
+1. Query engine (485 checks, 293 files, 507.7 s): 642 vulnerabilities (critical 49, high 360, medium 224, low 9), 0 security informational, 0 code quality
+   Agent router: engine+agent - 173 alert(s) need review, 469 alert(s) to verify, 2 review task(s) apply
+   Agent review tasks: 2 run, 1 finding(s), $0.05
+2. Agent cross-check (claude-sonnet-5-5 -> claude-opus-5-5, 3711.5 s, $23.72): 642/642 reviewed - 354 confirmed, 285 false positive, 3 need review; 4 escalated to Opus, 131 dismissed (131 confirmed by two reviews)
+   check       severity engine confirmed false+ review not rev. tests dismissed  title
+   PSA-PY-015  critical      3         3      0      0        0     0         0  Template built from untrusted input
+   PSA-PY-016  critical     17        17      0      0        0     0         0  Operating-system command built from untrusted input
+   PSA-PY-021  critical     13        13      0      0        0     0         0  Code built from untrusted input
+   PSA-PY-103  critical     13        13      0      0        0     0         0  Deserialization of untrusted data
+   PSA-PY-204  critical      1         1      0      0        0     0         0  JWT algorithm taken from the token
+   PSA-PY-249  critical      2         0      2      0        0     0         0  Token-prefixed secret literal
+   PSA-FILE-007 high         27        26      0      1        0     0         0  Dependency with known vulnerabilities
+   PSA-PY-008  high        107        28     79      0        0     0         0  File path built from untrusted input
+   PSA-PY-009  high          2         2      0      0        0     0         0  Arbitrary file write during tar extraction
+   PSA-PY-011  high          2         2      0      0        0     0         0  Arbitrary file write during tar extraction (extended)
+   PSA-PY-012  high          1         0      1      0        0     0         0  Unsafe unpacking of an untrusted archive
+   PSA-PY-018  high         35        13     22      0        0     0         0  Reflected cross-site scripting
+   PSA-PY-019  high          9         8      1      0        0     0         0  SQL query built from untrusted input
+   PSA-PY-020  high          1         1      0      0        0     0         0  LDAP query built from untrusted input
+   PSA-PY-023  high          1         1      0      0        0     0         0  XPath expression built from untrusted input
+   PSA-PY-024  high          1         1      0      0        0     0         0  NoSQL query built from untrusted input
+   PSA-PY-034  high          1         1      0      0        0     0         0  Flask app run in debug mode
+   PSA-PY-035  high          1         1      0      0        0     0         0  Clear-text logging of sensitive information
+   PSA-PY-054  high          1         1      0      0        0     0         0  Constant Flask secret key
+   PSA-PY-055  high          1         1      0      0        0     0         0  Improper LDAP authentication
+   PSA-PY-058  high          1         1      0      0        0     0         0  Request without certificate validation
+   PSA-PY-061  high          2         1      1      0        0     0         0  Weak hashing of sensitive data
+   PSA-PY-064  high          1         1      0      0        0     0         0  Use of a broken or weak cryptographic algorithm
+   PSA-PY-066  high          1         1      0      0        0     0         0  Use of an insecure SSL/TLS version
+   PSA-PY-068  high          1         1      0      0        0     0         0  Weak block mode
+   PSA-PY-074  high          2         2      0      0        0     0         0  CSRF protection weakened or disabled
+   PSA-PY-075  high          2         2      0      0        0     0         0  JWT missing secret or public key verification
+   PSA-PY-094  high          1         0      1      0        0     0         0  Polynomial regular expression on uncontrolled data
+   PSA-PY-095  high          5         5      0      0        0     0         0  Inefficient regular expression
+   PSA-PY-099  high          4         3      1      0        0     0         0  Decompression bomb
+   PSA-PY-101  high         18        15      3      0        0     0         0  Full server-side request forgery
+   PSA-PY-106  high          2         2      0      0        0     0         0  XML external entity expansion
+   PSA-PY-112  high          5         1      4      0        0     0         0  Prompt injection
+   PSA-PY-113  high          3         3      0      0        0     0         0  Mass assignment from untrusted input
+   PSA-PY-114  high          2         1      0      1        0     0         0  Object loaded by a user-supplied id without an ownership check
+   PSA-PY-115  high         19         6     13      0        0     0         0  Data-changing request handler without an authorization check
+   PSA-PY-124  high          7         7      0      0        0     0         0  Unsafe model loading
+   PSA-PY-126  high          3         3      0      0        0     0         0  Model or dataset chosen by the user
+   PSA-PY-148  high          2         2      0      0        0     0         0  Agent server without authentication
+   PSA-PY-153  high          3         3      0      0        0     0         0  Unsafe YAML loader
+   PSA-PY-154  high          1         1      0      0        0     0         0  Debug mode enabled
+   PSA-PY-155  high          1         1      0      0        0     0         0  Certificate verification disabled
+   PSA-PY-159  high          1         1      0      0        0     0         0  Security check fails open
+   PSA-PY-162  high          1         1      0      0        0     0         0  Sensitive endpoint without proper access control
+   PSA-PY-166  high          5         3      2      0        0     0         0  MCP tool with high-impact permissions and no scope check
+   PSA-PY-167  high          2         1      1      0        0     0         0  MCP server tools can exfiltrate data
+   PSA-PY-173  high          4         4      0      0        0     0         0  MCP server chosen by untrusted data
+   PSA-PY-188  high          1         0      0      1        0     0         0  Environment or settings dumped to logs or responses
+   PSA-PY-191  high          1         1      0      0        0     0         0  Weak sandbox for generated code
+   PSA-PY-192  high          1         0      1      0        0     0         0  Agent fetch tool without address checks
+   PSA-PY-198  high          3         3      0      0        0     0         0  Code chosen by name from untrusted input
+   PSA-PY-199  high          1         1      0      0        0     0         0  Argument injection into a process
+   PSA-PY-200  high          1         1      0      0        0     0         0  LLM endpoint chosen by untrusted input
+   PSA-PY-201  high          2         1      1      0        0     0         0  Privileges taken from the request
+   PSA-PY-202  high          1         1      0      0        0     0         0  Assert used as an access check
+   PSA-PY-206  high          3         3      0      0        0     0         0  Local HTTP server open to DNS rebinding
+   PSA-PY-225  high          1         0      1      0        0     0         0  Stored cross-site scripting
+   PSA-PY-226  high          1         0      1      0        0     0         0  Untrusted input stored and later rendered as HTML
+   PSA-PY-227  high          2         2      0      0        0     0         0  Sensitive data passed to a wrapper around a weak hash or cipher
+   PSA-PY-245  high          5         3      2      0        0     0         0  Hard-coded secret bound to a secret-like name
+   PSA-PY-246  high          1         1      0      0        0     0         0  Hard-coded password in an authentication call or header
+   PSA-PY-247  high          1         1      0      0        0     0         0  Connection URL or DSN with an embedded password
+   PSA-PY-251  high          9         4      5      0        0     0         0  State-changing operation reachable from an entry point with no authorization check
+   PSA-PY-253  high          4         1      3      0        0     0         0  Handler chosen by a caller-supplied name with no allowlist or permission check
+   PSA-PY-255  high          2         2      0      0        0     0         0  Tenant or owner filter value of a retrieval or query taken from the caller
+   PSA-PY-257  high          3         3      0      0        0     0         0  Privileged or data-changing route without authentication
+   PSA-PY-260  high         17        15      2      0        0     0         0  Untrusted input in the instructions of a model call (any client)
+   PSA-PY-262  high          4         4      0      0        0     0         0  Stored or remembered text in the instructions of a model call (any client)
+   PSA-PY-263  high          3         3      0      0        0     0         0  Retrieved or external content in the instructions of a model call (any client)
+   PSA-PY-276  high          1         0      1      0        0     0         0  Session created under a caller-supplied identifier
+   PSA-PY-277  high          1         1      0      0        0     0         0  Password reset link built from the Host header
+   PSA-PY-280  high          1         1      0      0        0     0         0  Uploaded file saved under its client-supplied name
+   PSA-PY-283  high          1         1      0      0        0     0         0  Security value generated with a predictable random generator
+   PSA-PY-003  medium        1         0      1      0        0     0         1  Cookie built from untrusted input
+   PSA-PY-017  medium        5         5      0      0        0     0         0  Jinja2 templating with autoescape off
+   PSA-PY-029  medium        5         4      1      0        0     0         1  Log entry built from untrusted input
+   PSA-PY-030  medium        1         0      1      0        0     0         1  Unicode normalization after validation
+   PSA-PY-033  medium        2         2      0      0        0     0         0  Information exposure through an exception
+   PSA-PY-053  medium        2         2      0      0        0     0         0  Overly permissive file permissions
+   PSA-PY-070  medium        1         1      0      0        0     0         0  Weak hashes
+   PSA-PY-077  medium        1         1      0      0        0     0         0  Insecure temporary file
+   PSA-PY-097  medium        2         2      0      0        0     0         0  XML internal entity expansion
+   PSA-PY-098  medium        1         1      0      0        0     0         0  Unicode normalization of unbounded untrusted input
+   PSA-PY-102  medium        1         0      1      0        0     0         1  Partial server-side request forgery
+   PSA-PY-105  medium        3         3      0      0        0     0         0  Open redirect
+   PSA-PY-110  medium        4         0      4      0        0     0         4  CSV written from untrusted input
+   PSA-PY-116  medium        1         1      0      0        0     0         0  File used after a separate check (TOCTOU race)
+   PSA-PY-117  medium        1         0      1      0        0     0         1  Indirect prompt injection
+   PSA-PY-122  medium        1         1      0      0        0     0         0  Unbounded language-model usage
+   PSA-PY-129  medium       22         3     19      0        0     0        19  Model endpoint without authentication
+   PSA-PY-131  medium        4         2      2      0        0     0         0  Model output used without validation
+   PSA-PY-145  medium        3         2      1      0        0     0         1  Agent loop without a limit
+   PSA-PY-156  medium        1         1      0      0        0     0         0  Overly permissive CORS
+   PSA-PY-157  medium        1         1      0      0        0     0         0  Proxy headers trusted from any client
+   PSA-PY-163  medium       11         0     11      0        0     0        11  Shared state changed without a lock
+   PSA-PY-183  medium       27        24      3      0        0     0         3  Inference endpoint without usage controls
+   PSA-PY-208  medium        1         1      0      0        0     0         0  Markdown from untrusted input rendered as HTML
+   PSA-PY-209  medium        1         1      0      0        0     0         0  Symbolic links not resolved
+   PSA-PY-210  medium        8         4      4      0        0     0         4  Recursion over nested data without a depth limit
+   PSA-PY-212  medium        6         3      3      0        0     0         3  Unbounded read in a request handler
+   PSA-PY-213  medium        2         0      2      0        0     0         2  Whole object returned to the client
+   PSA-PY-236  medium       47         4     43      0        0     0        43  State-changing route without authentication (inconsistent with its peers)
+   PSA-PY-252  medium        2         1      1      0        0     0         1  Bulk read or export of stored data reachable from an entry point with no authorization check
+   PSA-PY-256  medium        5         3      2      0        0     0         2  Retrieval reachable from a route or tool with no tenant or owner condition
+   PSA-PY-261  medium       17         6     11      0        0     0        10  Untrusted input in the prompt of a model call (any client)
+   PSA-PY-264  medium        1         0      1      0        0     0         1  Retrieved or external content in the prompt of a model call (any client)
+   PSA-PY-265  medium        3         3      0      0        0     0         0  Model output in the instructions of another model call (any client)
+   PSA-PY-267  medium        1         0      1      0        0     0         1  Untrusted text forged as an assistant or tool turn
+   PSA-PY-270  medium        2         2      0      0        0     0         0  Request body read without a size limit
+   PSA-PY-271  medium        8         2      6      0        0     0         6  Page size or result limit controlled by the user
+   PSA-PY-272  medium        2         2      0      0        0     0         0  Output or compute size parameter controlled by the user
+   PSA-PY-273  medium        2         1      1      0        0     0         1  Fan-out over an untrusted list without a length cap
+   PSA-PY-275  medium       12         2     10      0        0     0        10  Secret compared without a constant-time comparison
+   PSA-PY-285  medium        3         2      1      0        0     0         1  Secrets, tokens or whole request bodies written to logs
+   PSA-PY-123  low           6         2      4      0        0     0         2  Model request size controlled by the user
+   PSA-PY-132  low           1         0      1      0        0     0         0  Guardrail only in the prompt
+   PSA-PY-141  low           2         1      1      0        0     0         1  Ambiguous agent tool
+Report saved: C:\Program Files\Project\PR-Security-Agent\sandbox\test\engine_agent_all\nimbus-desk-scan-v1.3_20261214-143317.json
+Readable report: C:\Program Files\Project\PR-Security-Agent\sandbox\test\engine_agent_all\nimbus-desk-scan-v1.3_20261214-143317.md
